@@ -42,14 +42,14 @@ export function getOrganizationSchema() {
       {
         "@type": "ContactPoint",
         contactType: "Sales",
-        email: "xcglass@sina.cn",
+        email: "inquiry@sincereglass.com",
         availableLanguage: ["English", "Chinese"],
         areaServed: "Worldwide",
       },
       {
         "@type": "ContactPoint",
         contactType: "Sales",
-        email: "1348767121@qq.com",
+        email: "inquiry@sincereglass.com",
         availableLanguage: ["Chinese"],
         areaServed: "CN",
       },

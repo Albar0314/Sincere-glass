@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
-const TO = process.env.NOTIFICATION_EMAIL || "sales@sincereglass.com";
+const TO = process.env.NOTIFICATION_EMAIL || "inquiry@sincereglass.com";
 const FROM = process.env.RESEND_FROM_EMAIL || "Sincere Glass <onboarding@resend.dev>";
 
 const rateMap = new Map<string, number[]>();

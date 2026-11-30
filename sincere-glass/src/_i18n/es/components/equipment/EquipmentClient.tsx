@@ -389,7 +389,7 @@ export default function EquipmentClient() {
           <p className="mt-4 text-white/60 text-lg">Damos la bienvenida a visitas a la fábrica. O envíenos sus especificaciones y le mostraremos cómo lo produciríamos.</p>
           <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
             <button onClick={() => openQuote("")} className="px-7 py-3.5 bg-brand-accent hover:bg-brand-accent-hover text-brand-dark font-semibold rounded-md transition-colors">Solicitar Cotización</button>
-            <a href="mailto:xcglass@sina.cn" className="px-7 py-3.5 border border-white/20 hover:border-white/40 text-white font-medium rounded-md transition-colors text-center">Programe una Visita a la Fábrica</a>
+            <a href="mailto:inquiry@sincereglass.com" className="px-7 py-3.5 border border-white/20 hover:border-white/40 text-white font-medium rounded-md transition-colors text-center">Programe una Visita a la Fábrica</a>
           </div>
         </div>
       </section>

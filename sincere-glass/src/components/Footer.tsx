@@ -83,12 +83,12 @@ export default function Footer() {
               <div>
                 <p className="text-brand-accent text-xs font-semibold uppercase tracking-wide mb-1">{t("footer.wuhanFactory")}</p>
                 <p>{t("footer.wuhanAddress")}</p>
-                <a href="mailto:xcglass@sina.cn" className="hover:text-white transition-colors">xcglass@sina.cn</a>
+                <a href="mailto:inquiry@sincereglass.com" className="hover:text-white transition-colors">inquiry@sincereglass.com</a>
               </div>
               <div>
                 <p className="text-brand-accent text-xs font-semibold uppercase tracking-wide mb-1">{t("footer.honghuFactory")}</p>
                 <p>{t("footer.honghuAddress")}</p>
-                <a href="mailto:1348767121@qq.com" className="hover:text-white transition-colors">1348767121@qq.com</a>
+                <a href="mailto:inquiry@sincereglass.com" className="hover:text-white transition-colors">inquiry@sincereglass.com</a>
               </div>
             </div>
           </div>

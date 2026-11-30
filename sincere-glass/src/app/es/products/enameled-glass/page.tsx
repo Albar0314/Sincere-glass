@@ -116,7 +116,7 @@ export default function EnamelGlassPage() {
             <p className="mt-4 text-white/60 text-lg">Envíenos su color, patrón y dimensiones. Produciremos una muestra para su aprobación antes de la producción en serie.</p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
               <button className="px-7 py-3.5 bg-brand-accent hover:bg-brand-accent-hover text-brand-dark font-semibold rounded-md transition-colors">Obtener Cotización Gratuita</button>
-              <a href="mailto:xcglass@sina.cn" className="px-7 py-3.5 border border-white/20 hover:border-white/40 text-white font-medium rounded-md transition-colors text-center">Escríbanos Directamente</a>
+              <a href="mailto:inquiry@sincereglass.com" className="px-7 py-3.5 border border-white/20 hover:border-white/40 text-white font-medium rounded-md transition-colors text-center">Escríbanos Directamente</a>
             </div>
           </div>
         </section>

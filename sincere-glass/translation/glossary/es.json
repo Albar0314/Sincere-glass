@@ -2,7 +2,7 @@
   "_meta": {
     "locale": "es",
     "note": "Glass industry EN->ES glossary. These terms MUST be used in translations and will be enforced via system prompt. Add/edit as the client/reviewer flags issues.",
-    "lastUpdated": "2026-10-07"
+    "lastUpdated": "2026-11-30"
   },
   "productTypes": {
     "tempered glass": "vidrio templado",
@@ -24,7 +24,13 @@
     "spandrel glass": "vidrio spandrel",
     "fire-resistant glass": "vidrio resistente al fuego",
     "safety glass": "vidrio de seguridad",
-    "architectural glass": "vidrio arquitectónico"
+    "architectural glass": "vidrio arquitectónico",
+    "low iron glass": "vidrio extraclaro",
+    "low-iron glass": "vidrio extraclaro",
+    "ultra-clear glass": "vidrio extraclaro",
+    "extra-clear glass": "vidrio extraclaro",
+    "clear float glass": "vidrio flotado transparente",
+    "jumbo glass": "vidrio jumbo"
   },
   "components": {
     "PVB": "PVB (polivinil butiral)",
@@ -58,7 +64,9 @@
     "Rw": "Rw",
     "thickness": "espesor",
     "panel": "panel",
-    "pane": "hoja"
+    "pane": "hoja",
+    "VLT": "VLT (Transmitancia de Luz Visible)",
+    "CRI": "IRC (Índice de Reproducción Cromática)"
   },
   "processes": {
     "tempering": "templado",
@@ -69,7 +77,9 @@
     "drilling": "perforado",
     "autoclave": "autoclave",
     "heat soak test": "ensayo de choque térmico",
-    "quenching": "enfriamiento rápido"
+    "quenching": "enfriamiento rápido",
+    "HST": "HST (ensayo Heat Soak)",
+    "nickel sulfide": "sulfuro de níquel (NiS)"
   },
   "applications": {
     "curtain wall": "muro cortina",
@@ -111,7 +121,8 @@
     "foreign trade": "comercio exterior",
     "manufacturer": "fabricante",
     "supplier": "proveedor",
-    "factory": "fábrica"
+    "factory": "fábrica",
+    "mill test certificate": "certificado de ensayo de fábrica (MTC)"
   },
   "brand": {
     "Sincere Glass": "Sincere Glass",

@@ -11,7 +11,7 @@ const factories = [{
   addressCN: "武汉市汉南区乌金工业园金创路17号",
   phone: "027-86338180 / 027-84858190",
   fax: "027-86338170",
-  email: "xcglass@sina.cn",
+  email: "inquiry@sincereglass.com",
   established: "Est. 2005",
   area: "17,000 m²",
   mapUrl: "https://maps.google.com/?q=30.3795,114.1573"
@@ -22,7 +22,7 @@ const factories = [{
   addressCN: "湖北省洪湖市新滩镇工业园玻璃深加工产业园4、6号厂房",
   phone: "0716-2693006",
   fax: "0716-2693006",
-  email: "1348767121@qq.com",
+  email: "inquiry@sincereglass.com",
   established: "Est. 2019",
   area: "20,000 m²",
   mapUrl: "https://maps.google.com/?q=29.8261,113.9456"
@@ -35,8 +35,8 @@ const contactMethods = [{
   icon: "M12 20.25c4.556 0 8.25-3.694 8.25-8.25S16.556 3.75 12 3.75 3.75 7.444 3.75 12c0 1.621.468 3.133 1.276 4.408L3.75 20.25l3.842-1.276A8.209 8.209 0 0012 20.25z"
 }, {
   label: "Email",
-  value: "xcglass@sina.cn",
-  href: "mailto:xcglass@sina.cn",
+  value: "inquiry@sincereglass.com",
+  href: "mailto:inquiry@sincereglass.com",
   desc: "Consultas detalladas con especificaciones y planos",
   icon: "M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"
 }, {

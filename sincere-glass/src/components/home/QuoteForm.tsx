@@ -33,12 +33,12 @@ export default function QuoteForm() {
               <div>
                 <h3 className="text-brand-accent font-semibold text-sm tracking-wide uppercase">Wuhan Factory</h3>
                 <p className="mt-1 text-white/60 text-sm">Wujin Industrial Park, Hannan District, Wuhan</p>
-                <a href="mailto:xcglass@sina.cn" className="text-white/80 hover:text-brand-accent text-sm transition-colors">xcglass@sina.cn</a>
+                <a href="mailto:inquiry@sincereglass.com" className="text-white/80 hover:text-brand-accent text-sm transition-colors">inquiry@sincereglass.com</a>
               </div>
               <div>
                 <h3 className="text-brand-accent font-semibold text-sm tracking-wide uppercase">Honghu Factory</h3>
                 <p className="mt-1 text-white/60 text-sm">Xintan Town Industrial Park, Honghu, Hubei</p>
-                <a href="mailto:1348767121@qq.com" className="text-white/80 hover:text-brand-accent text-sm transition-colors">1348767121@qq.com</a>
+                <a href="mailto:inquiry@sincereglass.com" className="text-white/80 hover:text-brand-accent text-sm transition-colors">inquiry@sincereglass.com</a>
               </div>
             </div>
           </div>

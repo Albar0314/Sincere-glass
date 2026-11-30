@@ -127,7 +127,7 @@ export default function InsulatedGlassPage() {
               <button className="px-7 py-3.5 bg-brand-accent hover:bg-brand-accent-hover text-brand-dark font-semibold rounded-md transition-colors" onClick={() => (document.querySelector('[data-quote-trigger]') as HTMLElement)?.click()}>
                 Get a Free Quote
               </button>
-              <a href="mailto:xcglass@sina.cn" className="px-7 py-3.5 border border-white/20 hover:border-white/40 text-white font-medium rounded-md transition-colors text-center">Email Us Directly</a>
+              <a href="mailto:inquiry@sincereglass.com" className="px-7 py-3.5 border border-white/20 hover:border-white/40 text-white font-medium rounded-md transition-colors text-center">Email Us Directly</a>
             </div>
           </div>
         </section>
