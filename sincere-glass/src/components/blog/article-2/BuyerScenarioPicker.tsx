@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useQuote } from "@/lib/QuoteContext";
 
 interface Scenario {
   id: string;
@@ -73,6 +74,7 @@ const label: Record<string, string> = {
 };
 
 export default function BuyerScenarioPicker() {
+  const { openQuote } = useQuote();
   const [active, setActive] = useState(scenarios[0].id);
   const current = scenarios.find((s) => s.id === active)!;
   const colors = palette[current.recommendation];
@@ -125,6 +127,17 @@ export default function BuyerScenarioPicker() {
             View {current.productLink.label} →
           </a>
         </div>
+      </div>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">Need factory pricing for this configuration?</span>
+        <button
+          type="button"
+          onClick={() => openQuote("Insulated Glass", `IGU vs. Laminated Glass Quote Request | Recommended: ${label[current.recommendation]}`)}
+          className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer"
+        >
+          Get Factory Quote for This Option
+        </button>
       </div>
     </div>
   );

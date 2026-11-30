@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useQuote } from "@/lib/QuoteContext";
 
 /**
  * Curved vs flat cost-premium estimator. Three inputs: curve radius (mm),
@@ -53,6 +54,7 @@ function formatUSD(n: number): string {
 }
 
 export default function CurvedPremiumCalculator() {
+  const { openQuote } = useQuote();
   const [radius, setRadius] = useState<number>(1500);
   const [area, setArea] = useState<number>(50);
   const [geometry, setGeometry] = useState<Geometry>("single");
@@ -247,6 +249,17 @@ export default function CurvedPremiumCalculator() {
       <p className="mt-5 text-[11px] text-white/40 leading-relaxed">
         Planning estimate from Sincere Glass export quote history. Actual contract pricing depends on specific drawings, lamination/IGU build-ups, and current float-glass markets. Data verified: 2026-10-26.
       </p>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">Need factory pricing for this configuration?</span>
+        <button
+          type="button"
+          onClick={() => openQuote("Tempered Glass", `Curved Glass Quote Request | Geometry: ${geometry} | Radius: ${radius}mm | Area: ${area} m2`)}
+          className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer"
+        >
+          Quote Curved Glass for This Spec
+        </button>
+      </div>
     </div>
   );
 }

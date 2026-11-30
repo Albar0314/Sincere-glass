@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useQuote } from "@/lib/QuoteContext";
 
 type Support = 'fourEdge' | 'twoEdge' | 'point';
 type Wind = 'low' | 'medium' | 'high';
@@ -39,6 +40,7 @@ const WIND_LABELS: [Wind, string][] = [
 ];
 
 export default function MaxPanelSizeCalculator() {
+  const { openQuote } = useQuote();
   const [support, setSupport] = useState<Support>('fourEdge');
   const [wind, setWind] = useState<Wind>('low');
 
@@ -170,6 +172,17 @@ export default function MaxPanelSizeCalculator() {
         A structural engineer should verify the specific wind, support, and
         deflection limits for your project before procurement.
       </p>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">Need factory pricing for this configuration?</span>
+        <button
+          type="button"
+          onClick={() => openQuote("Tempered Glass", `12mm Tempered Glass Quote Request | Support: ${support} | Wind Load: ${wind} | Max Panel: ${result.w}mm x ${result.h}mm (${area.toFixed(2)} m2)`)}
+          className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer"
+        >
+          Quote 12mm Tempered for This Spec
+        </button>
+      </div>
     </div>
   );
 }

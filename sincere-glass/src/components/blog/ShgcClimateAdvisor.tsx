@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useQuote } from "@/lib/QuoteContext";
 
 // SHGC climate advisor: pick IECC climate zone band + facade orientation -> target SHGC range.
 // Cooling-dominated zones (1-3) want low SHGC on every face. Heating-dominated zones (6-8) want
@@ -75,6 +76,7 @@ function chip(active: boolean) {
 }
 
 export default function ShgcClimateAdvisor() {
+  const { openQuote } = useQuote();
   const [zone, setZone] = useState<number>(5);
   const [orient, setOrient] = useState<Orient>("S");
   const out = advise(zone, orient);
@@ -153,6 +155,17 @@ export default function ShgcClimateAdvisor() {
         General guidance aligned to IECC zoning and ENERGY STAR direction; confirm against local
         energy code and the project energy model before specifying.
       </p>
+      {/* SG-C23-TOP10-V1 */}
+      <div style={{ marginTop: 16, paddingTop: 14, borderTop: "1px solid rgba(58,66,80,0.4)", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
+        <span style={{ fontSize: 12, color: "#8B95A5" }}>Need factory pricing for this specification?</span>
+        <button
+          type="button"
+          onClick={() => openQuote("Low-E Glass", `Low-E / SHGC IGU Quote Request | Climate Zone: ${zone} | Orientation: ${orient}`)}
+          style={{ background: "#DAA745", color: "#1C1F26", border: "none", borderRadius: 8, padding: "8px 16px", fontSize: 12, fontWeight: 700, cursor: "pointer" }}
+        >
+          Quote Low-E IGU for Zone {zone}
+        </button>
+      </div>
     </div>
   );
 }

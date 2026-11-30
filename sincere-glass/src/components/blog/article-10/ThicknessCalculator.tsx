@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import { useQuote } from "@/lib/QuoteContext";
 
 type Support = 'frameless' | 'semi-frameless' | 'framed';
 type UseCase = 'door' | 'fixed-panel' | 'return-panel' | 'single-slab-enclosure';
@@ -19,6 +20,7 @@ interface Recommendation {
  * and typical hinge/clamp manufacturer ratings for shower hardware.
  */
 export default function ThicknessCalculator() {
+  const { openQuote } = useQuote();
   const [support, setSupport] = useState<Support>('frameless');
   const [useCase, setUseCase] = useState<UseCase>('door');
   const [heightMm, setHeightMm] = useState<number>(1900);
@@ -226,6 +228,17 @@ export default function ThicknessCalculator() {
       <p className="text-[11px] text-[#8B95A5]/70 mt-3 m-0 leading-relaxed">
         Reference tool only — final specification should be verified with your fabricator and local building authority. All shower glass must be tempered safety glass per CPSC 16 CFR 1201 Category II (US) or regional equivalent.
       </p>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">Need factory pricing for this configuration?</span>
+        <button
+          type="button"
+          onClick={() => openQuote("Tempered Glass", `Shower Glass Quote Request | Support: ${support} | Type: ${useCase} | Panel: ${widthMm}mm x ${heightMm}mm (Tempered Safety Glass)`)}
+          className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer"
+        >
+          Quote This Shower Glass Spec
+        </button>
+      </div>
     </div>
   );
 }

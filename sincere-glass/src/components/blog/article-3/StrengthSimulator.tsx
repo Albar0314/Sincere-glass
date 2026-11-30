@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useQuote } from "@/lib/QuoteContext";
 
 interface GlassType {
   name: string;
@@ -19,6 +20,7 @@ const types: GlassType[] = [
 const MAX = 550;
 
 export default function StrengthSimulator() {
+  const { openQuote } = useQuote();
   const [hovered, setHovered] = useState<number | null>(2);
 
   return (
@@ -87,6 +89,17 @@ export default function StrengthSimulator() {
         <p className="m-0 italic">
           Reference: ASTM C1048 and GB 15763.2 for tempered glass surface stress requirements.
         </p>
+      </div>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">Need factory pricing for this configuration?</span>
+        <button
+          type="button"
+          onClick={() => openQuote("Tempered Glass", "Inquiry from Tempered vs. Annealed Glass Strength Simulator - requesting factory quote for tempered safety glass (ASTM C1048 / EN 12150).")}
+          className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer"
+        >
+          Get Factory Quote for Tempered Glass
+        </button>
       </div>
     </div>
   );

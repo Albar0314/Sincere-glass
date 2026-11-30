@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useQuote } from "@/lib/QuoteContext";
 
 type Thickness = "6" | "8" | "10" | "12" | "15" | "19";
 type Process = "annealed" | "tempered" | "pvb-lami" | "sgp-lami";
@@ -22,6 +23,7 @@ const PROCESS_ADDER_USD_PER_M2: Record<Process, { label: string; adder: number }
 };
 
 export default function CostPremiumCalculatorV2() {
+  const { openQuote } = useQuote();
   const [thickness, setThickness] = useState<Thickness>("10");
   const [process, setProcess] = useState<Process>("tempered");
   const [width, setWidth] = useState<number>(1200);
@@ -204,6 +206,17 @@ export default function CostPremiumCalculatorV2() {
         offer please request one through our contact form. Data verified:
         2026-11.
       </p>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">Need factory pricing for this configuration?</span>
+        <button
+          type="button"
+          onClick={() => openQuote("Tempered Glass", `Low Iron Glass Quote Request | Thickness: ${thickness}mm | Process: ${process} | Panel: ${width}mm x ${height}mm x ${quantity} pcs (${result.totalAreaM2.toFixed(1)} m2)`)}
+          className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer"
+        >
+          Get Binding FOB Quote for This Spec
+        </button>
+      </div>
     </div>
   );
 }
