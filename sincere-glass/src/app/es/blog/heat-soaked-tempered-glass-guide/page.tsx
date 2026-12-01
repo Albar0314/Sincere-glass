@@ -10,7 +10,7 @@ import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
 import NiSInclusionLifecycle from "@/_i18n/es/components/blog/article-22/NiSInclusionLifecycle";
 import HSTCycleChart from "@/_i18n/es/components/blog/article-22/HSTCycleChart";
 import HSTRequirementChecker from "@/_i18n/es/components/blog/article-22/HSTRequirementChecker";
-import { blogArticles } from '@/lib/blog-registry';
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from '@/lib/i18n';
 const SLUG = 'heat-soaked-tempered-glass-guide';
 const article = blogArticles.find(a => a.slug === SLUG)!;

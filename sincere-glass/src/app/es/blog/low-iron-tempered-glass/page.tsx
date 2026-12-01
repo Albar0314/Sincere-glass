@@ -9,7 +9,7 @@ import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCard
 import TemperThicknessSelector from "@/_i18n/es/components/blog/article-31/TemperThicknessSelector";
 import LowIronTemperedClarityView from "@/_i18n/es/components/blog/article-31/LowIronTemperedClarityView";
 import LowIronTemperedPriceStack from "@/_i18n/es/components/blog/article-31/LowIronTemperedPriceStack";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 const SLUG = "low-iron-tempered-glass";
 const article = blogArticles.find(a => a.slug === SLUG)!;
@@ -90,7 +90,7 @@ export default function Page() {
       __html: JSON.stringify(s)
     }} />)}
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["Low iron tempered glass is ultra-clear glass that has been toughened. Same strength as standard tempered, far better clarity and no green tint.", "The iron content has no effect on tempering. Any thickness from 4 to 19 mm that we temper in clear, we temper in low iron.", "The clarity gap grows with thickness. On thick railings, floors and fins low iron is the obvious call; on thin framed glass it is often optional.", "Heat soak is driven by the application (railings, overhead, floors), not by choosing low iron.", "Budget about 20 to 25 percent over standard clear tempered for the glass, a smaller share once the whole job is priced."]} />
+        <TLDRBox takeaways={["El vidrio templado extraclaro es un vidrio extraclaro que ha sido sometido a templado. Tiene la misma resistencia que el vidrio templado estándar, con una claridad muy superior y sin tinte verdoso.", "El contenido de hierro no tiene efecto sobre el templado. Cualquier espesor de 4 a 19 mm que templamos en vidrio transparente, lo templamos también en vidrio extraclaro.", "La diferencia de claridad aumenta con el espesor. En barandillas de vidrio gruesas, suelos y aletas, el vidrio extraclaro es la opción evidente; en vidrio con marco fino, suele ser opcional.", "El ensayo de choque térmico está determinado por la aplicación (barandillas de vidrio, instalaciones en altura, suelos), no por la elección del vidrio extraclaro.", "Presupueste entre un 20 y un 25 por ciento adicional sobre el vidrio templado transparente estándar, una proporción menor una vez valorada la obra completa."]} />
 
         <h2 id="verdict">El veredicto en 30 segundos</h2>
         <p>

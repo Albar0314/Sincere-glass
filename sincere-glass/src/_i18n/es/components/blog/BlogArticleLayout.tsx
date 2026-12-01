@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
-import type { BlogArticle } from '@/lib/blog-registry';
-import { getRelatedArticles, CLUSTER_LABELS } from '@/lib/blog-registry';
+import type { BlogArticle } from "@/_i18n/es/lib/blog-registry";
+import { getRelatedArticles, CLUSTER_LABELS } from "@/_i18n/es/lib/blog-registry";
 import ReadingProgress from './ReadingProgress';
 import TableOfContents from './TableOfContents';
 import AuthorCard from './AuthorCard';
@@ -169,7 +169,7 @@ export default function BlogArticleLayout({
 }: Props) {
   const related = getRelatedArticles(article.slug);
   const breadcrumbs = [{
-    name: 'Home',
+    name: "Inicio",
     url: '/'
   }, {
     name: 'Blog',

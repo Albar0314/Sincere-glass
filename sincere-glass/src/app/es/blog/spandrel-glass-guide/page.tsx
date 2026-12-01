@@ -8,7 +8,7 @@ import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
 import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCards";
 import CostDisclaimer from "@/_i18n/es/components/blog/CostDisclaimer";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 import ConstructionMethodMatrix from "@/_i18n/es/components/blog/article-23/ConstructionMethodMatrix";
 import ThermalStressSimulator from "@/_i18n/es/components/blog/article-23/ThermalStressSimulator";
@@ -79,7 +79,7 @@ export default function SpandrelGlassGuidePage() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["Spandrel glass is a facade cladding product, not a glass sub-type: the glass is standard tempered or heat-strengthened; what makes it spandrel is the back-face opacity treatment.", "4 construction methods dominate: ceramic frit (default), silicone opacifier (thermal-stress reduction), painted back (budget), insulated spandrel panel (energy-code driven).", "Thermal fracture is the number-one field failure. Dark frit + sealed cavity + insulated backing can push edge-to-center Delta-T past 55 degrees C — mandate heat-soak (HST) on dark colors.", "Color matching to vision glass is a system problem, not a frit-color problem. Substrate, coating position, and batch alignment all drive perceived Delta-E.", "Specification by facade zone: slab edges, shear walls, perimeter columns, and mechanical floors each have different thermal, structural, and color-tolerance requirements."]} />
+        <TLDRBox takeaways={["El vidrio spandrel es un producto de revestimiento de fachada, no un subtipo de vidrio: el vidrio es vidrio templado estándar o vidrio semitemplado; lo que lo convierte en spandrel es el tratamiento de opacidad aplicado en la cara posterior.", "Predominan 4 métodos constructivos: vidrio con frita cerámica (opción estándar), opacificante de silicona (reducción del estrés térmico), pintura en la cara posterior (solución económica) y panel spandrel con vidrio aislante (exigido por normativa energética).", "La fractura térmica es el principal fallo en obra. La frita oscura + cavidad sellada + trasdosado aislante pueden llevar el Delta-T borde-centro por encima de 55 °C — se debe exigir el HST (ensayo Heat Soak) en colores oscuros.", "La igualación de color con el vidrio de visión es un problema de sistema, no de color de frita. El sustrato, la posición del recubrimiento y la coherencia entre partidas son los factores que determinan el Delta-E percibido.", "Especificación por zona de fachada: los cantos de forjado, los muros de cortante, los pilares perimetrales y las plantas de instalaciones tienen requisitos distintos en cuanto a comportamiento térmico, resistencia estructural y tolerancia cromática."]} />
 
         <h2 id="what-spandrel-does">Qué hace realmente el vidrio spandrel en una fachada</h2>
 

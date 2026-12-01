@@ -205,6 +205,16 @@ export class Translator {
 // ============================================================
 // String-translatability heuristic
 // ============================================================
+// SG-I18N-V4-BLOG-FIX: single-word UI labels & TS union enum guards
+const KNOWN_SINGLE_WORDS = new Set([
+  'Home', 'Applications', 'Manufacturing', 'Overview', 'Products',
+  'Specifications', 'Comparison', 'Technical', 'Resources',
+]);
+const BLOG_CATEGORY_LITERALS = new Set([
+  'Technical Guide', 'Industry News', 'Product Knowledge',
+  'Project Case Study', 'Buyer Guide', 'Manufacturing',
+]);
+
 function shouldTranslate(text) {
   if (!text) return false;
   const trimmed = text.trim();
@@ -215,6 +225,7 @@ function shouldTranslate(text) {
   if (/^[\w.-]+@[\w.-]+\.\w+$/.test(trimmed)) return false;
   // Looks like an image/asset path
   if (/\.(png|jpe?g|webp|svg|gif|mp4|webm|pdf|ico)($|\?)/i.test(trimmed)) return false;
+  if (KNOWN_SINGLE_WORDS.has(trimmed)) return true;
   // CSS/tech token (no spaces, short, no accented chars)
   if (/^[A-Za-z0-9_-]+$/.test(trimmed) && trimmed.length < 20 && !/[a-z][A-Z]/.test(trimmed)) {
     return false;
@@ -240,7 +251,7 @@ const TRANSLATABLE_KEYS = new Set([
   // Body / description
   'description', 'desc', 'summary', 'intro', 'body', 'content', 'text',
   'bio', 'about', 'detail', 'details', 'message', 'note', 'blurb',
-  'excerpt', 'answer', 'question', 'paragraph', 'copy', 'snippet',
+  'excerpt', 'tldr', 'heroImageAlt', 'answer', 'question', 'paragraph', 'copy', 'snippet',
   'teaser', 'longDescription', 'shortDescription', 'overview',
   // CTAs
   'cta', 'ctaText', 'ctaLabel', 'buttonText', 'buttonLabel',
@@ -279,7 +290,7 @@ function isTranslatableKey(key) {
 const TRANSLATABLE_PROPS = new Set([
   'title', 'description', 'alt', 'placeholder', 'label',
   'aria-label', 'aria-description', 'ariaLabel', 'ariaDescription',
-  'caption', 'tooltip',
+  'caption', 'tooltip', 'takeaways', 'bullets', 'points', 'heading', 'subheading', 'text',
 ]);
 
 const METADATA_TEXT_FIELDS = new Set(['title', 'description', 'name', 'siteName']);
@@ -326,6 +337,7 @@ export function extractTranslatable(sourceCode) {
         if (!keyName) continue;
 
         if (prop.value.type === 'StringLiteral') {
+          if (keyName === 'category' && BLOG_CATEGORY_LITERALS.has(prop.value.value)) continue;
           if (isTranslatableKey(keyName) && shouldTranslate(prop.value.value)) {
             items.push({
               text: prop.value.value,
@@ -441,6 +453,15 @@ export function extractTranslatable(sourceCode) {
         shouldTranslate(val.expression.value)
       ) {
         items.push({ text: val.expression.value, node: val.expression, type: 'jsx-attr-expr', meta: { attrName: name } });
+      } else if (val.type === 'JSXExpressionContainer' && val.expression.type === 'ArrayExpression') {
+        for (const el of val.expression.elements) {
+          if (!el) continue;
+          if (el.type === 'StringLiteral' && shouldTranslate(el.value)) {
+            items.push({ text: el.value, node: el, type: 'jsx-attr-array-string', meta: { attrName: name } });
+          } else if (el.type === 'ObjectExpression' || el.type === 'ArrayExpression') {
+            walkDataNode(el, name, 0);
+          }
+        }
       } else if (val.type === 'JSXExpressionContainer' && val.expression.type === 'TemplateLiteral') {
         skippedComplex.push({ type: 'template literal in prop', attrName: name, loc: val.loc?.start });
       }
@@ -452,6 +473,16 @@ export function extractTranslatable(sourceCode) {
       // Metadata object (preserve existing behavior)
       if (varName === 'metadata' && p.node.init?.type === 'ObjectExpression') {
         walkMetadataNode(p.node.init, 'metadata');
+        return;
+      }
+
+      // Translate CLUSTER_LABELS and CATEGORY_LABELS values (keys stay EN union literals)
+      if ((varName === 'CLUSTER_LABELS' || varName === 'CATEGORY_LABELS') && p.node.init?.type === 'ObjectExpression') {
+        for (const prop of p.node.init.properties) {
+          if (prop.type === 'ObjectProperty' && prop.value.type === 'StringLiteral' && shouldTranslate(prop.value.value)) {
+            items.push({ text: prop.value.value, node: prop.value, type: 'label-map-string', meta: { varName } });
+          }
+        }
         return;
       }
 
@@ -570,6 +601,7 @@ export function resolveImport(spec, fromFile, projectRoot) {
 
 export function shouldFollowImport(spec) {
   if (spec.startsWith('@/components/')) return true;
+  if (spec === '@/lib/blog-registry' || spec === '@/lib/blog-clusters') return true;
   if (spec.startsWith('./') || spec.startsWith('../')) return true;
   return false;
 }
@@ -588,6 +620,10 @@ export function getMirrorPath(absPath, locale, projectRoot) {
     const sub = rel.slice('src/components/'.length);
     return path.join(projectRoot, 'src', '_i18n', locale, 'components', sub);
   }
+  if (rel === 'src/lib/blog-registry.ts' || rel === 'src/lib/blog-clusters.ts') {
+    const sub = rel.slice('src/lib/'.length);
+    return path.join(projectRoot, 'src', '_i18n', locale, 'lib', sub);
+  }
   return null;
 }
 
@@ -596,6 +632,9 @@ export function rewriteImportSpec(spec, locale, mirrorSet, fromFile, projectRoot
   if (!target || !mirrorSet.has(target)) return spec;
   if (spec.startsWith('@/components/')) {
     return spec.replace('@/components/', `@/_i18n/${locale}/components/`);
+  }
+  if (spec === '@/lib/blog-registry' || spec === '@/lib/blog-clusters') {
+    return spec.replace('@/lib/', `@/_i18n/${locale}/lib/`);
   }
   return spec;
 }

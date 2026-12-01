@@ -1,4 +1,4 @@
-import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -65,7 +65,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={['Insulated glass (IGU) is for thermal insulation; laminated glass is for safety and sound.', 'Low-E coated IGU can cut heating/cooling bills by 30-50% — laminated glass changes U-value negligibly.', 'Laminated glass is code-required for overhead glazing, balustrades, and most storefronts; IGU is not.', 'For premium facades, use a laminated IGU — the laminated lite handles safety/acoustics, the IGU handles thermal.', 'Expect laminated IGU to cost roughly 1.6-2× a plain tempered IGU of equal spec.']} />
+        <TLDRBox takeaways={["El vidrio aislante (UVA (Unidad de Vidrio Aislante)) es para aislamiento térmico; el vidrio laminado es para seguridad y acústica.", "Una UVA (Unidad de Vidrio Aislante) con vidrio de baja emisividad (Low-E) puede reducir las facturas de calefacción y refrigeración entre un 30 y un 50 %; el vidrio laminado apenas modifica el valor U.", "El vidrio laminado es obligatorio por normativa en acristalamientos en altura, barandillas de vidrio y la mayoría de los escaparates; el vidrio aislante no lo es.", "Para fachadas de alta gama, utilice una UVA (Unidad de Vidrio Aislante) laminada: la hoja laminada gestiona la seguridad y la acústica, y la unidad de vidrio aislante gestiona el rendimiento térmico.", "Prevea que una UVA (Unidad de Vidrio Aislante) laminada cueste aproximadamente entre 1,6 y 2 veces más que una UVA de vidrio templado estándar con las mismas especificaciones."]} />
 
         <p>
           Un comprador nos envía planos y pregunta: "¿Necesito vidrio aislante o vidrio laminado aquí?" Es la pregunta más frecuente que recibimos después de "¿qué espesor?" — y la respuesta correcta casi nunca proviene de una hoja de especificaciones. Proviene del <strong>problema que el vidrio debe

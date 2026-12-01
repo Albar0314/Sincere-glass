@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "@/_i18n/es/components/LocalizedLink";
-import type { BlogArticle } from "@/lib/blog-registry";
+import type { BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import { useT, useLocale } from "@/lib/useT";
 interface Props {
   article: BlogArticle;

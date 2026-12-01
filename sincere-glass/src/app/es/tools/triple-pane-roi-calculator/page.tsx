@@ -57,7 +57,7 @@ export default function Page() {
       <section className="border-b border-[#3A4250]/40 py-10 md:py-14 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <nav className="text-xs text-[#8B95A5] mb-4">
-            <Link href="/" className="hover:text-[#DAA745]">Home</Link>
+            <Link href="/" className="hover:text-[#DAA745]">Inicio</Link>
             <span className="mx-2">/</span>
             <Link href="/tools" className="hover:text-[#DAA745]">Tools</Link>
             <span className="mx-2">/</span>

@@ -42,7 +42,7 @@ export default function EnamelApps() {
         transform: isInView ? "translateY(0)" : "translateY(16px)",
         transition: "all 600ms"
       }}>
-          Applications
+          Aplicaciones
         </h2>
 
         {/* Masonry-style staggered grid */}

@@ -7,7 +7,7 @@ import CostDisclaimer from "@/_i18n/es/components/blog/CostDisclaimer";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
 import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCards";
 import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 import EdgeColorViewer from "@/_i18n/es/components/blog/article-25/EdgeColorViewer";
 import LightTransmittanceComparator from "@/_i18n/es/components/blog/article-25/LightTransmittanceComparator";
@@ -81,7 +81,7 @@ export default function Page() {
       __html: JSON.stringify(s)
     }} />)}
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["Clear float glass is not actually clear. Standard soda-lime glass carries roughly 0.10% iron oxide (Fe2O3), which absorbs red wavelengths and produces the characteristic green edge visible on any thicker piece.", "Low iron glass cuts Fe2O3 to under 0.015%. The result is a near-colorless substrate with 91% VLT (vs 83 to 89% for clear) and CRI near 99 (vs 95 to 97 for clear).", "The price premium is 15 to 40% at the raw substrate level and grows in absolute terms with thickness and quantity. For 10 mm tempered at mid-sized panels and 50 units it is often in the $8 to $15 per m2 range.", "Low iron is the correct spec for showroom vitrines, aquariums, art frames, high-end retail, jewelry displays and any laminated or IGU build-up thicker than roughly 15 mm.", "For most curtain wall, back-painted spandrel, interior partition and non-safety applications where the glass is viewed face-on and not edge-on, standard clear is the honest choice."]} />
+        <TLDRBox takeaways={["El vidrio flotado transparente no es realmente incoloro. El vidrio sodo-cálcico estándar contiene aproximadamente un 0,10% de óxido de hierro (Fe2O3), que absorbe las longitudes de onda rojas y produce el característico canto verdoso visible en cualquier hoja de mayor espesor.", "El vidrio extraclaro reduce el Fe2O3 a menos del 0,015%. El resultado es un sustrato casi incoloro con un 91% de VLT (Transmitancia de Luz Visible) (frente al 83-89% del vidrio transparente estándar) y un IRC (Índice de Reproducción Cromática) cercano a 99 (frente a 95-97 del estándar).", "La prima de precio se sitúa entre el 15 y el 40% a nivel de sustrato bruto y crece en términos absolutos con el espesor y la cantidad. Para vidrio templado de 10mm en paneles de tamaño medio y 50 unidades, suele estar en el rango de 8 a 15 USD por m².", "El vidrio extraclaro es la especificación correcta para vitrinas de exposición, acuarios, marcos para obra de arte, comercio de alto nivel, expositores de joyería y cualquier composición de vidrio laminado o UVA (Unidad de Vidrio Aislante) con un espesor total superior a aproximadamente 15mm.", "Para la mayoría de las aplicaciones de muro cortina, vidrio spandrel con pintura posterior, tabiques interiores y usos sin requisitos de seguridad, donde el vidrio se ve de frente y no por el canto, el vidrio flotado transparente estándar es la elección más adecuada."]} />
 
         <h2 id="verdict">El Veredicto en 15 Segundos</h2>
         <p>
@@ -295,7 +295,7 @@ export default function Page() {
           </ul>
         </section>
 
-        <RelatedProductsCards slugs={["low-iron-glass", "laminated-glass", "tempered-glass", "insulated-glass"]} heading="Products commonly specified with Low Iron substrate" />
+        <RelatedProductsCards slugs={["low-iron-glass", "laminated-glass", "tempered-glass", "insulated-glass"]} heading="Productos comúnmente especificados con sustrato de vidrio extraclaro" />
       </BlogArticleLayout>
     </>;
 }

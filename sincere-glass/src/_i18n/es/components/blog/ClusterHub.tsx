@@ -9,8 +9,8 @@
 //   connecting the cluster into the site entity graph.
 
 import Link from "@/_i18n/es/components/LocalizedLink";
-import { blogArticles, CLUSTER_LABELS, type BlogArticle } from "@/lib/blog-registry";
-import { getClusterSpokes } from "@/lib/blog-clusters";
+import { blogArticles, CLUSTER_LABELS, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
+import { getClusterSpokes } from "@/_i18n/es/lib/blog-clusters";
 const SITE = "https://sincereglass.com";
 interface Props {
   /** The pillar article's own slug. */

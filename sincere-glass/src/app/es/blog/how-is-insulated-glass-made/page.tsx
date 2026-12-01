@@ -1,4 +1,4 @@
-import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
 import VideoSchema from "@/_i18n/es/components/VideoSchema";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
@@ -68,7 +68,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={['An IGU (insulated glass unit) is 2+ glass lites separated by a sealed cavity filled with inert gas, with a desiccant-filled spacer bar and a dual-seal perimeter.', 'The thermal performance comes from the gas fill (argon vs air cuts U-value by ~20%) and Low-E coating (another 40-50% reduction) — not the glass itself.', 'The lifespan comes from the dual seal system: primary butyl (PIB) for moisture/gas barrier + secondary silicone or polysulfide for structural strength. Properly sealed: 25-30 years.', 'Production cycle: ~2 hours from assembly to seal cure, but requires strict humidity control (under 30% RH) throughout — a wet IGU is a dead IGU.', 'Common failure mode: seal degradation leading to desiccant saturation and internal condensation (visible fog between panes). Not repairable — the IGU must be replaced.']} />
+        <TLDRBox takeaways={["Una UVA (Unidad de Vidrio Aislante) está compuesta por 2 o más hojas de vidrio separadas por una cámara sellada rellena de gas inerte, con un perfil separador relleno de desecante y un perímetro de doble sellado.", "El rendimiento térmico proviene del gas de relleno (el argón frente al aire reduce el valor U en ~20 %) y del recubrimiento de vidrio de baja emisividad (Low-E) (una reducción adicional del 40–50 %) — no del vidrio en sí.", "La vida útil depende del sistema de doble sellado: sello primario de butil (PIB) como barrera contra la humedad y el gas + sello secundario de silicona o polisulfuro para la resistencia estructural. Con sellado correcto: 25–30 años.", "Ciclo de producción: ~2 horas desde el ensamblaje hasta el curado del sello, pero requiere un control estricto de la humedad (por debajo del 30 % de HR) en todo momento — una UVA (Unidad de Vidrio Aislante) húmeda es una UVA inutilizable.", "Modo de fallo habitual: degradación del sello que provoca la saturación del desecante y condensación interior (vaho visible entre las hojas). No tiene reparación posible — la UVA (Unidad de Vidrio Aislante) debe reemplazarse."]} />
 
         <p>
           De los tres principales procesos de fabricación de vidrio — templado, laminado y ensamblaje de UVA (Unidad de Vidrio Aislante)

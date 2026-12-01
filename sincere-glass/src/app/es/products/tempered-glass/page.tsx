@@ -136,14 +136,14 @@ export default function TemperedGlassPage() {
         <WhySincere />
         <section className="py-8 bg-brand-lighter">
         <div className="max-w-5xl mx-auto px-6 md:px-12">
-         <ProductEquipmentShowcase categoryKey="tempering" heading="The furnace that tempers every panel" tagline="Two tempering furnaces, up to 3.3 m × 15 m, 90-110 MPa surface compressive stress." />
+         <ProductEquipmentShowcase categoryKey="tempering" heading="El horno que templa cada panel" tagline="Two tempering furnaces, up to 3.3 m × 15 m, 90-110 MPa surface compressive stress." />
         </div>
         </section>
         {/* 9. Specs */}
         <TemperedSpecs />
         <div className="bg-brand-lighter pb-8">
           <div className="max-w-5xl mx-auto px-6 md:px-12">
-            <InlineQuoteCTA text="Have your dimensions ready? Get a precise quote within 24 hours." product="tempered" />
+            <InlineQuoteCTA text="¿Tiene las dimensiones a mano? Obtenga una cotización precisa en 24 horas." product="tempered" />
           </div>
         </div>
 

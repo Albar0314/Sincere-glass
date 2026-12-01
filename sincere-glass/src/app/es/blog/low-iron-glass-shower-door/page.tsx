@@ -9,7 +9,7 @@ import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCard
 import ShowerGlassWorthItAdvisor from "@/_i18n/es/components/blog/article-32/ShowerGlassWorthItAdvisor";
 import ShowerTintEdgeViewer from "@/_i18n/es/components/blog/article-32/ShowerTintEdgeViewer";
 import ShowerGlassCostCalculator from "@/_i18n/es/components/blog/article-32/ShowerGlassCostCalculator";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 const SLUG = "low-iron-glass-shower-door";
 const article = blogArticles.find(a => a.slug === SLUG)!;
@@ -90,7 +90,7 @@ export default function Page() {
       __html: JSON.stringify(s)
     }} />)}
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["Low iron shower glass is the ultra-clear version of a normal tempered shower panel - same strength, no green tint.", "It is worth the premium on frameless 8-12 mm enclosures, where a fully exposed edge shows the green of standard glass. On thin framed screens it is optional.", "The green of standard glass compounds with thickness, so the thicker and more exposed the panel, the stronger the case for low iron.", "Heat soak is advised for frameless panels and is an application decision, not a low iron one.", "Budget roughly 20-25% over standard clear on the glass, a smaller share once hardware and install are counted."]} />
+        <TLDRBox takeaways={["El vidrio extraclaro para mamparas de ducha es la versión de máxima transparencia del panel de vidrio templado estándar para ducha: igual resistencia, sin tinte verdoso.", "Vale la pena la prima en mamparas sin marco de 8-12 mm, donde el borde completamente expuesto muestra el tono verde del vidrio estándar. En mamparas delgadas con marco, es opcional.", "El tono verde del vidrio estándar se acentúa con el espesor; por lo tanto, cuanto más grueso y expuesto sea el panel, más justificado queda el uso de vidrio extraclaro.", "El ensayo HST (ensayo Heat Soak) se recomienda para paneles sin marco y es una decisión de aplicación, no vinculada al uso de vidrio extraclaro.", "Presupueste aproximadamente entre un 20% y un 25% más que el vidrio transparente estándar para el vidrio en sí; la diferencia es menor una vez que se incluyen la herrería y la instalación."]} />
 
         <h2 id="verdict">El veredicto en 30 segundos</h2>
         <p>

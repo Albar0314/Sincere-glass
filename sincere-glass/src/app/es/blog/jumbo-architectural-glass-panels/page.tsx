@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
-import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import FAQ from "@/_i18n/es/components/blog/blocks/FAQ";

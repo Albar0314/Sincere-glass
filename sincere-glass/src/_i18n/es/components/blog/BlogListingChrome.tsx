@@ -1,6 +1,6 @@
 "use client";
 
-import type { BlogCluster } from "@/lib/blog-registry";
+import type { BlogCluster } from "@/_i18n/es/lib/blog-registry";
 import { useT } from "@/lib/useT";
 export function BlogHero({
   clusterFilter

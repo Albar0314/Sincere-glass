@@ -33,7 +33,7 @@ export default function LowEApps() {
         opacity: isInView ? 1 : 0,
         transform: isInView ? "translateY(0)" : "translateY(16px)",
         transition: "all 600ms"
-      }}>Applications</h2>
+      }}>Aplicaciones</h2>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
           {apps.map((a, i) => <div key={a.name} className="bg-white rounded-xl p-5 border border-brand-light hover:border-brand-accent/20 hover:shadow-sm transition-all duration-300 text-center" style={{
           opacity: isInView ? 1 : 0,

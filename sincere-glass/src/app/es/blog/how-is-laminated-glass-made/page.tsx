@@ -1,4 +1,4 @@
-import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -66,7 +66,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={['Laminated glass is two or more glass panes permanently bonded by a polymer interlayer (PVB, SGP, EVA, or acoustic PVB) via a controlled heat + pressure cycle in an autoclave.', 'The autoclave reaches ~140°C and 12 bar for roughly 30-40 minutes, chemically fusing the PVB with glass surfaces. Total cycle including ramp-up and cool-down: ~2.5 hours.', 'PVB is the default interlayer (automotive, standard safety glass). SGP is ~3-5× the cost but ~100× stiffer post-break — the standard for hurricane zones and structural glazing.', 'Unlike tempered glass, laminated glass CAN be cut after production (if the glass inside is annealed). However, laminated-TEMPERED glass cannot be re-cut.', 'Most laminated glass defects (bubbles, haze, yellowing) trace back to interlayer handling and autoclave cycle control, not materials — process discipline is everything.']} />
+        <TLDRBox takeaways={["El vidrio laminado está formado por dos o más hojas de vidrio unidas de forma permanente mediante una lámina intermedia polimérica (PVB (polivinil butiral), SGP (SentryGlas Plus), EVA (etileno vinil acetato) o PVB (polivinil butiral) acústico) a través de un ciclo controlado de calor y presión en autoclave.", "El autoclave alcanza ~140 °C y 12 bar durante aproximadamente 30–40 minutos, fusionando químicamente el PVB (polivinil butiral) con las superficies del vidrio. Ciclo total incluyendo calentamiento y enfriamiento: ~2,5 horas.", "El PVB (polivinil butiral) es la lámina intermedia estándar (automoción, vidrio de seguridad convencional). El SGP (SentryGlas Plus) cuesta ~3–5 veces más, pero es ~100 veces más rígido tras la rotura — el estándar para zonas de huracanes y acristalamiento estructural.", "A diferencia del vidrio templado, el vidrio laminado SÍ puede cortarse después de la producción (si el vidrio interior es vidrio recocido). Sin embargo, el vidrio laminado-TEMPLADO no puede volver a cortarse.", "La mayoría de los defectos del vidrio laminado (burbujas, neblina, amarillamiento) tienen su origen en el manejo de la lámina intermedia y el control del ciclo de autoclave, no en los materiales — la disciplina de proceso lo es todo."]} />
 
         <p>
           "El vidrio laminado es solo dos hojas con plástico en medio" — esto es técnicamente

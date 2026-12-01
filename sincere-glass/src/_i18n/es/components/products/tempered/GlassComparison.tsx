@@ -124,7 +124,7 @@ export default function GlassComparison() {
         </div>
 
         <div className="mt-8">
-          <InlineQuoteCTA text="Not sure which glass type you need? Tell us your project and we will recommend." product="" />
+          <InlineQuoteCTA text="¿No está seguro de qué tipo de vidrio necesita? Cuéntenos su proyecto y le haremos una recomendación." product="" />
         </div>
       </div>
     </section>;

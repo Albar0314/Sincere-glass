@@ -1,6 +1,6 @@
 "use client";
 
-import { CLUSTER_LABELS, type BlogCluster } from "@/lib/blog-registry";
+import { CLUSTER_LABELS, type BlogCluster } from "@/_i18n/es/lib/blog-registry";
 import { useT } from "@/lib/useT";
 interface Props {
   active?: BlogCluster;

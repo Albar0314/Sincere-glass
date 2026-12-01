@@ -1,5 +1,5 @@
 import ClusterHub from "@/_i18n/es/components/blog/ClusterHub";
-import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -112,7 +112,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={['Low iron glass reduces iron oxide content from 0.10 to 0.15 percent down to below 0.01 percent, which removes the green tint and raises visible light transmission from about 83 to 91 percent.', 'The decision rule is simple: thickness over 10 mm, exposed frameless edges, or a need for color fidelity behind the glass all justify low iron. Thin facade vision glass viewed from distance usually does not.', 'Expect a 30 to 100 percent price premium over standard clear, widening at thinner sizes and narrowing at jumbo sizes. A 500 m2 tempered facade order sees roughly 40 to 60 percent total cost uplift.', 'Low iron is sold under brand names including Starphire, Optiwhite, UltraClear, and Diamant, but the generic product from reputable manufacturers has essentially identical optical performance at lower cost.', 'Our 20,000 m2 Wuhan facility processes low iron substrate on the same tempering, laminating, and IGU lines as standard clear, including jumbo panels up to 3.3 by 15 meters.']} />
+        <TLDRBox takeaways={["El vidrio extraclaro reduce el contenido de óxido de hierro del 0,10–0,15 % a menos del 0,01 %, lo que elimina el tinte verdoso y eleva la transmisión luminosa de aproximadamente el 83 al 91 %.", "La regla de decisión es sencilla: un espesor superior a 10 mm, cantos expuestos sin marco o la necesidad de fidelidad cromática detrás del vidrio justifican el uso de vidrio extraclaro. El vidrio de visión de fachada delgado visto desde lejos generalmente no lo justifica.", "Prevea una prima de precio del 30 al 100 % sobre el vidrio flotado transparente estándar, que se amplía en espesores menores y se reduce en tamaños vidrio jumbo. Un pedido de 500 m² de fachada en vidrio templado supone un incremento del coste total de aproximadamente el 40 al 60 %.", "El vidrio extraclaro se comercializa bajo marcas como Starphire, Optiwhite, UltraClear y Diamant, pero el producto genérico de fabricantes reconocidos ofrece un rendimiento óptico esencialmente idéntico a menor coste.", "Nuestra fábrica de 20.000 m² en Wuhan procesa substrato de vidrio extraclaro en las mismas líneas de templado, laminado y ensamblaje de UVA que el vidrio flotado transparente estándar, incluidos paneles vidrio jumbo de hasta 3,3 × 15 metros."]} />
 
         <p>
           El vidrio extraclaro suele presentarse como una mejora premium, pero ese enfoque no refleja la decisión real. En algunas aplicaciones es un requisito de especificación innegociable, donde el vidrio flotado transparente estándar fallará visiblemente en el diseño. En otras, es un elemento estético que incrementa el presupuesto de vidrio entre un 30 y un 100 por ciento sin ningún beneficio visible a distancia desde la calle. El propósito de esta guía es ofrecer el marco de decisión que distingue ambos casos, basado en la química que explica por qué los dos vidrios lucen diferentes, los umbrales de espesor a partir de los cuales comienza a importar, y el impacto real en costos para un proyecto comercial típico.
@@ -304,7 +304,7 @@ export default function Page() {
         </h2>
         <FAQ items={buyerFaqItems} title="" />
 
-        <RelatedProductsCards slugs={['low-iron-glass', 'tempered-glass', 'laminated-glass', 'enameled-glass']} heading="Products available in low iron substrate" />
+        <RelatedProductsCards slugs={['low-iron-glass', 'tempered-glass', 'laminated-glass', 'enameled-glass']} heading="Productos disponibles en substrato de vidrio extraclaro" />
 
         <LeadMagnetCTA variant="footer" articleSlug="low-iron-glass-complete-guide" />
             {/* SG-CLUSTER-HUB-V1 */}

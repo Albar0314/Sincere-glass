@@ -104,9 +104,9 @@ export default function CurvedTemperedGlassPage() {
 
         <div className="relative max-w-6xl mx-auto px-6">
           <nav className="text-xs text-[#8B95A5] mb-6">
-            <Link href="/" className="hover:text-[#DAA745]">Home</Link>
+            <Link href="/" className="hover:text-[#DAA745]">Inicio</Link>
             <span className="mx-2">/</span>
-            <Link href="/products" className="hover:text-[#DAA745]">Products</Link>
+            <Link href="/products" className="hover:text-[#DAA745]">Productos</Link>
             <span className="mx-2">/</span>
             <span className="text-[#F2F0ED]">Vidrio Templado Curvado</span>
           </nav>
@@ -251,7 +251,7 @@ export default function CurvedTemperedGlassPage() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="mb-10 max-w-3xl">
             <div className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold mb-3">
-              Applications
+              Aplicaciones
             </div>
             <h2 className="text-3xl md:text-4xl font-bold text-[#F2F0ED] mb-5">
               Proyectos que utilizan vidrio templado curvado
@@ -269,7 +269,7 @@ export default function CurvedTemperedGlassPage() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="mb-10 max-w-3xl">
             <div className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold mb-3">
-              Specifications
+              Especificaciones
             </div>
             <h2 className="text-3xl md:text-4xl font-bold text-[#1C1F26] mb-5">
               Especificaciones técnicas completas

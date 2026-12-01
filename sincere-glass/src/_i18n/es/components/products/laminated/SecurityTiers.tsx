@@ -81,7 +81,7 @@ export default function SecurityTiers() {
         </div>
 
         <div className="mt-8">
-          <InlineQuoteCTA text="Not sure which security level you need? Describe your project and we will recommend." product="laminated" />
+          <InlineQuoteCTA text="¿No está seguro de qué nivel de seguridad necesita? Describa su proyecto y le haremos una recomendación." product="laminated" />
         </div>
       </div>
     </section>;

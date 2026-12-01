@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -82,7 +82,7 @@ export default function ChinaBuyerGuidePillarPage() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={TOC} ctaTitle="Sourcing architectural glass from China?" ctaDescription="Sincere Glass runs a 20,000 m² Wuhan facility with jumbo 3m × 15m tempering and lamination lines. Send your specification and we will come back with a line-item quote, lead time, and the certifications your project needs.">
-        <TLDRBox takeaways={["China produces most of the world's architectural glass, but factory capability varies enormously. The right question is not whether to source from China — it is which factory, verified how, under what contract.", "There are 6 phases in the sourcing lifecycle. Three of them (vetting, RFQ, shipping) have dedicated deep-dive guides. Use this page to decide which phase you are in and jump to the right one.", "The 4 buyer archetypes (distributor, contractor, architect, developer) optimize for different things. Your reading priority through this cluster depends on which one you are.", "Landed cost for mid-complexity Low-E IGU runs roughly $60–$110/m² landed at destination port, depending on volume and freight mode. Any one-number quote without specification scrutiny is quoting on hidden assumptions.", "The 5 risks first-time buyers underestimate: capability mismatch, specification drift, quality drift post-first-shipment, Incoterm/insurance mismatch, and dispute recourse. Each is covered in detail in a dedicated chapter."]} />
+        <TLDRBox takeaways={["China produce la mayor parte del vidrio arquitectónico mundial, pero la capacidad de cada fábrica varía enormemente. La pregunta correcta no es si abastecerse de China, sino qué fábrica, verificada de qué manera y bajo qué contrato.", "El ciclo de aprovisionamiento tiene 6 fases. Tres de ellas (evaluación de proveedores, RFQ y transporte) cuentan con guías monográficas propias. Use esta página para identificar en qué fase se encuentra y acceder directamente a la correcta.", "Los 4 perfiles de comprador (distribuidor, contratista, arquitecto, promotor) optimizan criterios distintos. El orden de lectura recomendado en este conjunto de contenidos depende del perfil que usted represente.", "El coste de destino para una UVA (Unidad de Vidrio Aislante) de vidrio de baja emisividad (Low-E) de complejidad media ronda los 60–110 USD/m² en puerto de destino, según el volumen y el modo de flete. Cualquier cotización de precio único sin análisis de especificaciones se basa en supuestos no declarados.", "Los 5 riesgos que los compradores primerizos subestiman: incompatibilidad de capacidad productiva, desviación de especificaciones, deterioro de calidad tras el primer envío, incompatibilidad de Incoterm/seguro y recursos ante disputas. Cada uno se analiza en detalle en un capítulo específico."]} />
 
         <p className="lead">
           Si está leyendo esta página, probablemente se encuentra en uno de tres puntos de partida: tiene una especificación de proyecto en mano pero aún no tiene proveedor, cuenta con una lista corta de fábricas chinas pero no tiene forma de distinguir cuál elegir, o acaba de recibir un primer envío que no salió según lo previsto y debe decidir qué hacer con el segundo. Esta guía es un punto central de referencia. No pretende enseñarle todo sobre ningún tema en particular — los capítulos especializados se encargan de eso. Su objetivo es ayudarle a identificar qué capítulo necesita, en qué orden, y qué preguntas debe hacerse antes de colocar su próximo pedido.
@@ -278,7 +278,7 @@ export default function ChinaBuyerGuidePillarPage() {
           Los tres capítulos de análisis en profundidad están secuenciados de forma intencional. Si los lee en orden inverso a la etapa de su proyecto — verificación primero, luego la mecánica de importación, luego el envío en contenedor — cubrirá los riesgos en el mismo orden en que se presentan en su calendario.
         </p>
 
-        <RelatedProductsCards slugs={["tempered-glass", "laminated-glass", "insulated-glass", "low-e-glass", "enameled-glass"]} heading="Products referenced across this cluster" />
+        <RelatedProductsCards slugs={["tempered-glass", "laminated-glass", "insulated-glass", "low-e-glass", "enameled-glass"]} heading="Productos referenciados en este conjunto de contenidos" />
 
         <FAQ items={FAQ_ITEMS} />
 

@@ -40,7 +40,7 @@ export default function InsulatedApplications() {
         transform: isInView ? "translateY(0)" : "translateY(16px)",
         transition: "all 600ms"
       }}>
-          Applications
+          Aplicaciones
         </h2>
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-5">
           {categories.map((cat, i) => <div key={cat.title} className="p-5 rounded-xl border border-brand-light bg-white hover:border-brand-secondary/20 hover:shadow-sm transition-all duration-300" style={{

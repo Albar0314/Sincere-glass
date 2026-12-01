@@ -1,4 +1,4 @@
-import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -66,7 +66,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={['Tempered glass is made by heating ordinary annealed glass to ~620°C and then rapidly cooling (quenching) the surface with high-pressure air.', 'The quench freezes the surface while the core is still hot — when the core finishes contracting, it pulls against the frozen surface, locking in compressive stress.', 'Total time from raw sheet to tempered panel: ~7 minutes in the furnace + 60-90 seconds of quenching, within a 1-2 day production cycle.', 'Because the stress pattern is baked in, tempered glass CANNOT be cut, drilled, or modified after production — any attempt causes complete shattering.', 'Rare risk: NiS (nickel sulfide) inclusions in the raw glass can cause spontaneous breakage years later. Reputable factories (ours included) inspect for this before tempering.']} />
+        <TLDRBox takeaways={["El vidrio templado se fabrica calentando vidrio recocido ordinario a ~620 °C y enfriándolo rápidamente (enfriamiento rápido) mediante aire a alta presión.", "El enfriamiento rápido congela la superficie mientras el núcleo aún está caliente — al terminar de contraerse, el núcleo tira contra la superficie congelada, fijando la tensión de compresión.", "Tiempo total desde la hoja bruta hasta el panel templado: ~7 minutos en el horno + 60-90 segundos de enfriamiento rápido, dentro de un ciclo de producción de 1-2 días.", "Dado que el patrón de tensiones queda fijado, el vidrio templado NO puede cortarse, perforarse ni modificarse después de la producción — cualquier intento provoca una rotura completa.", "Riesgo poco frecuente: las inclusiones de sulfuro de níquel (NiS) en el vidrio bruto pueden provocar roturas espontáneas años después. Las fábricas de prestigio (incluida la nuestra) inspeccionan este defecto antes del templado."]} />
 
         <p>
           "¿Cómo se fabrica el vidrio templado?" es una pregunta con una respuesta de una sola frase y una respuesta de veinte páginas. La versión de una frase: <strong>calentar el vidrio a 620 °C, luego

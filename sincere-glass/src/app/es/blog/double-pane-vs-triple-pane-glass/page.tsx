@@ -7,7 +7,7 @@ import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCard
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
 import CostDisclaimer from "@/_i18n/es/components/blog/CostDisclaimer";
 import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 import PaneConfigurationComparator from "@/_i18n/es/components/blog/article-27/PaneConfigurationComparator";
 import TriplePaneROICalculator from "@/_i18n/es/components/blog/article-27/TriplePaneROICalculator";
@@ -95,7 +95,7 @@ export default function Page() {
       __html: JSON.stringify(s)
     }} />)}
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["Triple pane cuts center-of-glass U-factor roughly in half (1.6 to 0.8 W/m2K) vs a comparable double pane.", "Factory-gate premium is 55-70%; installed premium 35-50%. Payback 8-12 years in cold climates, 20+ years in warm ones.", "In IECC zones 5 and colder, triple pane is standard practice. In zones 3 and below it rarely pencils.", "Triple pane is the wrong solution for noise. Use laminated glass with dissimilar panes instead.", "Retrofit into existing double-pane sashes almost never works. Plan for new frames."]} />
+        <TLDRBox takeaways={["El triple acristalamiento reduce el factor U de centro de hoja aproximadamente a la mitad (de 1,6 a 0,8 W/m²K) frente a un doble acristalamiento comparable.", "La prima en fábrica es del 55-70%; la prima instalada, del 35-50%. El período de amortización es de 8-12 años en climas fríos y de más de 20 años en climas cálidos.", "En las zonas 5 y más frías del IECC, el triple acristalamiento es práctica estándar. En las zonas 3 e inferiores, rara vez resulta rentable.", "El triple acristalamiento no es la solución adecuada para el ruido. Utilice vidrio laminado con hojas de distinto espesor.", "La incorporación retroactiva en marcos de doble hoja existentes casi nunca funciona. Planifique con marcos nuevos."]} />
 
         <section id="verdict">
           <h2>El veredicto en 30 segundos</h2>

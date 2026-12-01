@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/_i18n/es/components/LocalizedLink";
-import { blogArticles, type BlogArticle } from "@/lib/blog-registry";
+import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
@@ -76,7 +76,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["Raw low iron float (Fe2O3 < 0.01%) costs 60% to 90% more than standard clear float, but fixed fabrication labor dilutes the finished premium to 30% to 60% on tempered and laminated panels, and 18% to 25% on outboard-only Low-E IGUs.", "Decision rule: If thickness >= 10 mm, edges are exposed under 1.5 m, or white/color-true displays sit behind the glass, specify low iron. If glazing 6-8 mm upper-floor Low-E vision facades or dark spandrels, standard clear delivers identical structural and thermal performance.", "Hidden quote inflators include dedicated-batch cutting scrap (+8% to 15% on non-modular widths), EN 14179-1 heat-soak testing (+$8 to $12/m2 per lite), and branded float mandates (+20% to 40% over Chinese Tier-1 ultra-clear).", "Fixed ocean freight, export crating, and port clearance compress the percentage gap by another 6 to 14 percentage points on a landed-cost basis compared to FOB Wuhan pricing.", "In our 20,000 m2 Wuhan facility, low iron runs on the exact same 3.3 m x 15 m tempering furnaces and autoclaves as standard clear - zero custom tooling fee applies."]} />
+        <TLDRBox takeaways={["El vidrio flotado extraclaro en bruto (Fe2O3 < 0,01%) cuesta entre un 60% y un 90% más que el vidrio flotado transparente estándar, pero la mano de obra fija de fabricación reduce la prima del producto terminado a entre un 30% y un 60% en paneles de vidrio templado y laminado, y a entre un 18% y un 25% en unidades de vidrio aislante (UVA) con vidrio de baja emisividad (Low-E) únicamente en la hoja exterior.", "Criterio de decisión: Si el espesor es >= 10 mm, los bordes quedan expuestos a menos de 1,5 m, o hay pantallas blancas o de color fiel detrás del vidrio, especifique vidrio extraclaro. Si se trata de acristalamiento de fachadas vision con vidrio de baja emisividad (Low-E) de 6-8 mm en plantas superiores o de vidrio spandrel oscuro, el vidrio flotado transparente estándar ofrece un rendimiento estructural y térmico idéntico.", "Los factores ocultos que elevan las cotizaciones incluyen el desperdicio de corte por lote dedicado (+8% a 15% en anchos no modulares), los ensayos HST (ensayo Heat Soak) según EN 14179-1 (+$8 a $12/m² por hoja) y los requisitos de vidrio flotado de marca (+20% a 40% sobre el vidrio extraclaro de Nivel 1 chino).", "El flete marítimo fijo, el embalaje de exportación y el despacho portuario comprimen la diferencia porcentual en otros 6 a 14 puntos porcentuales sobre la base del costo en destino, en comparación con los precios FOB Wuhan.", "En nuestra fábrica de 20.000 m² en Wuhan, el vidrio extraclaro se procesa en los mismos hornos de templado y autoclaves de 3,3 m x 15 m que el vidrio transparente estándar: no se aplica ningún cargo por utillaje especial."]} />
 
         <div className="my-8 rounded-xl border-l-4 border-[#DAA745] bg-[#3A4250]/20 p-5">
           <p className="text-sm text-[#F2F0ED] leading-relaxed m-0">
@@ -489,7 +489,7 @@ export default function Page() {
 
         <FAQ items={faqItems} title="" />
 
-        <RelatedProductsCards slugs={["low-iron-glass", "tempered-glass", "laminated-glass", "insulated-glass", "low-e-glass"]} heading="Architectural Glass Lines Available in Low Iron Substrate" />
+        <RelatedProductsCards slugs={["low-iron-glass", "tempered-glass", "laminated-glass", "insulated-glass", "low-e-glass"]} heading="Líneas de Vidrio Arquitectónico Disponibles en Sustrato Extraclaro" />
 
         <LeadMagnetCTA variant="footer" articleSlug="low-iron-glass-cost" />
       </BlogArticleLayout>

@@ -1,4 +1,4 @@
-import type { BlogArticle } from '@/lib/blog-registry';
+import type { BlogArticle } from "@/_i18n/es/lib/blog-registry";
 interface Props {
   article: BlogArticle;
 }

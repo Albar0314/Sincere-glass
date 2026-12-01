@@ -1,4 +1,4 @@
-import { blogArticles } from '@/lib/blog-registry';
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import type { TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
@@ -92,7 +92,7 @@ export default function TemperedVsLaminatedPage() {
 
       <BlogArticleLayout article={article} toc={toc}>
         {/* C9: Key Takeaways */}
-        <TLDRBox takeaways={['Tempered glass is 4–5× stronger than annealed glass but shatters completely on impact — ideal for interior doors, shower screens, and partitions.', 'Laminated glass holds together after breakage thanks to its PVB/SGP interlayer — required by most building codes for overhead glazing and hurricane zones.', 'Laminated glass blocks up to 99% of UV radiation and achieves STC 35–40+ sound reduction ratings, outperforming tempered on both metrics.', 'Tempered laminated glass combines both technologies and is now standard for high-rise curtain walls, structural glass floors, and blast-resistant glazing.', 'FOB factory reference pricing: tempered $8–25/m², laminated $18–50/m², tempered laminated $30–80/m² (2026, varies with specs and volume).']} />
+        <TLDRBox takeaways={["El vidrio templado es entre 4 y 5 veces más resistente que el vidrio recocido, pero se fragmenta por completo al recibir un impacto — ideal para puertas interiores, mamparas de ducha y tabiques.", "El vidrio laminado permanece unido tras la rotura gracias a su lámina intermedia de PVB (polivinil butiral)/SGP (SentryGlas Plus) — exigido por la mayoría de los códigos de construcción para acristalamiento en altura y zonas de huracanes.", "El vidrio laminado bloquea hasta el 99% de la radiación UV y alcanza valores de reducción acústica STC (Clase de Transmisión Sonora) de 35–40+, superando al vidrio templado en ambos indicadores.", "El vidrio templado laminado combina ambas tecnologías y se ha convertido en el estándar para muros cortina en edificios de gran altura, suelos de vidrio estructural y acristalamiento resistente a explosiones.", "Precios de referencia FOB fábrica: vidrio templado $8–25/m², vidrio laminado $18–50/m², vidrio templado laminado $30–80/m² (2026, variable según especificaciones y volumen)."]} />
 
         {/* ---- INTRO (C5: internal product links) ---- */}
         <p>

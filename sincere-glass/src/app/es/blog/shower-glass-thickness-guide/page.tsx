@@ -1,6 +1,6 @@
 import Link from "@/_i18n/es/components/LocalizedLink";
 import type { Metadata } from 'next';
-import { blogArticles } from '@/lib/blog-registry';
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import { makeAlternates } from '@/lib/i18n';
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
@@ -94,7 +94,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={['10 mm clear tempered is the global default for frameless shower doors up to 760 × 2000 mm — thinner only if the panel is framed, thicker only if the panel is oversized or hinged on one side.', 'Four variables set thickness: support type (framed / semi-frameless / frameless), panel use (door / fixed / walk-in), geometry (height × width), and local code (CPSC / EN / GB / AS).', 'Shower glass must always be a safety glass. Tempered meets every major code; annealed is prohibited in every jurisdiction with modern building codes.', 'Hardware ratings drive thickness more than most buyers realize: a 12 mm door needs hinges rated for 12 mm, not just "heavy duty" — mismatched hinges deflect and loosen within 12 months of daily cycling.', 'Minimum spec checklist for an export quote: thickness + edge finish (polished arris minimum) + CNC cutout drawing + required certification mark (CPSC / CE / 3C / AS) + heat-soak-test status for jumbo panels.']} />
+        <TLDRBox takeaways={["El vidrio templado transparente de 10 mm es el estándar global para mamparas de ducha sin marco de hasta 760 × 2000 mm — menor espesor solo si el panel está enmarcado, mayor espesor solo si el panel está sobredimensionado o bisagrado en un solo lado.", "Cuatro variables determinan el espesor: tipo de soporte (con marco / semi-sin marco / sin marco), uso del panel (puerta / fijo / walk-in), geometría (altura × anchura) y normativa local (CPSC / EN / GB / AS).", "El vidrio de ducha debe ser siempre un vidrio de seguridad. El vidrio templado cumple con todos los códigos principales; el vidrio recocido está prohibido en todas las jurisdicciones con códigos de construcción modernos.", "Las especificaciones del herraje condicionan el espesor más de lo que la mayoría de los compradores percibe: una puerta de 12 mm requiere bisagras homologadas para 12 mm, no solo \"de uso intensivo\" — las bisagras incompatibles se desvían y aflojan en 12 meses de uso diario.", "Lista de especificaciones mínimas para una cotización de exportación: espesor + acabado de bordes (arista pulida como mínimo) + plano de corte CNC + marca de certificación requerida (CPSC / CE / 3C / AS) + estado del HST (ensayo Heat Soak) para paneles jumbo."]} />
 
         <h2 id="the-problem">Por qué la pregunta del "espesor correcto" sigue volviendo</h2>
 

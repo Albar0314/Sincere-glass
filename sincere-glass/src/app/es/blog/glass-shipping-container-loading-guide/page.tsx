@@ -8,7 +8,7 @@ import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
 import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCards";
 import CostDisclaimer from "@/_i18n/es/components/blog/CostDisclaimer";
 import { FAQ } from "@/_i18n/es/components/blog/blocks";
-import { blogArticles } from '@/lib/blog-registry';
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from '@/lib/i18n';
 import CrateTypeSelector from "@/_i18n/es/components/blog/article-14/CrateTypeSelector";
 import ContainerLoadingLab from "@/_i18n/es/components/blog/article-14/ContainerLoadingLab";
@@ -86,7 +86,7 @@ export default function Page() {
     }} />
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={['Vertical crating (A-frame or L-type) is the only acceptable method for architectural glass over 1.5 m. Horizontal pallet stacking triples breakage.', 'A 40′HQ fills on weight at ~28 t for monolithic glass but on volume at ~1,100 m² for IGU — pick the container by product mix, not by habit.', 'Four kilograms of desiccant per 40′HQ plus a ceiling vapor liner stops the condensation-staining failure that destroys trans-Pacific laminated shipments.', 'Marine insurance under ICC A clauses from factory seal to buyer unpack is the only cover that actually pays glass claims. ICC C excludes handling damage.', 'Factories that quote "2–3 % breakage is normal" are telling you they do not control for the six preventable causes mapped in this guide.']} />
+        <TLDRBox takeaways={["El encajonado vertical (soporte tipo A o tipo L) es el único método aceptable para vidrio arquitectónico de más de 1,5 m. El apilamiento horizontal en palés triplica las roturas.", "Un contenedor 40′HQ alcanza su límite de peso en ~28 t con vidrio monolítico, pero su límite de volumen en ~1.100 m² con UVA (Unidad de Vidrio Aislante) — elija el contenedor según la combinación de productos, no por costumbre.", "Cuatro kilogramos de desecante por contenedor 40′HQ más un revestimiento de barrera de vapor en el techo evitan el fallo por manchas de condensación que arruina los envíos transpacíficos de vidrio laminado.", "El seguro marítimo bajo cláusulas ICC A desde el precintado en fábrica hasta el desembalaje por el comprador es la única cobertura que realmente indemniza las reclamaciones por vidrio. Las cláusulas ICC C excluyen los daños por manipulación.", "Las fábricas que cotizan \"un 2–3 % de rotura es normal\" le están diciendo que no controlan las seis causas prevenibles identificadas en esta guía."]} />
 
         <p className="lead">
           Todo pedido de vidrio arquitectónico fabricado en China se enfrenta tarde o temprano a su prueba más exigente: una caja de acero sellada, entre dos y cinco semanas en alta mar, y entre seis y doce manipulaciones desde nuestro muelle de carga en Wuhan hasta el sitio de su proyecto. La mayoría de los casos de "vidrio chino llegó roto" no son historias sobre vidrio chino — son historias sobre contenedores embalados por alguien que trató el vidrio como si fueran baldosas. Esta guía es el manual operativo que entregamos a cada nuevo comprador: cómo embalamos, cómo cargamos, cómo aseguramos, y las cinco fotografías que enviamos antes de precintar el contenedor para que usted sepa exactamente qué hay dentro.
@@ -342,7 +342,7 @@ export default function Page() {
           </div>
         </section>
 
-        <RelatedProductsCards slugs={article.relatedProductSlugs || ['tempered-glass', 'laminated-glass', 'insulated-glass']} heading="Products shipped under this protocol" />
+        <RelatedProductsCards slugs={article.relatedProductSlugs || ['tempered-glass', 'laminated-glass', 'insulated-glass']} heading="Productos enviados bajo este protocolo" />
       </BlogArticleLayout>
     </>;
 }

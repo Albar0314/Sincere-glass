@@ -32,7 +32,7 @@ export default function ToolsHubPage() {
       <section className="border-b border-[#3A4250]/40 py-16 md:py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto">
           <nav className="text-xs text-[#8B95A5] mb-4">
-            <Link href="/" className="hover:text-[#DAA745]">Home</Link>
+            <Link href="/" className="hover:text-[#DAA745]">Inicio</Link>
             <span className="mx-2">/</span>
             <span className="text-[#F2F0ED]">Tools</span>
           </nav>

@@ -96,17 +96,17 @@ export default function EnamelGlassPage() {
         <WhatIsEnamel />
         <ColorPalette />
         <PatternGallery />
-        <div className="py-10 bg-brand-dark"><div className="max-w-5xl mx-auto px-6 md:px-12"><InlineQuoteCTA text="Have a specific color or pattern in mind? Send us your design and we will match it." product="enameled" variant="dark" /></div></div>
+        <div className="py-10 bg-brand-dark"><div className="max-w-5xl mx-auto px-6 md:px-12"><InlineQuoteCTA text="¿Tiene un color o patrón específico en mente? Envíenos su diseño y lo reproduciremos." product="enameled" variant="dark" /></div></div>
         <EnamelProcess />
         <SolarControl />
         <WhySincereEnamel />
         <section className="py-8 bg-brand-lighter">
         <div className="max-w-5xl mx-auto px-6 md:px-12">
-          <ProductEquipmentShowcase categoryKey="enameling" heading="Silk-screen and digital frit printing in-house" tagline="Ceramic colour fused into the glass surface during tempering — permanent, UV-stable, dishwasher-proof." />
+          <ProductEquipmentShowcase categoryKey="enameling" heading="Serigrafía e impresión digital de frita cerámica en planta propia" tagline="Ceramic colour fused into the glass surface during tempering — permanent, UV-stable, dishwasher-proof." />
         </div>
       </section>
         <EnamelSpecs />
-        <div className="bg-brand-lighter pb-8"><div className="max-w-5xl mx-auto px-6 md:px-12"><InlineQuoteCTA text="Ready to order? We respond with a detailed quote within 24 hours." product="enameled" /></div></div>
+        <div className="bg-brand-lighter pb-8"><div className="max-w-5xl mx-auto px-6 md:px-12"><InlineQuoteCTA text="¿Listo para hacer su pedido? Respondemos con una cotización detallada en 24 horas." product="enameled" /></div></div>
         <EnamelApps />
         <EnamelFAQ faqItems={faqItems} />
         <SocialProof />

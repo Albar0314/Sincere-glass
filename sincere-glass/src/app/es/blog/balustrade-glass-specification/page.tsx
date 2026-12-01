@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from "@/_i18n/es/components/LocalizedLink";
-import { blogArticles } from '@/lib/blog-registry';
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from '@/lib/i18n';
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";

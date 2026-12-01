@@ -87,7 +87,7 @@ export default function WhySincereIGU() {
           {advantages.map((adv, i) => <StatCard key={adv.title} adv={adv} isActive={isInView} index={i} />)}
         </div>
         <div className="mt-8">
-          <InlineQuoteCTA text="Ready to compare? Send us your glazing schedule and we will provide a competitive quote." product="insulated" />
+          <InlineQuoteCTA text="¿Listo para comparar? Envíenos su programa de acristalamiento y le proporcionaremos una cotización competitiva." product="insulated" />
         </div>
       </div>
     </section>;

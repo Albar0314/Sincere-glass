@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getAllArticles, getFeaturedArticle, type BlogCluster } from "@/lib/blog-registry";
+import { getAllArticles, getFeaturedArticle, type BlogCluster } from "@/_i18n/es/lib/blog-registry";
 import BlogCard from "@/_i18n/es/components/blog/BlogCard";
 import ClusterTabs from "@/_i18n/es/components/blog/ClusterTabs";
 import { BlogHero, BlogEmptyState } from "@/_i18n/es/components/blog/BlogListingChrome";

@@ -14,7 +14,7 @@ import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
 import LowIronSupplierAuditScorecard from "@/_i18n/es/components/blog/article-35/LowIronSupplierAuditScorecard";
 import LowIronTierComparator from "@/_i18n/es/components/blog/article-35/LowIronTierComparator";
 import LowIronRedFlagDiagnostic from "@/_i18n/es/components/blog/article-35/LowIronRedFlagDiagnostic";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 const SLUG = "low-iron-glass-suppliers";
 const article = blogArticles.find(a => a.slug === SLUG)!;
@@ -145,7 +145,7 @@ export default function LowIronGlassSuppliersPage() {
           </p>
         </div>
 
-        <TLDRBox takeaways={["Two-tier reality: Float mills (CSG, Xinyi, Taiwan Glass, Vitro) melt raw jumbo sheets; integrated fabricators cut, polish, temper, laminate, and crate finished project panels.", "Primary fraud risk: Quotes priced only 10%-15% above clear float almost always indicate semi-low-iron (0.04%-0.06% Fe2O3) or standard clear substitution.", "Mandatory pre-deposit proof: Batch-specific Fe2O3 <= 0.010% mill certificate, 300 x 300 mm polished-edge sample, and live verification of furnace/autoclave ownership.", "Batch color lock: Mixing two float mills on one facade elevation creates visible blue-vs-ice-white edge drift; lock single-campaign lots in your Proforma Invoice.", "Export risk buffer: Specify ISPM-15 certified A-frame crating and 2%-3% spare panels in the initial container to avoid costly small-lot remakes."]} />
+        <TLDRBox takeaways={["Realidad de dos niveles: Las fábricas de vidrio flotado (CSG, Xinyi, Taiwan Glass, Vitro) funden hojas jumbo en bruto; los fabricantes integrados cortan, pulen, templan, laminan y embalan paneles de proyecto terminados.", "Principal riesgo de fraude: Las cotizaciones con precio solo entre un 10% y un 15% por encima del vidrio flotado transparente casi siempre indican sustitución por vidrio semi-extraclaro (Fe2O3 entre 0,04% y 0,06%) o por vidrio transparente estándar.", "Verificación obligatoria antes del depósito: certificado de ensayo de fábrica (MTC) específico del lote con Fe2O3 <= 0,010%, muestra de 300 x 300 mm con bordes pulidos, y verificación en tiempo real de la titularidad del horno y el autoclave.", "Control de color por lote: Mezclar vidrio flotado de dos fábricas distintas en una misma elevación de fachada genera una deriva visual de borde azulado frente a blanco hielo; fije lotes de campaña única en su Factura Proforma.", "Gestión de riesgo en exportación: especifique embalaje tipo A-frame con certificación ISPM-15 y un 2%-3% de paneles de repuesto en el contenedor inicial para evitar reposiciones en lotes pequeños con alto coste."]} />
 
         {/* H2 #1 */}
         <h2 id="supply-chain-tiers">
@@ -487,7 +487,7 @@ Antes de emitir una RFQ para vanos de gran altura, verifique la deflexión por c
 
         <LeadMagnetCTA variant="footer" articleSlug={SLUG} title="Descargue el PDF de Normativas Internacionales de Acristalamiento Arquitectónico" description="Tenga a mano los artículos sobre acristalamiento de seguridad del IBC (Código Internacional de Construcción), EN, GB y AS/NZS al auditar las presentaciones de fábricas de vidrio extraclaro." />
 
-        <RelatedProductsCards slugs={["low-iron-glass", "tempered-glass", "laminated-glass", "insulated-glass"]} heading="Low Iron Compatible Architectural Glass Products" />
+        <RelatedProductsCards slugs={["low-iron-glass", "tempered-glass", "laminated-glass", "insulated-glass"]} heading="Productos de vidrio arquitectónico compatibles con vidrio extraclaro" />
       </BlogArticleLayout>
     </>;
 }

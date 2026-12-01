@@ -51,7 +51,7 @@ export default function WhySincereEnamel() {
         </div>
 
         <div className="mt-8">
-          <InlineQuoteCTA text="Send us your color code and design — we will produce a sample for approval." product="enameled" />
+          <InlineQuoteCTA text="Envíenos su código de color y diseño — produciremos una muestra para su aprobación." product="enameled" />
         </div>
       </div>
     </section>;

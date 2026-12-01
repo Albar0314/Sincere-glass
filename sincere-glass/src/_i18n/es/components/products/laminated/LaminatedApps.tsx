@@ -43,7 +43,7 @@ export default function LaminatedApps() {
       transform: isInView ? "translateY(0)" : "translateY(16px)",
       transition: "all 600ms"
     }}>
-        <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold text-brand-dark tracking-tight">Applications</h2>
+        <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-bold text-brand-dark tracking-tight">Aplicaciones</h2>
       </div>
 
       {/* Horizontal scroll (different from grid in tempered/insulated) */}

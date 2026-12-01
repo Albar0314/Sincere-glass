@@ -67,7 +67,7 @@ export default function WhySincereLowE() {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           {advantages.map((s, i) => <Stat key={s.label} s={s} active={isInView} i={i} />)}
         </div>
-        <div className="mt-8"><InlineQuoteCTA text="Need help choosing the right Low-E configuration? Our team can recommend based on your climate and building orientation." product="low-e" /></div>
+        <div className="mt-8"><InlineQuoteCTA text="¿Necesita ayuda para elegir la configuración correcta de vidrio de baja emisividad (Low-E)? Nuestro equipo puede recomendar según su clima y orientación del edificio." product="low-e" /></div>
       </div>
     </section>;
 }

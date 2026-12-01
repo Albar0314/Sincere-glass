@@ -172,7 +172,7 @@ export default function BreakageComparison() {
         </div>
 
         <div className="mt-8">
-          <InlineQuoteCTA text="Need safety glass for your project? Our tempered glass is 3C certified." product="tempered" variant="dark" />
+          <InlineQuoteCTA text="¿Necesita vidrio de seguridad para su proyecto? Nuestro vidrio templado cuenta con certificación 3C." product="tempered" variant="dark" />
         </div>
       </div>
     </section>;

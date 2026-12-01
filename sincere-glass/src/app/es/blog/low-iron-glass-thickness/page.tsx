@@ -11,7 +11,7 @@ import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
 import LowIronThicknessSelector from "@/_i18n/es/components/blog/article-36/LowIronThicknessSelector";
 import LowIronOpticalDecayChart from "@/_i18n/es/components/blog/article-36/LowIronOpticalDecayChart";
 import LowIronThicknessToleranceMatrix from "@/_i18n/es/components/blog/article-36/LowIronThicknessToleranceMatrix";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 const SLUG = "low-iron-glass-thickness";
 const article = blogArticles.find(a => a.slug === SLUG)!;
@@ -75,7 +75,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["Low iron glass shares identical structural strength and weight (2.5 kg/m2/mm) with standard clear glass; you choose thickness for span, wind/crowd load, and hardware limits, then choose low iron to prevent green shift.", "4mm and 5mm suit splashbacks, furniture, and small residential IGUs; 6mm is the commercial IGU and white spandrel baseline; 10mm and 12mm dominate frameless showers, partitions, and storefronts; 15mm and 19mm serve jumbo lobbies and structural fins.", "The optical payoff scales exponentially with thickness: low iron gains only +1.5% VLT at 4mm, jumps to +4.4% at 10mm, and reaches +9.4% VLT at 19mm.", "In our 20,000 m2 Wuhan plant, 6mm, 8mm, 10mm, and 12mm low iron are floor-stocked (100 m2 MOQ, 15-20 working days), while 4mm, 5mm, 15mm, and 19mm require float-mill batch scheduling (200-500 m2 MOQ).", "For balustrades and overhead glazing under IBC 2024 Sec 2407 or EN 12600, split thick monolithic glass into laminated low iron (e.g., 8+1.52 SGP+8mm instead of 15mm mono) to maintain post-breakage retention."]} />
+        <TLDRBox takeaways={["El vidrio extraclaro tiene idéntica resistencia estructural y peso (2,5 kg/m²/mm) que el vidrio flotado transparente estándar; el espesor se elige según el vano, la carga de viento o de uso y los límites del herraje, y se opta por el vidrio extraclaro para evitar la desviación verdosa.", "Los espesores de 4mm y 5mm son adecuados para salpicaderos, mobiliario y pequeñas UVA (Unidades de Vidrio Aislante) residenciales; el de 6mm es la base para el vidrio aislante comercial y el vidrio spandrel blanco; los de 10mm y 12mm dominan en mamparas de ducha sin marco, tabiques y escaparates; los de 15mm y 19mm se emplean en vestíbulos de gran formato y aletas estructurales.", "El beneficio óptico escala de forma exponencial con el espesor: el vidrio extraclaro gana solo +1,5% de VLT (Transmitancia de Luz Visible) a 4mm, sube a +4,4% a 10mm y alcanza +9,4% de VLT a 19mm.", "En nuestra fábrica de 20.000 m² en Wuhan, los espesores de 6mm, 8mm, 10mm y 12mm en vidrio extraclaro se mantienen en stock (MOQ (Pedido Mínimo) de 100 m², plazo de entrega de 15-20 días hábiles), mientras que los de 4mm, 5mm, 15mm y 19mm requieren programación por lotes con el laminador de vidrio flotado (MOQ de 200-500 m²).", "Para barandillas de vidrio y acristalamiento cenital bajo la norma IBC (Código Internacional de Construcción) 2024 Sec. 2407 o EN 12600, sustituya el vidrio monolítico de gran espesor por vidrio laminado extraclaro (por ejemplo, 8+1,52 SGP (SentryGlas Plus)+8mm en lugar de 15mm monolítico) para mantener la retención posterior a la rotura."]} />
 
         <div className="my-8 rounded-xl border-l-4 border-[#DAA745] bg-[#3A4250]/20 p-5">
           <p className="text-sm text-[#F2F0ED] leading-relaxed m-0">
@@ -355,7 +355,7 @@ export default function Page() {
         <h2 id="faq">Preguntas Técnicas Frecuentes: Selección de Espesor en Vidrio Extraclaro</h2>
         <FAQ items={faqItems} title="" />
 
-        <RelatedProductsCards slugs={["low-iron-glass", "tempered-glass", "laminated-glass", "insulated-glass"]} heading="Sincere Glass Architectural Lines Available in 4-19mm Low Iron" />
+        <RelatedProductsCards slugs={["low-iron-glass", "tempered-glass", "laminated-glass", "insulated-glass"]} heading="Líneas arquitectónicas de Sincere Glass disponibles en vidrio extraclaro de 4 a 19mm" />
 
         <LeadMagnetCTA variant="footer" articleSlug="low-iron-glass-thickness" />
       </BlogArticleLayout>

@@ -7,7 +7,7 @@ import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
 import CostDisclaimer from "@/_i18n/es/components/blog/CostDisclaimer";
 import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCards";
 import FAQ from "@/_i18n/es/components/blog/blocks/FAQ";
-import { blogArticles } from '@/lib/blog-registry';
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from '@/lib/i18n';
 import RiskExposureProfiler from "@/_i18n/es/components/blog/article-15/RiskExposureProfiler";
 import CertVerifier from "@/_i18n/es/components/blog/article-15/CertVerifier";
@@ -94,7 +94,7 @@ export default function Page() {
       __html: JSON.stringify(s)
     }} />)}
 
-      <TLDRBox takeaways={['Buying glass from a Chinese supplier you have never met concentrates five distinct risks: legitimacy, capability, quality, financial, and logistics. Audit each one, not the vendor overall.', 'The two document checks that cost nothing: business licence from GSXT.gov.cn (verifies the company exists and the scope includes manufacturing), and CNAS lab registry (verifies the test report issuer is accredited).', 'The one audit that scales: a 90-minute live video walk-through across 8 production stations. Record it. Keep the photos. Repeat annually for returning suppliers.', 'Pre-shipment inspection by SGS / BV / CCIC costs $300–800 per day and is non-negotiable for strict-code destinations (US / EU / AU). It is cheaper than one rejected container.', 'A supplier that resists third-party inspection, refuses to show the furnace control screen, or ships CE certifications without a Declaration of Performance is telling you something. Believe them.']} />
+      <TLDRBox takeaways={["Comprar vidrio a un proveedor chino con quien nunca ha tratado concentra cinco riesgos diferenciados: legitimidad, capacidad, calidad, financiero y logístico. Audite cada uno por separado, no al proveedor en su conjunto.", "Las dos verificaciones documentales que no cuestan nada: la licencia comercial en GSXT.gov.cn (confirma que la empresa existe y que su objeto social incluye la fabricación), y el registro de laboratorios CNAS (confirma que el emisor del informe de ensayo está acreditado).", "La auditoría que escala: un recorrido en vídeo en directo de 90 minutos por 8 estaciones de producción. Grábelo. Conserve las fotos. Repítalo anualmente con proveedores habituales.", "La inspección previa al embarque por SGS / BV / CCIC cuesta entre 300 y 800 USD por día y es innegociable para destinos con normativa estricta (EE. UU. / UE / AU). Resulta más económica que un contenedor rechazado.", "Un proveedor que se resiste a la inspección de terceros, se niega a mostrar la pantalla de control del horno, o envía certificaciones CE sin una Declaración de Prestaciones le está diciendo algo. Créale."]} />
 
       <p>
         Nunca ha conocido a este proveedor. Lo encontró en Alibaba, en un stand de la Feria de Cantón o a través de una referencia transmitida por dos grupos de WhatsApp alejados de cualquier persona de su confianza. Su sitio web muestra una planta de producción que usted no puede verificar, certificaciones que no ha visto y un representante de ventas que responde a las 2 a.m. La cotización está un 25 % por debajo de la siguiente opción más económica. Todos los que antes que usted pagaron el silencio de este proveedor son una historia de advertencia que aún no ha escuchado.

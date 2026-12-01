@@ -6,7 +6,7 @@ import CostDisclaimer from "@/_i18n/es/components/blog/CostDisclaimer";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
 import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCards";
 import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 import StarphireValueAdvisor from "@/_i18n/es/components/blog/article-33/StarphireValueAdvisor";
 import BrandClarityComparator from "@/_i18n/es/components/blog/article-33/BrandClarityComparator";
@@ -95,7 +95,7 @@ export default function Page() {
             (mamparas de ducha sin marco, vitrinas, mobiliario de vidrio), elija vidrio extraclaro. Que ese vidrio extraclaro sea Starphire, Optiwhite, Diamant o sin marca es una decisión de presupuesto y documentación, no óptica.
           </p>
 
-          <TLDRBox takeaways={["Starphire = Vitro's (ex-PPG) brand of low-iron glass, not a separate glass type.", "Starphire, Optiwhite and Diamant are the same optical class: ~0.01% Fe2O3, ~91% light transmittance.", "The brand premium is roughly 20-30% over generic low-iron — paid for consistency and spec sheets, not clarity.", "Standard clear float has ~10x the iron and a visible green edge; that is the real comparison that matters.", "Specify by Fe2O3 / light transmittance, not by brand, unless the client requires the name."]} />
+          <TLDRBox takeaways={["Starphire = marca de vidrio extraclaro de Vitro (ex-PPG), no un tipo de vidrio independiente.", "Starphire, Optiwhite y Diamant pertenecen a la misma clase óptica: ~0,01% de Fe2O3, ~91% de transmisión luminosa.", "La prima de marca representa aproximadamente un 20-30% sobre el vidrio extraclaro genérico — se paga por consistencia y fichas técnicas, no por claridad.", "El vidrio flotado transparente estándar contiene ~10 veces más hierro y presenta un canto visiblemente verdoso; esa es la comparación que realmente importa.", "Especifique por Fe2O3 / transmisión luminosa, no por marca, salvo que el cliente exija el nombre comercial."]} />
         </section>
 
         <StarphireValueAdvisor />

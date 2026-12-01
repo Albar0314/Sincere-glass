@@ -9,7 +9,7 @@ import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCard
 import UFactorRValueConverter from "@/_i18n/es/components/blog/UFactorRValueConverter";
 import ShgcClimateAdvisor from "@/_i18n/es/components/blog/ShgcClimateAdvisor";
 import WindowLabelDecoder from "@/_i18n/es/components/blog/WindowLabelDecoder";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 const SLUG = "u-factor-and-shgc-explained";
 const article = blogArticles.find(a => a.slug === SLUG)!;
@@ -106,7 +106,7 @@ export default function Page() {
       __html: JSON.stringify(s)
     }} />)}
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["U-factor rates heat loss (lower is better); SHGC rates solar heat gain (lower keeps you cool, higher keeps you warm).", "U-factor controls your winter heating bill; SHGC controls summer overheating. They are set independently by the Low-E coating.", "R-value is just 1 divided by U-factor. US U-factor x 5.678 = metric U-value, so always check the units.", "Match SHGC to climate: 0.25 or less for hot zones, 0.40+ on south glass for cold zones.", "Spec the center-of-glass number with your glass supplier; the whole-window number also depends on the frame."]} />
+        <TLDRBox takeaways={["El factor U mide la pérdida de calor (cuanto menor, mejor); el FS (Factor Solar) mide la ganancia de calor solar (un valor bajo mantiene el ambiente fresco; un valor alto, cálido).", "El factor U controla su factura de calefacción en invierno; el FS (Factor Solar) controla el sobrecalentamiento en verano. El recubrimiento de vidrio de baja emisividad (Low-E) los determina de forma independiente.", "El valor R es simplemente 1 dividido por el factor U. El factor U estadounidense × 5,678 = valor U métrico, por lo que siempre verifique las unidades.", "Ajuste el FS (Factor Solar) según el clima: 0,25 o menos para zonas cálidas, 0,40 o más en acristalamiento orientado al sur para zonas frías.", "Especifique el valor de centro de hoja con su proveedor de vidrio; el valor de ventana completa también depende del marco."]} />
 
         <section id="verdict">
           <h2>El veredicto en 30 segundos</h2>

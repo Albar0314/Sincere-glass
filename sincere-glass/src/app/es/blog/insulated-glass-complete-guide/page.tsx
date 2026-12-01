@@ -8,7 +8,7 @@ import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
 import CostDisclaimer from "@/_i18n/es/components/blog/CostDisclaimer";
 import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCards";
 import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 import IGUConfigurator from "@/_i18n/es/components/blog/article-26/IGUConfigurator";
 import ThermalPerformanceChart from "@/_i18n/es/components/blog/article-26/ThermalPerformanceChart";
@@ -92,7 +92,7 @@ export default function Page() {
       __html: JSON.stringify(s)
     }} />)}
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["An IGU (Insulated Glass Unit) is a sealed multi-pane assembly with a gas or air cavity. The sealed cavity is the entire point: it adds thermal resistance that monolithic glass cannot.", "U-value is the single most-cited spec. A plain double IGU runs around 2.7 W/m2K. Add Low-E and argon and it drops to 1.3. Triple IGU with dual Low-E hits 0.6 to 0.8.", "The five components (2 to 3 glass lites, spacer bar, desiccant, primary PIB seal, secondary silicone seal) each decide a different failure mode. The secondary seal decides 25-year life.", "For cold climates (Zone 5 and above, or Chinese severe-cold regions) the right spec is triple IGU with argon and dual Low-E (U below 1.0). For temperate climates, double IGU with Low-E and argon (U around 1.3) is the honest choice. Hot climates optimize for low SHGC, not low U.", "Jumbo IGUs above 3 m x 6 m require upgraded spacer rigidity, structural glass, and certified autoclave bonding. Our Wuhan facility manufactures to 3.3 m x 15 m on dedicated jumbo lines."]} />
+        <TLDRBox takeaways={["Una UVA (Unidad de Vidrio Aislante) es un conjunto sellado de múltiples hojas con una cámara de gas o aire. La cámara sellada es el elemento clave: aporta una resistencia térmica que el vidrio monolítico no puede ofrecer.", "El valor U es la especificación más citada. Una UVA (Unidad de Vidrio Aislante) doble estándar ronda los 2,7 W/m²K. Con vidrio de baja emisividad (Low-E) y relleno de argón, baja a 1,3. Una UVA (Unidad de Vidrio Aislante) triple con doble Low-E alcanza de 0,6 a 0,8.", "Los cinco componentes (2 a 3 hojas de vidrio, perfil separador, desecante, sello primario de PIB y sello secundario de silicona) determinan cada uno un modo de fallo distinto. El sello secundario define la vida útil de 25 años.", "Para climas fríos (Zona 5 en adelante, o regiones de frío severo en China), la especificación correcta es triple acristalamiento con relleno de argón y doble vidrio de baja emisividad (Low-E) (valor U inferior a 1,0). Para climas templados, el doble acristalamiento con Low-E y argón (valor U en torno a 1,3) es la elección más adecuada. Los climas cálidos priorizan un FS (Factor Solar) bajo, no un valor U bajo.", "Las UVA (Unidades de Vidrio Aislante) jumbo de más de 3 m × 6 m requieren mayor rigidez del perfil separador, vidrio estructural y unión certificada en autoclave. Nuestra instalación en Wuhan fabrica hasta 3,3 m × 15 m en líneas dedicadas a vidrio jumbo."]} />
 
         <h2 id="verdict">El Veredicto en 60 Segundos</h2>
         <p>
@@ -324,7 +324,7 @@ export default function Page() {
 
         <FAQ items={faqItems} title="Preguntas Frecuentes" />
 
-        <RelatedProductsCards slugs={["insulated-glass", "low-e-glass", "laminated-glass"]} heading="Products commonly specified as or with IGU construction" />
+        <RelatedProductsCards slugs={["insulated-glass", "low-e-glass", "laminated-glass"]} heading="Productos habitualmente especificados como o con construcción UVA (Unidad de Vidrio Aislante)" />
             {/* SG-CLUSTER-HUB-V1 */}
       <ClusterHub pillarSlug="insulated-glass-complete-guide" />
     </BlogArticleLayout>

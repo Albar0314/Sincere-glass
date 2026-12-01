@@ -21,7 +21,7 @@ export default function EnamelHero() {
             opacity: loaded ? 1 : 0,
             transition: "opacity 600ms 100ms"
           }}>
-              <Link href="/products" className="hover:text-white/70 transition-colors">Products</Link>
+              <Link href="/products" className="hover:text-white/70 transition-colors">Productos</Link>
               <span>/</span><span className="text-white/70">Vidrio esmaltado</span>
             </div>
             <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-[1.1] tracking-tight" style={{

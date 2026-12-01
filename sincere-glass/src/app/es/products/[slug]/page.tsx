@@ -81,7 +81,7 @@ export default function ProductDetailPage({
         <section className="bg-brand-dark pt-28 pb-16 md:pt-32 md:pb-20">
           <div className="max-w-7xl mx-auto px-6 md:px-12">
             <div className="flex items-center gap-2 text-sm text-white/40 mb-4">
-              <Link href="/products" className="hover:text-white/70 transition-colors">Products</Link>
+              <Link href="/products" className="hover:text-white/70 transition-colors">Productos</Link>
               <span>/</span>
               <span className="text-white/70">{product.name}</span>
             </div>

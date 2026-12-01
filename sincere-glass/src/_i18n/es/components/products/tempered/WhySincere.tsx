@@ -93,7 +93,7 @@ export default function WhySincere() {
         </div>
 
         <div className="mt-8">
-          <InlineQuoteCTA text="Ready to compare? Send us your specs and we will beat any like-for-like quote." product="tempered" />
+          <InlineQuoteCTA text="¿Listo para comparar? Envíenos sus especificaciones y superaremos cualquier cotización equivalente." product="tempered" />
         </div>
       </div>
     </section>;

@@ -9,7 +9,7 @@ import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCard
 import SupplierVerificationScorecard from "@/_i18n/es/components/blog/article-13/SupplierVerificationScorecard";
 import IncotermsExplorer from "@/_i18n/es/components/blog/article-13/IncotermsExplorer";
 import ContainerLoadCalculator from "@/_i18n/es/components/blog/article-13/ContainerLoadCalculator";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 const article = blogArticles.find(a => a.slug === "how-to-import-glass-from-china")!;
 export const metadata = {

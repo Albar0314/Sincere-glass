@@ -115,7 +115,7 @@ export default function ProductDetailClient({
           opacity: appVisible ? 1 : 0,
           transform: appVisible ? "translateY(0)" : "translateY(16px)"
         }}>
-            Applications
+            Aplicaciones
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {product.applications.map((app, i) => <div key={app} className="flex items-center gap-3 p-4 rounded-lg bg-brand-lighter" style={{

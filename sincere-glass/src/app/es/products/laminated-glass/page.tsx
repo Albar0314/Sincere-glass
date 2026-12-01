@@ -113,7 +113,7 @@ export default function LaminatedGlassPage() {
 
         <div className="py-10 bg-brand-dark">
           <div className="max-w-5xl mx-auto px-6 md:px-12">
-            <InlineQuoteCTA text="Need a specific laminated glass configuration? Tell us your requirements." product="laminated" variant="dark" />
+            <InlineQuoteCTA text="¿Necesita una configuración específica de vidrio laminado? Indíquenos sus requisitos." product="laminated" variant="dark" />
           </div>
         </div>
 
@@ -122,14 +122,14 @@ export default function LaminatedGlassPage() {
         <WhySincereLam />
         <section className="py-8 bg-brand-lighter">
         <div className="max-w-5xl mx-auto px-6 md:px-12">
-          <ProductEquipmentShowcase categoryKey="laminating" heading="140 °C, 12 bar, 2.5 hours in our autoclave" tagline="Two high-pressure autoclaves — one at jumbo 3.3 m × 15 m capacity." />
+          <ProductEquipmentShowcase categoryKey="laminating" heading="140 °C, 12 bar, 2,5 horas en nuestro autoclave" tagline="Two high-pressure autoclaves — one at jumbo 3.3 m × 15 m capacity." />
         </div>
         </section>
         <LaminatedSpecs />
 
         <div className="bg-white pb-8">
           <div className="max-w-5xl mx-auto px-6 md:px-12">
-            <InlineQuoteCTA text="Ready to order? We respond with a detailed quote within 24 hours." product="laminated" />
+            <InlineQuoteCTA text="¿Listo para hacer su pedido? Respondemos con una cotización detallada en 24 horas." product="laminated" />
           </div>
         </div>
 

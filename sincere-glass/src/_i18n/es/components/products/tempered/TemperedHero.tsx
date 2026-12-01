@@ -26,7 +26,7 @@ export default function TemperedHero() {
         opacity: loaded ? 1 : 0,
         transition: "opacity 600ms 100ms"
       }}>
-          <Link href="/products" className="hover:text-white/70 transition-colors">Products</Link>
+          <Link href="/products" className="hover:text-white/70 transition-colors">Productos</Link>
           <span>/</span>
           <span className="text-white/70">Vidrio templado</span>
         </div>

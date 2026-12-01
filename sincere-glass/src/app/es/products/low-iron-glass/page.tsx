@@ -284,7 +284,7 @@ export default function LowIronGlassProductPage() {
               <p className="mt-1.5 text-xs text-slate-600">Física óptica, límites de Fe2O3, reglas de espesor y aplicaciones arquitectónicas completas.</p>
             </Link>
             <Link href="/blog/low-iron-glass-vs-clear-glass" className="rounded-xl border border-slate-200 bg-white p-5 transition hover:border-sky-400 hover:shadow-md">
-              <div className="text-xs font-semibold uppercase text-sky-700">Comparison</div>
+              <div className="text-xs font-semibold uppercase text-sky-700">Comparativa</div>
               <div className="mt-1 font-bold text-slate-900">Vidrio Extraclaro vs. Vidrio Flotado Transparente Estándar</div>
               <p className="mt-1.5 text-xs text-slate-600">Color de canto comparativo, curvas de VLT (Transmitancia de Luz Visible) y cuándo el vidrio flotado transparente estándar es suficiente.</p>
             </Link>

@@ -1,4 +1,4 @@
-import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -75,7 +75,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={['Annealed glass is "regular" float glass — the raw material. It has essentially no residual stress and breaks into dangerous shards.', 'Tempered glass is annealed glass that has been reheated and rapidly cooled, giving it 4-5× the strength and a safe granular breakage pattern.', 'Most modern building codes (IBC §2406, GB 50210, EN 12600) forbid annealed glass in "safety glazing hazardous locations" — doors, shower walls, low windows, railings.', 'Annealed is still the correct choice for interior framed artwork, non-safety-location windows above 4ft from the floor, and when the buyer needs to cut/drill the glass themselves.', 'FOB Wuhan reference pricing: annealed 6mm ~$5-8/m², tempered 6mm ~$18-22/m² — the premium is roughly 3× for the safety upgrade.']} />
+        <TLDRBox takeaways={["El vidrio recocido es el vidrio flotado \"estándar\" — la materia prima. Tiene prácticamente cero tensión residual y se rompe en fragmentos peligrosos.", "El vidrio templado es vidrio recocido que ha sido recalentado y sometido a enfriamiento rápido, lo que le confiere entre 4 y 5 veces más resistencia y un patrón de rotura granular seguro.", "La mayoría de los códigos de construcción modernos (IBC (Código Internacional de Construcción) §2406, GB 50210, EN 12600) prohíben el vidrio recocido en \"zonas de acristalamiento de seguridad peligrosas\" — puertas, mamparas de ducha, ventanas bajas y barandillas de vidrio.", "El vidrio recocido sigue siendo la opción correcta para obras de arte enmarcadas en interiores, ventanas fuera de zonas de seguridad situadas a más de 4 ft del suelo y cuando el comprador necesita cortar o perforar el vidrio por su cuenta.", "Precios de referencia FOB Wuhan: vidrio recocido 6mm ~$5-8/m², vidrio templado 6mm ~$18-22/m² — la prima es de aproximadamente 3× por la mejora en seguridad."]} />
 
         <p>
           "¿Cuál es la diferencia entre el vidrio templado y el vidrio normal?" es una de las preguntas más frecuentes que recibimos de compradores nuevos. La respuesta breve: <strong>el vidrio normal es

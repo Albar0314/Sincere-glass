@@ -6,7 +6,7 @@
  */
 
 import Link from "@/_i18n/es/components/LocalizedLink";
-import { getAllArticles, CATEGORY_LABELS } from '@/lib/blog-registry';
+import { getAllArticles, CATEGORY_LABELS } from "@/_i18n/es/lib/blog-registry";
 export default function BlogTeaserLive() {
   const articles = getAllArticles().slice(0, 3);
   const formatDate = (d: string) => new Date(d).toLocaleDateString('en-US', {

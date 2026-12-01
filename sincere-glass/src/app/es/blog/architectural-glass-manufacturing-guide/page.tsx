@@ -1,4 +1,4 @@
-import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -69,7 +69,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={['Three main fabrication processes convert raw annealed glass into finished architectural products: tempering (thermal), lamination (chemical bonding), and IGU assembly (sealed system).', 'Each process targets a different buyer concern: tempering for safety strength, lamination for fragment retention and acoustic, IGU for energy performance.', 'Most modern buildings use glass that has been through 2-3 of these processes — a Low-E laminated IGU, for example, goes through all three.', "Few mid-tier factories run all three in-house. Single-source production matters for combined products — cross-factory handling creates quality risk.", 'Our 20,000 m² Wuhan facility runs all 3 processes on dedicated lines (2 tempering furnaces, 2 lamination autoclaves, 2 IGU lines) — among the largest multi-process capability in Hubei province.']} />
+        <TLDRBox takeaways={["Tres procesos principales de fabricación transforman el vidrio recocido en bruto en productos arquitectónicos terminados: el templado (térmico), el laminado (unión química) y el ensamblaje de UVA (Unidad de Vidrio Aislante) (sistema sellado).", "Cada proceso responde a una preocupación diferente del comprador: el templado para la resistencia de seguridad, el laminado para la retención de fragmentos y el aislamiento acústico, y la UVA (Unidad de Vidrio Aislante) para el rendimiento energético.", "La mayoría de los edificios modernos utilizan vidrio que ha pasado por 2 o 3 de estos procesos: una UVA (Unidad de Vidrio Aislante) de vidrio laminado de baja emisividad (Low-E), por ejemplo, atraviesa los tres.", "Pocas fábricas de gama media ejecutan los tres procesos internamente. La producción de fuente única es determinante para los productos combinados: la manipulación entre distintas fábricas genera riesgo de calidad.", "Nuestra instalación de 20.000 m² en Wuhan ejecuta los 3 procesos en líneas dedicadas (2 hornos de templado, 2 autoclaves de laminado, 2 líneas de UVA (Unidad de Vidrio Aislante)) — una de las mayores capacidades multiproceso de la provincia de Hubei."]} />
 
         <p>
           La mayoría del contenido dirigido al comprador trata el vidrio arquitectónico como una <em>product</em> — vidrio templado,

@@ -7,7 +7,7 @@ import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCard
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
 import CostDisclaimer from "@/_i18n/es/components/blog/CostDisclaimer";
 import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 import GasConductivityComparator from "@/_i18n/es/components/blog/article-28/GasConductivityComparator";
 import CavityWidthOptimizer from "@/_i18n/es/components/blog/article-28/CavityWidthOptimizer";
@@ -99,7 +99,7 @@ export default function Page() {
       __html: JSON.stringify(s)
     }} />)}
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["Argon is the right fill for 95% of IGU orders. Spec 90% minimum at 12-16mm cavity width.", "Krypton is only worth the 10x premium when the cavity must stay below 10mm - a Passive House retrofit or slim-profile curtain wall.", "Krypton optimizes at 8-10mm; argon optimizes at 14-16mm. At 20mm both give the same U-value.", "Every IGU leaks. Dual-seal with PIB primary and silicone secondary hits 0.3-0.7% argon loss per year under EN 1279-3.", "Xenon is thermally superior and commercially irrelevant - price it against a better Low-E coating or an extra pane instead."]} />
+        <TLDRBox takeaways={["El relleno de argón es la opción correcta para el 95% de los pedidos de UVA (Unidad de Vidrio Aislante). Especifique un mínimo del 90% con una anchura de cámara de 12-16mm.", "El relleno de criptón solo justifica la prima de 10x cuando la cámara debe mantenerse por debajo de 10mm — como en una rehabilitación Passive House o un muro cortina de perfil delgado.", "El criptón se optimiza a 8-10mm; el argón se optimiza a 14-16mm. A 20mm ambos ofrecen el mismo valor U.", "Toda UVA (Unidad de Vidrio Aislante) tiene pérdidas. El doble sello con PIB primario y silicona secundaria alcanza una pérdida de argón de 0,3-0,7% anual conforme a EN 1279-3.", "El xenón es térmicamente superior y comercialmente irrelevante — su coste se justifica mejor frente a un recubrimiento de baja emisividad (Low-E) mejorado o una hoja adicional."]} />
 
         <section id="verdict">
           <h2>El veredicto en 30 segundos</h2>

@@ -90,7 +90,7 @@ export default function InsulatedGlassPage() {
 
         <div className="py-10 bg-brand-dark">
           <div className="max-w-5xl mx-auto px-6 md:px-12">
-            <InlineQuoteCTA text="Planning an energy-efficient building? Get a quote for custom IGUs." product="insulated" variant="dark" />
+            <InlineQuoteCTA text="¿Planifica un edificio energéticamente eficiente? Obtenga cotización para UVA (Unidad de Vidrio Aislante) a medida." product="insulated" variant="dark" />
           </div>
         </div>
 
@@ -123,7 +123,7 @@ export default function InsulatedGlassPage() {
         <WhySincereIGU />
         <section className="py-8 bg-brand-lighter">
         <div className="max-w-5xl mx-auto px-6 md:px-12">
-          <ProductEquipmentShowcase categoryKey="insulating" heading="Dual-seal IGU assembly, automated argon fill" tagline="Two IG lines including one ultra-large automatic argon-fill unit." />
+          <ProductEquipmentShowcase categoryKey="insulating" heading="Ensamblaje de UVA (Unidad de Vidrio Aislante) con doble sello, relleno de argón automatizado" tagline="Two IG lines including one ultra-large automatic argon-fill unit." />
         </div>
       </section>
         <InsulatedSpecs />
@@ -133,7 +133,7 @@ export default function InsulatedGlassPage() {
 
         <div className="bg-brand-lighter pb-8">
           <div className="max-w-5xl mx-auto px-6 md:px-12">
-            <InlineQuoteCTA text="Ready to specify? Send us your glazing schedule for a precise quote." product="insulated" />
+            <InlineQuoteCTA text="¿Listo para especificar? Envíenos su planilla de acristalamiento para una cotización precisa." product="insulated" />
           </div>
         </div>
 

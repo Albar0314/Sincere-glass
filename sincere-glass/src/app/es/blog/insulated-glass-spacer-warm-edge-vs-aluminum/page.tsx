@@ -7,7 +7,7 @@ import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCard
 import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
 import FAQ from "@/_i18n/es/components/blog/blocks/FAQ";
 import Link from "@/_i18n/es/components/LocalizedLink";
-import { blogArticles } from "@/lib/blog-registry";
+import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import { makeAlternates } from "@/lib/i18n";
 import SpacerConductivityComparator from "@/_i18n/es/components/blog/article-30/SpacerConductivityComparator";
 import SpacerCondensationChecker from "@/_i18n/es/components/blog/article-30/SpacerCondensationChecker";
@@ -102,7 +102,7 @@ export default function Page() {
           </strong>{" "}
           El perfil separador es el marco metálico o polimérico que mantiene las dos hojas separadas en el borde de una unidad de vidrio aislante. El aluminio conduce el calor, generando una franja fría en el perímetro del vidrio por donde se pierde energía y aparece primero la condensación. Los perfiles separadores de borde cálido sustituyen esa barra conductora por un material de baja conductividad, elevando la temperatura del borde unos pocos grados. Esa es, en esencia, la decisión.
         </p>
-        <TLDRBox takeaways={["The spacer sets the glass apart at the edge; aluminum conducts heat and makes a cold edge, warm edge spacers do not.", "Warm edge raises the edge-of-glass temperature a few degrees Celsius, which cuts edge condensation and modestly improves the whole-window U-factor.", "Psi-value is the number to compare: aluminum around 0.08 W/mK, good warm edge around 0.03.", "If the climate is cold or the interior is humid, specify warm edge. If the climate is mild and budget rules, aluminum is acceptable.", "Foam and TPS are the warmest; stainless steel is the cheapest warm edge step up from aluminum."]} />
+        <TLDRBox takeaways={["El perfil separador mantiene las hojas de vidrio a distancia en el canto; el aluminio conduce el calor y genera un borde frío, mientras que los perfiles separadores de borde cálido no lo hacen.", "El perfil separador de borde cálido eleva la temperatura en el canto del vidrio unos pocos grados Celsius, lo que reduce la condensación en el borde y mejora moderadamente el factor U de la ventana completa.", "El valor Psi es el número a comparar: el aluminio ronda los 0,08 W/mK, un buen perfil separador de borde cálido ronda los 0,03.", "Si el clima es frío o el interior es húmedo, especifique borde cálido. Si el clima es templado y el presupuesto es determinante, el aluminio es aceptable.", "La espuma y el TPS son los más cálidos; el acero inoxidable es la opción de perfil separador de borde cálido más económica por encima del aluminio."]} />
 
         <h2 id="what-spacer-does">Qué hace realmente el perfil separador</h2>
         <p>
@@ -176,7 +176,7 @@ export default function Page() {
           Nuestras líneas de vidrio aislante trabajan con opciones de perfil separador de aluminio y de borde cálido en las mismas unidades, incluidos tamaños jumbo de hasta 3,3 m x 15 m dentro de los límites estructurales de cada sistema de perfil separador. Indíquenos el clima, las condiciones interiores y el objetivo de rendimiento, y le recomendaremos un perfil separador y una composición completa, en lugar de dejarlo como una simple línea en su pedido.
         </p>
         <InlineQuoteCTA variant="default" />
-        <RelatedProductsCards slugs={["insulated-glass", "low-e-glass"]} heading="Related products" />
+        <RelatedProductsCards slugs={["insulated-glass", "low-e-glass"]} heading="Productos relacionados" />
 
         <FAQ items={faqItems} />
       </BlogArticleLayout>

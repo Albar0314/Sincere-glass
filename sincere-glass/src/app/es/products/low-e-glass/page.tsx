@@ -93,17 +93,17 @@ export default function LowEGlassPage() {
         <LowEHero />
         <WhatIsLowE />
         <HeatFlowDiagram />
-        <div className="py-10 bg-brand-dark"><div className="max-w-5xl mx-auto px-6 md:px-12"><InlineQuoteCTA text="Building an energy-efficient project? Get a quote for Low-E glass." product="low-e" variant="dark" /></div></div>
+        <div className="py-10 bg-brand-dark"><div className="max-w-5xl mx-auto px-6 md:px-12"><InlineQuoteCTA text="¿Desarrolla un proyecto de alta eficiencia energética? Obtenga cotización para vidrio de baja emisividad (Low-E)." product="low-e" variant="dark" /></div></div>
         <CoatingComparison />
         <SeasonalPerformance />
         <WhySincereLowE />
         <section className="py-8 bg-brand-lighter">
         <div className="max-w-5xl mx-auto px-6 md:px-12">
-          <ProductEquipmentShowcase categoryKey="tempering" heading="Low-E panels tempered in-house, no third-party handoff" tagline="Coated glass arrives at our Wuhan plant and is cut, edged, and tempered on-site before shipping." />
+          <ProductEquipmentShowcase categoryKey="tempering" heading="Hojas de baja emisividad (Low-E) templadas en planta, sin intermediarios externos" tagline="Coated glass arrives at our Wuhan plant and is cut, edged, and tempered on-site before shipping." />
         </div>
       </section>
         <LowESpecs />
-        <div className="bg-white pb-8"><div className="max-w-5xl mx-auto px-6 md:px-12"><InlineQuoteCTA text="Tell us your thermal targets and we will recommend the right Low-E configuration." product="low-e" /></div></div>
+        <div className="bg-white pb-8"><div className="max-w-5xl mx-auto px-6 md:px-12"><InlineQuoteCTA text="Indíquenos sus objetivos térmicos y le recomendaremos la configuración de vidrio de baja emisividad (Low-E) más adecuada." product="low-e" /></div></div>
         <LowEApps />
         <LowEFAQ faqItems={faqItems} />
         {/* SG-FACTORY-VIDEOS-202612 */}

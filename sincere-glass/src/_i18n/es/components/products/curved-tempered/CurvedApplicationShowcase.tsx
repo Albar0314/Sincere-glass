@@ -106,7 +106,7 @@ export default function CurvedApplicationShowcase() {
   return <div className="rounded-2xl border border-[#3A4250]/40 bg-[#1C1F26] overflow-hidden">
       <div className="px-6 py-5 border-b border-[#3A4250]/40">
         <div className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold mb-1">
-          Applications
+          Aplicaciones
         </div>
         <h3 className="text-xl font-semibold text-[#F2F0ED] m-0">
           Aplicaciones donde se especifica vidrio templado curvado

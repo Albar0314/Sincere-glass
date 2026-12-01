@@ -1,4 +1,4 @@
-import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import Link from "next/link";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
@@ -74,7 +74,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={['Architectural glass splits into 5 functional families: annealed (raw), tempered (safety strength), laminated (safety retention), insulated (energy), and coated (Low-E / decorative).', 'The selection logic is not about "which is best" — it is about which failure mode you cannot accept: impact injury, falling fragments, heat loss, or UV damage.', 'Most modern buildings use 2-3 types in combination (e.g., tempered doors + laminated overhead + insulated windows). Few projects spec a single type throughout.', 'Our 20,000 m² facility produces all 5 families in-house, including combined laminated-IGU on our 3m × 15m jumbo lines — among the largest in Hubei province.', 'This guide covers all 5 families, links to deep-dive comparison articles, and ends with an interactive selector tool and a procurement checklist.']} />
+        <TLDRBox takeaways={["El vidrio arquitectónico se divide en 5 familias funcionales: recocido (en bruto), templado (resistencia de seguridad), laminado (retención ante rotura), aislante (eficiencia energética) y con recubrimiento (baja emisividad / decorativo).", "La lógica de selección no se basa en \"cuál es el mejor\", sino en qué modo de fallo no puede aceptar: lesiones por impacto, caída de fragmentos, pérdida de calor o daño por radiación UV.", "La mayoría de los edificios modernos emplean entre 2 y 3 tipos en combinación (por ejemplo, puertas de vidrio templado + acristalamiento laminado en cubierta + ventanas con vidrio aislante). Pocos proyectos especifican un único tipo en toda la obra.", "Nuestra instalación de 20.000 m² produce las 5 familias en planta propia, incluido el laminado combinado con UVA (Unidad de Vidrio Aislante) en nuestras líneas jumbo de 3 m × 15 m — una de las mayores capacidades de la provincia de Hubei.", "Esta guía abarca las 5 familias, incluye enlaces a artículos comparativos detallados y concluye con una herramienta de selección interactiva y una lista de verificación para adquisiciones."]} />
 
         <p>
           "¿Qué tipo de vidrio debo usar?" es una pregunta sin respuesta universal: depende
