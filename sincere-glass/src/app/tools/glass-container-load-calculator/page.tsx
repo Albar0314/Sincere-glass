@@ -1,6 +1,8 @@
 // src/app/tools/glass-container-load-calculator/page.tsx
 
 import type { Metadata } from "next";
+import YouTubeEmbed from "@/components/YouTubeEmbed";
+import VideoSchema from "@/components/VideoSchema";
 import Link from "next/link";
 import ContainerLoadTool from "@/components/tools/ContainerLoadTool";
 import { getToolBySlug } from "@/lib/tools-registry";
@@ -119,7 +121,32 @@ export default function Page() {
         </div>
       </section>
 
+            {/* SG-FACTORY-VIDEOS-202612 */}
       <section className="py-10 px-4 sm:px-6 lg:px-8 border-t border-[#3A4250]/40">
+        <div className="max-w-3xl mx-auto">
+          <p className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold mb-2">Factory loading &amp; dispatch</p>
+          <h2 className="text-xl md:text-2xl font-bold text-[#F2F0ED] mb-6">
+            Real rack loading and dispatch at our Wuhan plant
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div>
+              <div className="rounded-xl overflow-hidden">
+                <YouTubeEmbed videoId="aKs0cPhugtk" title="Vacuum lifter handling insulated glass onto transport A-frame" aspectRatio="16/9" />
+                <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Overhead vacuum lifter transferring finished large-format insulated glass units onto steel A-frame transport racks at Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
+              </div>
+              <p className="mt-2.5 text-xs text-[#8B95A5]">Overhead vacuum lifter transferring finished insulated glass units onto steel A-frame transport racks.</p>
+            </div>
+            <div>
+              <div className="rounded-xl overflow-hidden">
+                <YouTubeEmbed videoId="7jN6dhjsXls" title="Loaded glass transport truck departing Wuhan factory gate" aspectRatio="16/9" />
+                <VideoSchema videoId="7jN6dhjsXls" name="Loaded glass transport truck departing Wuhan factory gate" description="Finished architectural glass order loaded onto a transport truck and departing the Sincere Glass factory gate in Wuhan, China." uploadDate="2026-12-01" />
+              </div>
+              <p className="mt-2.5 text-xs text-[#8B95A5]">Loaded architectural glass shipment departing directly from our Wuhan factory gate.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+<section className="py-10 px-4 sm:px-6 lg:px-8 border-t border-[#3A4250]/40">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-xl md:text-2xl font-bold text-[#F2F0ED] mb-6">
             Frequently asked questions

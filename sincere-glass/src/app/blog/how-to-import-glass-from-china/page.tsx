@@ -4,6 +4,8 @@ import BlogArticleLayout, {
   type TOCItem,
 } from "@/components/blog/BlogArticleLayout";
 import TLDRBox from "@/components/blog/TLDRBox";
+import YouTubeEmbed from "@/components/YouTubeEmbed";
+import VideoSchema from "@/components/VideoSchema";
 import { FAQ, TechNote } from "@/components/blog/blocks";
 import CostDisclaimer from "@/components/blog/CostDisclaimer";
 import LeadMagnetCTA from "@/components/blog/LeadMagnetCTA";
@@ -366,6 +368,16 @@ export default function Page() {
 
         <h2 id="faq">Frequently asked questions</h2>
 
+        {/* SG-FACTORY-VIDEOS-202612 */}
+        <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Wuhan Factory Footage</p>
+          <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Factory Footage: Direct Truck Dispatch from Our Wuhan Gate</h3>
+          <p className="text-sm text-[#8B95A5] mb-4">Loaded architectural glass shipment departing directly from our Wuhan factory gate.</p>
+          <div className="rounded-lg overflow-hidden">
+            <YouTubeEmbed videoId="7jN6dhjsXls" title="Loaded glass transport truck departing Wuhan factory gate" aspectRatio="16/9" />
+            <VideoSchema videoId="7jN6dhjsXls" name="Loaded glass transport truck departing Wuhan factory gate" description="Finished architectural glass order loaded onto a transport truck and departing the Sincere Glass factory gate in Wuhan, China." uploadDate="2026-12-01" />
+          </div>
+        </div>
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={article.relatedProductSlugs || []} />

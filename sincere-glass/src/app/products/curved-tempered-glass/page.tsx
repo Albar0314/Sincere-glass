@@ -263,6 +263,14 @@ export default function CurvedTemperedGlassPage() {
             </div>
             <p className="mt-3 text-xs text-[#8B95A5]">Float glass loaded, heated past softening, bent to the target radius, and air-quenched on our curved tempering furnace.</p>
           </div>
+          {/* SG-FACTORY-VIDEOS-202612 */}
+          <div className="mt-10">
+            <div className="rounded-xl overflow-hidden">
+              <YouTubeEmbed videoId="_e_i5xgG_8g" title="Curved insulated glass secondary silicone edge sealing" aspectRatio="16/9" />
+              <VideoSchema videoId="_e_i5xgG_8g" name="Curved insulated glass secondary silicone edge sealing" description="Pneumatic secondary structural silicone edge sealing on curved tempered insulated glass units at the Sincere Glass Wuhan production floor." uploadDate="2026-12-01" duration="PT28S" />
+            </div>
+            <p className="mt-3 text-xs text-[#8B95A5]">Secondary structural silicone edge sealing applied to curved tempered insulated glass units on our Wuhan floor.</p>
+          </div>
 
         </div>
       </section>

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import YouTubeEmbed from "@/components/YouTubeEmbed";
+import VideoSchema from "@/components/VideoSchema";
 import Image from "next/image";
 import Link from "next/link";
 import BlogArticleLayout, {
@@ -599,6 +601,16 @@ export default function LowIronGlassSuppliersPage() {
           <strong>Evaluating Chinese ultra-clear glass factories?</strong> Explore our <Link href="/products/low-iron-glass" className="text-[#DAA745] underline">Sincere Glass low iron glass manufacturing capabilities</Link> for direct 20,000 m2 Wuhan plant specs, MOQ terms, and sample requests.
         </div>
 
+        {/* SG-FACTORY-VIDEOS-202612 */}
+        <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Wuhan Factory Footage</p>
+          <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Factory Footage: Finished Glass A-Frame Warehouse Staging</h3>
+          <p className="text-sm text-[#8B95A5] mb-4">Finished safety glass panels staged on steel A-frame racks in our Wuhan finished-goods warehouse.</p>
+          <div className="rounded-lg overflow-hidden">
+            <YouTubeEmbed videoId="ISj_xLTZYEc" title="Finished architectural glass A-frame rack storage" aspectRatio="16/9" />
+            <VideoSchema videoId="ISj_xLTZYEc" name="Finished architectural glass A-frame rack storage" description="Finished architectural safety glass panels organized on heavy-duty steel A-frame racks inside the Sincere Glass Wuhan warehouse before dispatch." uploadDate="2026-12-01" duration="PT10S" />
+          </div>
+        </div>
         <FAQ items={faqItems} title="Frequently Asked Questions About Low Iron Glass Suppliers" />
 
         <LeadMagnetCTA

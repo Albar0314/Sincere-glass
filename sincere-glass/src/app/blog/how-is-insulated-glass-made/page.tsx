@@ -1,4 +1,6 @@
 import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import YouTubeEmbed from "@/components/YouTubeEmbed";
+import VideoSchema from "@/components/VideoSchema";
 import BlogArticleLayout, {
   generateArticleMetadata,
   articleJsonLd,
@@ -383,6 +385,16 @@ export default function Page() {
             Read: Warm Edge vs Aluminum Spacers &rarr;
           </a>
         </aside>
+        {/* SG-FACTORY-VIDEOS-202612 */}
+        <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Wuhan Factory Footage</p>
+          <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Factory Footage: Vacuum Lifter Handling Finished IGUs</h3>
+          <p className="text-sm text-[#8B95A5] mb-4">Overhead vacuum lifter transferring finished insulated glass units onto steel A-frame transport racks.</p>
+          <div className="rounded-lg overflow-hidden">
+            <YouTubeEmbed videoId="aKs0cPhugtk" title="Vacuum lifter handling insulated glass onto transport A-frame" aspectRatio="16/9" />
+            <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Overhead vacuum lifter transferring finished large-format insulated glass units onto steel A-frame transport racks at Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
+          </div>
+        </div>
         <FAQ items={buyerFaqItems} />
 
         

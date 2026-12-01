@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import YouTubeEmbed from "@/components/YouTubeEmbed";
+import VideoSchema from "@/components/VideoSchema";
 import BlogArticleLayout, {
   generateArticleMetadata,
   articleJsonLd,
@@ -545,6 +547,16 @@ export default function Page() {
       </p>
 
       {/* ─────────────────────────────────────────────────────────── */}
+      {/* SG-FACTORY-VIDEOS-202612 */}
+      <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
+        <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Wuhan Factory Footage</p>
+        <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Factory Verification: Sincere Glass Wuhan Plant Entrance</h3>
+        <p className="text-sm text-[#8B95A5] mb-4">Exterior gate of our Wuhan architectural glass manufacturing facility in Hannan District, Hubei.</p>
+        <div className="rounded-lg overflow-hidden">
+          <YouTubeEmbed videoId="HIUzIrgjsyk" title="Sincere Glass Wuhan factory entrance" aspectRatio="16/9" />
+          <VideoSchema videoId="HIUzIrgjsyk" name="Sincere Glass Wuhan factory entrance" description="Exterior entrance of the Sincere Glass (Wuhan Xincheng Glass Co., Ltd.) architectural glass manufacturing facility in Wuhan, Hubei, China." uploadDate="2026-12-01" duration="PT8S" />
+        </div>
+      </div>
       <FAQ items={buyerFaq} title="Buyer FAQ" />
 
       {/* ─────────────────────────────────────────────────────────── */}

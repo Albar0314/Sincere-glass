@@ -89,6 +89,16 @@ export default function InsulatedGlassPage() {
               <YouTubeEmbed videoId="qcSV4WG8nL0" title="Dual-seal IGU production line" aspectRatio="16/9" autoLoad />
               <VideoSchema videoId="qcSV4WG8nL0" name="Dual-seal insulated glass production line" description="Insulated glass unit assembly on the dual-seal production line at Sincere Glass Wuhan." uploadDate="2026-11-03" duration="PT20S" /> {/* SG-PRODUCT-VIDEO-SCHEMA-V1 */}
             </div>
+            {/* SG-FACTORY-VIDEOS-202612 */}
+            <div className="mt-10">
+              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">Finished IGU handling</p>
+              <h3 className="font-display text-xl md:text-2xl font-bold text-white mb-2">Vacuum lifter loading onto A-frame racks</h3>
+              <p className="mb-4 text-sm text-white/60">Overhead vacuum lifter transferring finished insulated glass units onto steel A-frame transport racks.</p>
+              <div className="rounded-xl overflow-hidden">
+                <YouTubeEmbed videoId="aKs0cPhugtk" title="Vacuum lifter handling insulated glass onto transport A-frame" aspectRatio="16/9" />
+                <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Overhead vacuum lifter transferring finished large-format insulated glass units onto steel A-frame transport racks at Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
+              </div>
+            </div>
           </div>
         </section>
 

@@ -1,4 +1,6 @@
 import FactoryBrollLoop from '@/components/FactoryBrollLoop';
+import YouTubeEmbed from "@/components/YouTubeEmbed";
+import VideoSchema from "@/components/VideoSchema";
 
 export default function CompanySnapshot() {
   return (
@@ -33,6 +35,15 @@ export default function CompanySnapshot() {
             <div className="text-3xl md:text-5xl font-bold text-[#DAA745] mb-1">15+</div>
             <div className="text-xs md:text-sm text-[#F2F0ED]/80">years in production</div>
           </div>
+        </div>
+        {/* SG-FACTORY-VIDEOS-202612 */}
+        <div className="mt-10 max-w-2xl">
+          <p className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold mb-2">Factory entrance footage</p>
+          <div className="rounded-xl overflow-hidden border border-white/10">
+            <YouTubeEmbed videoId="HIUzIrgjsyk" title="Sincere Glass Wuhan factory entrance" aspectRatio="16/9" />
+            <VideoSchema videoId="HIUzIrgjsyk" name="Sincere Glass Wuhan factory entrance" description="Exterior entrance of the Sincere Glass (Wuhan Xincheng Glass Co., Ltd.) architectural glass manufacturing facility in Wuhan, Hubei, China." uploadDate="2026-12-01" duration="PT8S" />
+          </div>
+          <p className="mt-2 text-xs text-[#F2F0ED]/70">Exterior gate of our Wuhan architectural glass manufacturing facility in Hannan District, Hubei.</p>
         </div>
       </div>
     </FactoryBrollLoop>

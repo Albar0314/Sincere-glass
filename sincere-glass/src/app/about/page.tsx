@@ -1,4 +1,6 @@
 import { Metadata } from "next";
+import YouTubeEmbed from "@/components/YouTubeEmbed";
+import VideoSchema from "@/components/VideoSchema";
 import AboutHero from "@/components/about/AboutHero";
 import CompanyIntro from "@/components/about/CompanyIntro";
 import Timeline from "@/components/about/Timeline";
@@ -60,6 +62,33 @@ export default function AboutPage() {
               overlayOpacity={0}
               className="rounded-xl aspect-[21/9] max-w-5xl mx-auto"
             />
+            {/* SG-FACTORY-VIDEOS-202612 */}
+            <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div>
+                <div className="rounded-xl overflow-hidden">
+                  <YouTubeEmbed videoId="HIUzIrgjsyk" title="Sincere Glass Wuhan factory entrance" aspectRatio="16/9" />
+                  <VideoSchema videoId="HIUzIrgjsyk" name="Sincere Glass Wuhan factory entrance" description="Exterior entrance of the Sincere Glass (Wuhan Xincheng Glass Co., Ltd.) architectural glass manufacturing facility in Wuhan, Hubei, China." uploadDate="2026-12-01" duration="PT8S" />
+                </div>
+                <p className="mt-2.5 text-xs font-semibold text-[#F2F0ED]">1. Wuhan Factory Gate</p>
+                <p className="mt-1 text-xs text-[#8B95A5]">Exterior gate of our Wuhan architectural glass manufacturing facility in Hannan District, Hubei.</p>
+              </div>
+              <div>
+                <div className="rounded-xl overflow-hidden">
+                  <YouTubeEmbed videoId="ISj_xLTZYEc" title="Finished architectural glass A-frame rack storage" aspectRatio="16/9" />
+                  <VideoSchema videoId="ISj_xLTZYEc" name="Finished architectural glass A-frame rack storage" description="Finished architectural safety glass panels organized on heavy-duty steel A-frame racks inside the Sincere Glass Wuhan warehouse before dispatch." uploadDate="2026-12-01" duration="PT10S" />
+                </div>
+                <p className="mt-2.5 text-xs font-semibold text-[#F2F0ED]">2. Finished-Goods A-Frame Storage</p>
+                <p className="mt-1 text-xs text-[#8B95A5]">Finished safety glass panels staged on steel A-frame racks in our Wuhan finished-goods warehouse.</p>
+              </div>
+              <div>
+                <div className="rounded-xl overflow-hidden">
+                  <YouTubeEmbed videoId="7jN6dhjsXls" title="Loaded glass transport truck departing Wuhan factory gate" aspectRatio="16/9" />
+                  <VideoSchema videoId="7jN6dhjsXls" name="Loaded glass transport truck departing Wuhan factory gate" description="Finished architectural glass order loaded onto a transport truck and departing the Sincere Glass factory gate in Wuhan, China." uploadDate="2026-12-01" />
+                </div>
+                <p className="mt-2.5 text-xs font-semibold text-[#F2F0ED]">3. Direct Factory Dispatch</p>
+                <p className="mt-1 text-xs text-[#8B95A5]">Loaded architectural glass shipment departing directly from our Wuhan factory gate.</p>
+              </div>
+            </div>
           </div>
         </section>
 
