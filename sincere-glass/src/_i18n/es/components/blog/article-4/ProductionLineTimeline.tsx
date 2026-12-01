@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useQuote } from "@/lib/QuoteContext";
 interface Phase {
   id: string;
   num: string;
@@ -29,7 +30,7 @@ const phases: Phase[] = [{
   duration: '30-60 sec per sheet',
   temp: 'Ambient',
   summary: "Ruedas de carburo controladas por CNC marcan el vidrio hasta las dimensiones finales, que luego se separan por fractura controlada.",
-  details: ["Las líneas modernas utilizan corte CNC con tolerancia de ±0,5 mm en láminas jumbo de 3,3 m × 15 m", "Todos los taladros, muescas y formas de borde deben realizarse en esta etapa — nada puede cortarse después del templado", "Los planos de especificación se finalizan antes de esta etapa; las modificaciones en obra después del templado son imposibles"],
+  details: ["Las líneas modernas emplean corte CNC con tolerancia de ±0,5 mm en hojas de vidrio jumbo de 3,3 m × 15 m", "Todos los taladros, muescas y formas de borde deben realizarse en esta etapa — nada puede cortarse después del templado", "Los planos de especificación se finalizan antes de esta etapa; las modificaciones en obra después del templado son imposibles"],
   factoryNote: 'We run 4 intelligent cutting lines capable of handling jumbo panels up to 3.3 m × 15 m — the maximum our tempering furnace will accept.',
   color: '#60A5FA'
 }, {
@@ -83,6 +84,9 @@ const phases: Phase[] = [{
   color: '#8B5CF6'
 }];
 export default function ProductionLineTimeline() {
+  const {
+    openQuote
+  } = useQuote();
   const [active, setActive] = useState<string>('heat');
   const current = phases.find(p => p.id === active)!;
   return <div className="my-10 bg-[#3A4250]/10 border border-[#3A4250]/20 rounded-xl p-6 md:p-8">
@@ -148,6 +152,13 @@ export default function ProductionLineTimeline() {
               {current.factoryNote}
             </p>
           </div>}
+      </div>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">¿Necesita precios de fábrica para esta configuración?</span>
+        <button type="button" onClick={() => openQuote("Tempered Glass", `Inquiry from Tempered Glass Production Line (Stage: ${active}) - requesting Wuhan factory quote for custom tempered glass.`)} className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer">
+          Solicitar Cotización de Fábrica en Wuhan para Vidrio Templado
+        </button>
       </div>
     </div>;
 }

@@ -1,5 +1,7 @@
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
+import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
+import VideoSchema from "@/_i18n/es/components/VideoSchema";
 import { FAQ, TechNote } from "@/_i18n/es/components/blog/blocks";
 import CostDisclaimer from "@/_i18n/es/components/blog/CostDisclaimer";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -378,6 +380,16 @@ export default function Page() {
 
         <h2 id="faq">Preguntas frecuentes</h2>
 
+        {/* SG-FACTORY-VIDEOS-202612 */}
+        <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Imágenes de la Fábrica de Wuhan</p>
+          <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Imágenes de la Fábrica: Despacho Directo en Camión desde Nuestra Planta en Wuhan</h3>
+          <p className="text-sm text-[#8B95A5] mb-4">Envío de vidrio arquitectónico cargado saliendo directamente desde la puerta de nuestra fábrica en Wuhan.</p>
+          <div className="rounded-lg overflow-hidden">
+            <YouTubeEmbed videoId="7jN6dhjsXls" title="Camión de transporte de vidrio cargado saliendo de la puerta de la fábrica de Wuhan" aspectRatio="16/9" />
+            <VideoSchema videoId="7jN6dhjsXls" name="Loaded glass transport truck departing Wuhan factory gate" description="Pedido de vidrio arquitectónico terminado cargado en un camión de transporte, saliendo de la puerta de la fábrica de Sincere Glass en Wuhan, China." uploadDate="2026-12-01" />
+          </div>
+        </div>
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={article.relatedProductSlugs || []} />

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useQuote } from "@/lib/QuoteContext";
 interface GlassType {
   name: string;
   stress: number; // MPa — surface compressive stress
@@ -30,6 +31,9 @@ const types: GlassType[] = [{
 }];
 const MAX = 550;
 export default function StrengthSimulator() {
+  const {
+    openQuote
+  } = useQuote();
   const [hovered, setHovered] = useState<number | null>(2);
   return <div className="my-10 bg-[#3A4250]/10 border border-[#3A4250]/20 rounded-xl p-6 md:p-8">
       <div className="flex items-center justify-between mb-6">
@@ -82,6 +86,13 @@ export default function StrengthSimulator() {
         <p className="m-0 italic">
           Referencia: ASTM C1048 y GB 15763.2 para los requisitos de tensión superficial del vidrio templado.
         </p>
+      </div>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">¿Necesita precios de fábrica para esta configuración?</span>
+        <button type="button" onClick={() => openQuote("Tempered Glass", "Inquiry from Tempered vs. Annealed Glass Strength Simulator - requesting factory quote for tempered safety glass (ASTM C1048 / EN 12150).")} className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer">
+          Solicitar cotización de fábrica para vidrio templado
+        </button>
       </div>
     </div>;
 }

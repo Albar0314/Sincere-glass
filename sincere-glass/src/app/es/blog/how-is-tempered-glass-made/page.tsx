@@ -242,6 +242,14 @@ export default function Page() {
           </p>
         </TechNote>
 
+      {/* SG-GSC-OPT-202611-V1:link-to-annealed-from-art4 */}
+      <div className="my-8 rounded-xl border border-amber-500/30 bg-slate-900/5 p-5 dark:bg-slate-800/40">
+        <p className="mb-2 text-sm font-semibold text-slate-900 dark:text-slate-100">
+          Sustrato de Vidrio Flotado Recocido vs. Vidrio Templado Terminado
+        </p>
+        <p className="text-sm text-slate-700 dark:text-slate-300">Cada hoja templada comienza como vidrio flotado recocido antes de entrar al horno a 620-650 °C. Consulte <a href="/blog/tempered-glass-vs-annealed-glass" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">cómo se compara el vidrio flotado recocido con el vidrio templado terminado</a> en módulo de rotura, patrón de rotura y reglas de corte.</p>
+      </div>
+
         <FAQ items={buyerFaqItems} />
 
         

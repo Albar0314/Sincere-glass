@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
+import VideoSchema from "@/_i18n/es/components/VideoSchema";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -408,6 +410,16 @@ export default function Page() {
       </p>
 
       {/* ─────────────────────────────────────────────────────────── */}
+      {/* SG-FACTORY-VIDEOS-202612 */}
+      <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
+        <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Imágenes de la Fábrica de Wuhan</p>
+        <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Verificación de Instalaciones: Entrada a la Planta de Sincere Glass en Wuhan</h3>
+        <p className="text-sm text-[#8B95A5] mb-4">Puerta exterior de nuestra instalación de fabricación de vidrio arquitectónico en Wuhan, Distrito de Hannan, Hubei.</p>
+        <div className="rounded-lg overflow-hidden">
+          <YouTubeEmbed videoId="HIUzIrgjsyk" title="Entrada de la fábrica de Sincere Glass en Wuhan" aspectRatio="16/9" />
+          <VideoSchema videoId="HIUzIrgjsyk" name="Sincere Glass Wuhan factory entrance" description="Entrada exterior de las instalaciones de fabricación de vidrio arquitectónico de Sincere Glass (Wuhan Xincheng Glass Co., Ltd.) en Wuhan, Hubei, China." uploadDate="2026-12-01" duration="PT8S" />
+        </div>
+      </div>
       <FAQ items={buyerFaq} title="Preguntas frecuentes del comprador" />
 
       {/* ─────────────────────────────────────────────────────────── */}

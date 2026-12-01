@@ -239,6 +239,11 @@ export default function Page() {
 
         <LeadMagnetCTA variant="footer" articleSlug={SLUG} />
 
+        {/* SG-ORPHAN-LINKS-202611 */}
+        <div className="my-8 rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm leading-relaxed text-slate-700">
+          <strong className="text-slate-900">Guía relacionada: </strong>
+          ¿Coordina mamparas de ducha con barandillas de vidrio, particiones y acristalamiento exterior en el mismo proyecto? Consulte nuestra <Link href="/blog/architectural-glass-applications-guide" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">guía completa de aplicaciones de vidrio arquitectónico</Link> para una matriz de especificación unificada por zona de edificio.
+        </div>
         <FAQ items={buyerFaq} title="Preguntas frecuentes del comprador: MOQ (Pedido Mínimo), certificación, plazo de entrega, envío" />
 
         <h2 id="buyer-faq" className="sr-only">Preguntas frecuentes del comprador</h2>

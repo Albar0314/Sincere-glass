@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useQuote } from "@/lib/QuoteContext";
 type Part = 'outer' | 'spacer' | 'desiccant' | 'inner' | 'seal';
 interface PartInfo {
   title: string;
@@ -42,6 +43,9 @@ const info: Record<Part, PartInfo> = {
 };
 const parts: Part[] = ['outer', 'spacer', 'desiccant', 'inner', 'seal'];
 export default function IGUAnatomyExplorer() {
+  const {
+    openQuote
+  } = useQuote();
   const [active, setActive] = useState<Part>('outer');
   const current = info[active];
 
@@ -200,6 +204,13 @@ export default function IGUAnatomyExplorer() {
               {info[p].title}
             </button>;
       })}
+      </div>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">¿Necesita precios de fábrica para esta configuración?</span>
+        <button type="button" onClick={() => openQuote("Insulated Glass", `Insulated Glass (IGU) Quote Request | Component: ${current.title} - requesting custom double/triple-glazed IGU quote.`)} className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer">
+          Solicitar Cotización de Fábrica para UVA (Unidad de Vidrio Aislante) a Medida
+        </button>
       </div>
     </div>;
 }

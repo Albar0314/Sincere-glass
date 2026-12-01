@@ -19,12 +19,14 @@ import Image from "next/image";
 import { products } from "@/lib/products";
 import { makeAlternates } from "@/lib/i18n";
 import ProductEquipmentShowcase from "@/_i18n/es/components/ProductEquipmentShowcase";
+import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
+import VideoSchema from "@/_i18n/es/components/VideoSchema";
 export const metadata: Metadata = {
-  title: "Fabricante de Vidrio Templado en China — Medidas Personalizadas hasta 3.3 m × 15 m",
-  description: "Vidrio templado personalizado de China. 3,8-19 mm, paneles de hasta 3.3 m × 15 m, certificado 3C. 4-5× más resistente que el vidrio recocido. Precios directos de fábrica, plazo de entrega de 7-15 días.",
+  title: "Fabricante de Vidrio Templado en China — Medidas Personalizadas hasta 3,3 m × 15 m",
+  description: "Vidrio templado a medida fabricado en China. De 3,8 a 19 mm, paneles de hasta 3,3 m × 15 m, con certificación 3C. Entre 4 y 5 veces más resistente que el vidrio recocido. Precio directo de fábrica, plazo de entrega de 7 a 15 días.",
   openGraph: {
     title: "Fabricante de Vidrio Templado — Sincere Glass",
-    description: "Vidrio templado arquitectónico personalizado. Plano y curvado, 3,8-19 mm, máx. 3.3 m × 15 m. Certificado 3C, directo de fábrica.",
+    description: "Vidrio templado arquitectónico a medida. Plano y curvado, de 3,8 a 19 mm, máximo 3,3 m × 15 m. Certificación 3C, directo de fábrica.",
     url: "https://sincereglass.com/products/tempered-glass",
     images: [{
       url: "https://sincereglass.com/images/products/tempered.jpg"
@@ -68,7 +70,7 @@ const productSchema = {
   "@type": "Service",
   serviceType: "Architectural Glass Manufacturing",
   name: "Vidrio templado",
-  description: "Vidrio templado arquitectónico personalizado, 3,8-19 mm, paneles de hasta 3.3 m × 15 m. Certificado 3C.",
+  description: "Vidrio templado arquitectónico a medida, de 3,8 a 19 mm, paneles de hasta 3,3 m × 15 m. Con certificación 3C.",
   image: "https://sincereglass.com/images/products/tempered.jpg",
   category: "Vidrio arquitectónico",
   provider: {
@@ -109,6 +111,20 @@ export default function TemperedGlassPage() {
 
         {/* 5. Manufacturing — interactive process (auto-rotate) */}
         <ManufacturingProcess />
+        <section className="py-16 md:py-20 bg-brand-dark border-t border-white/10">
+          <div className="max-w-5xl mx-auto px-6 md:px-12">
+            <div className="mb-6">
+              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">Imágenes de la fábrica</p>
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-white">Interior del horno de templado</h2>
+              <p className="mt-2 text-sm text-white/60">Nuestro horno de templado de gran formato en operación — paneles jumbo de hasta 3,3 m x 15 m.</p>
+            </div>
+            <div className="rounded-xl overflow-hidden">
+              <YouTubeEmbed videoId="expE_icthfo" title="Interior del horno de templado" aspectRatio="16/9" autoLoad />
+              <VideoSchema videoId="expE_icthfo" name="Tempering furnace in operation" description="Horno de templado de Sincere Glass en la fase de calentamiento y enfriamiento rápido de paneles de vidrio arquitectónico en la planta de Wuhan." uploadDate="2026-11-03" duration="PT20S" /> {/* SG-PRODUCT-VIDEO-SCHEMA-V1 */}
+            </div>
+          </div>
+        </section>
+
 
         {/* 6. Breakage — visual wow (auto-switch) */}
         <BreakageComparison />

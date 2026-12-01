@@ -1,6 +1,8 @@
 /**
  * Hard-coded product map keeps this component decoupled from products.ts shape.
  * Edit this map if product slugs or taglines change.
+ * NOTE: image paths must match real files in /public/images/products/
+ * (same files the product pages use — the old *-card.jpg paths never existed).
  */
 const PRODUCT_MAP: Record<string, {
   title: string;
@@ -10,32 +12,32 @@ const PRODUCT_MAP: Record<string, {
   'tempered-glass': {
     title: "Vidrio templado",
     tagline: "4–5× más resistente que el vidrio recocido. Paneles jumbo de hasta 3m × 15m.",
-    image: '/images/products/tempered-glass-card.jpg'
+    image: '/images/products/tempered.jpg'
   },
   'laminated-glass': {
     title: "Vidrio laminado",
     tagline: "Lámina intermedia de PVB (polivinil butiral) o SGP (SentryGlas Plus). Vidrio de seguridad con retención de fragmentos.",
-    image: '/images/products/laminated-glass-card.jpg'
+    image: '/images/products/laminated.jpg'
   },
   'insulated-glass': {
     title: "Vidrio Aislante (UVA (Unidad de Vidrio Aislante))",
     tagline: "Con recubrimiento de vidrio de baja emisividad (Low-E) y relleno de argón. Acristalamiento energéticamente eficiente.",
-    image: '/images/products/insulated-glass-card.jpg'
+    image: '/images/products/insulated.jpg'
   },
   'low-e-glass': {
     title: "Vidrio de baja emisividad (Low-E)",
     tagline: "Opciones de capa blanda y capa dura para control térmico.",
-    image: '/images/products/low-e-glass-card.jpg'
+    image: '/images/products/insulated.jpg'
   },
   'enameled-glass': {
     title: "Vidrio esmaltado",
     tagline: "Vidrio con frita cerámica para control de color, patrón y solar.",
-    image: '/images/products/enameled-glass-card.jpg'
+    image: '/images/products/enameled.jpg'
   },
-  'curved-tempered-glass': {
-    title: "Vidrio Templado Curvado",
-    tagline: "Curvado en caliente desde un radio mínimo de 500 mm. Hasta 3,3 m × 15 m por panel.",
-    image: '/images/products/curved-tempered.jpg'
+  "low-iron-glass": {
+    title: "Vidrio Extraclaro",
+    tagline: "Vidrio extraclaro flotado (<0,01 % Fe₂O₃) hasta 3,3 m × 15 m",
+    image: "/images/products/low-iron.jpg"
   }
 };
 interface Props {

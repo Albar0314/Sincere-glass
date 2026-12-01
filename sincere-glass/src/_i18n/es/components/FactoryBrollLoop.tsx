@@ -1,5 +1,4 @@
 import Image from "next/image";
-
 interface Props {
   overlayOpacity?: number;
   className?: string;
@@ -28,26 +27,16 @@ export default function FactoryBrollLoop({
   className = "",
   children,
   poster = "/images/hero-factory.jpg",
-  posterAlt = "",
+  posterAlt = ""
 }: Props) {
-  return (
-    <div className={`relative overflow-hidden ${className}`}>
-      <Image
-        src={poster}
-        alt={posterAlt}
-        fill
-        sizes="100vw"
-        quality={75}
-        className="object-cover object-center"
-      />
+  return <div className={`relative overflow-hidden ${className}`}>
+      <Image src={poster} alt={posterAlt} fill sizes="100vw" quality={75} className="object-cover object-center" />
 
-      <div
-        className="absolute inset-0 pointer-events-none"
-        style={{ background: overlayColor, opacity: overlayOpacity }}
-        aria-hidden="true"
-      />
+      <div className="absolute inset-0 pointer-events-none" style={{
+      background: overlayColor,
+      opacity: overlayOpacity
+    }} aria-hidden="true" />
 
       <div className="relative z-10">{children}</div>
-    </div>
-  );
+    </div>;
 }

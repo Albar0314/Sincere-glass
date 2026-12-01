@@ -1,4 +1,6 @@
 import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
+import VideoSchema from "@/_i18n/es/components/VideoSchema";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -275,6 +277,26 @@ export default function Page() {
           </p>
         </TechNote>
 
+        {/* RECIP-W2-V1:a5-to-30 */}
+        <aside className="my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5">
+          <div className="text-xs font-semibold uppercase tracking-wide text-amber-800">Análisis detallado relacionado</div>
+          <p className="mt-2 text-sm text-slate-700">
+            Una vez ensamblada la unidad, el perfil separador que seleccione determina la condensación en el borde y el rendimiento térmico.
+          </p>
+          <a href="/blog/insulated-glass-spacer-warm-edge-vs-aluminum" className="mt-3 inline-block text-sm font-semibold text-amber-900 underline">
+            Leer: Perfil Separador de Borde Cálido vs. Separadores de Aluminio →
+          </a>
+        </aside>
+        {/* SG-FACTORY-VIDEOS-202612 */}
+        <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Imágenes de la Fábrica de Wuhan</p>
+          <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Imágenes de Fábrica: Ventosa Elevadora Manipulando UVA Terminadas</h3>
+          <p className="text-sm text-[#8B95A5] mb-4">Ventosa elevadora cenital transfiriendo unidades de vidrio aislante terminadas a bastidores de transporte de acero tipo A.</p>
+          <div className="rounded-lg overflow-hidden">
+            <YouTubeEmbed videoId="aKs0cPhugtk" title="Ventosa elevadora manipulando vidrio aislante sobre bastidor de transporte tipo A" aspectRatio="16/9" />
+            <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Ventosa elevadora cenital transfiriendo unidades de vidrio aislante de gran formato terminadas a bastidores de transporte de acero tipo A en Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
+          </div>
+        </div>
         <FAQ items={buyerFaqItems} />
 
         

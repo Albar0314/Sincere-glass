@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
+import VideoSchema from "@/_i18n/es/components/VideoSchema";
 import Script from 'next/script';
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
@@ -317,6 +319,16 @@ export default function Page() {
 
         <LeadMagnetCTA variant="footer" articleSlug={SLUG} title="Paquete de auditoría de contenedor + códigos de vidrio" description="Nuestra lista de verificación de auditoría de carga de contenedor en 7 pasos, combinada con el PDF de Códigos de Construcción de Vidrio Arquitectónico Global — los dos documentos de referencia que entregamos a cada nuevo comprador antes de su primer FCL (Contenedor Completo)." />
 
+        {/* SG-FACTORY-VIDEOS-202612 */}
+        <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Imágenes de la Fábrica de Wuhan</p>
+          <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Imágenes de Fábrica: Carga de Paneles Terminados en Bastidores de Acero Tipo A</h3>
+          <p className="text-sm text-[#8B95A5] mb-4">Ventosa elevadora cenital transfiriendo unidades de vidrio aislante terminadas a bastidores de transporte de acero tipo A.</p>
+          <div className="rounded-lg overflow-hidden">
+            <YouTubeEmbed videoId="aKs0cPhugtk" title="Ventosa elevadora manipulando vidrio aislante sobre bastidor de transporte tipo A" aspectRatio="16/9" />
+            <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Ventosa elevadora cenital transfiriendo unidades de vidrio aislante de gran formato terminadas a bastidores de transporte de acero tipo A en Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
+          </div>
+        </div>
         <FAQ items={faqItems} />
 
         <section className="my-14">

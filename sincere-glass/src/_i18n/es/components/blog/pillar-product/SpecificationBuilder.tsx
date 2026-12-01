@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { useQuote } from "@/lib/QuoteContext";
 type SubstrateKey = "clear" | "ultra-clear" | "tinted" | "reflective";
 type ProcessingKey = "annealed" | "tempered" | "heat-strengthened" | "laminated-pvb" | "laminated-sgp" | "temp-laminated";
 type ThicknessKey = "6" | "8" | "10" | "12" | "15" | "19";
@@ -198,6 +199,9 @@ const STEPS: Step[] = [{
   question: "¿Cuál es el formato máximo del panel?"
 }];
 export default function SpecificationBuilder() {
+  const {
+    openQuote
+  } = useQuote();
   const [step, setStep] = useState(0);
   const [substrate, setSubstrate] = useState<SubstrateKey>("clear");
   const [processing, setProcessing] = useState<ProcessingKey>("tempered");
@@ -302,6 +306,13 @@ export default function SpecificationBuilder() {
             Pegue esto en su RFQ o correo electrónico. Emitimos cotización a partir del código más sus planos en un día hábil.
           </p>
         </div>
+      </div>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">¿Necesita precios de fábrica para esta configuración?</span>
+        <button type="button" onClick={() => openQuote("Tempered Glass", `Custom Architectural Glass Spec: ${code} | ${fullDescriptor}`)} className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer">
+          Solicitar cotización de fábrica para esta especificación
+        </button>
       </div>
     </div>;
 }

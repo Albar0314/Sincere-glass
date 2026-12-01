@@ -44,7 +44,7 @@ export default function TemperedHero() {
         transform: loaded ? "translateY(0)" : "translateY(16px)",
         transition: "all 700ms ease-out 350ms"
       }}>
-          De 4 a 5 veces más resistente que el vidrio estándar. Fragmentación segura. Paneles de hasta 3.3 m × 15 m. Certificación 3C.
+          4–5× más resistente que el vidrio estándar. Fragmentación segura. Paneles de hasta 3,3 m × 15 m. Certificación 3C.
         </p>
 
         <div className="mt-6 md:mt-8 flex flex-wrap gap-2 md:gap-3" style={{

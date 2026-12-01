@@ -1,4 +1,5 @@
 import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import Link from "next/link";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -269,6 +270,22 @@ export default function Page() {
           </p>
         </TechNote>
 
+      {/* SG-GSC-OPT-202611-V1:link-to-spandrel-and-spec-from-art8 */}
+      <div className="my-8 rounded-xl border border-amber-500/30 bg-slate-900/5 p-5 dark:bg-slate-800/40">
+        <p className="mb-2 text-sm font-semibold text-slate-900 dark:text-slate-100">
+          Complete Su Programa de Acristalamiento de Fachada
+        </p>
+        <ul className="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+          <li>¿Detallando zonas opacas de borde de losa? Consulte nuestra <a href="/blog/spandrel-glass-guide" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">guía de rotura térmica y ASTM C1048 para vidrio spandrel con frita cerámica</a>.</li>
+          <li>Para un flujo de trabajo de especificación completo de extremo a extremo, utilice nuestra <a href="/blog/architectural-glass-specification-guide" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">guía de especificación de vidrio arquitectónico y programa de acristalamiento en 6 pasos</a>.</li>
+        </ul>
+      </div>
+
+        {/* SG-ORPHAN-LINKS-202611 */}
+        <div className="my-8 rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm leading-relaxed text-slate-700">
+          <strong className="text-slate-900">Guía relacionada: </strong>
+          ¿Evaluando muros cortina junto con otras zonas del edificio o elevaciones curvas? Consulte nuestra <Link href="/blog/architectural-glass-applications-guide" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">guía de aplicaciones de vidrio arquitectónico</Link> para las normas de código por zona, y compare los límites de radio y la economía unitaria en nuestra <Link href="/blog/curved-glass-vs-flat-glass" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">comparación de fachada: vidrio curvado frente a vidrio plano</Link>.
+        </div>
         <FAQ items={buyerFaqItems} />
 
         <RelatedProductsCards slugs={['insulated-glass', 'laminated-glass', 'tempered-glass', 'low-e-glass', 'enameled-glass']} />

@@ -1,4 +1,6 @@
 import FactoryBrollLoop from "@/_i18n/es/components/FactoryBrollLoop";
+import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
+import VideoSchema from "@/_i18n/es/components/VideoSchema";
 export default function CompanySnapshot() {
   return <FactoryBrollLoop overlayOpacity={0.65} className="min-h-[500px] md:min-h-[600px] py-20">
       <div className="max-w-6xl mx-auto px-6">
@@ -10,8 +12,8 @@ export default function CompanySnapshot() {
             Unas instalaciones de 20.000 m² diseñadas para vidrio arquitectónico de gran formato
           </h2>
           <p className="text-[#8B95A5] leading-relaxed">
-            Quince años fabricando vidrio arquitectónico en Wuhan, ahora con envíos a todo el mundo.
-            Nuestras líneas de templado y laminado de 3.3 m × 15 m se encuentran entre las de mayor capacidad de la provincia de Hubei.
+            Quince años fabricando vidrio arquitectónico en Wuhan, con envíos a todo el mundo.
+            Nuestras líneas de templado y laminado de 3,3 m × 15 m se encuentran entre las de mayor capacidad en la provincia de Hubei.
           </p>
         </div>
 
@@ -28,6 +30,15 @@ export default function CompanySnapshot() {
             <div className="text-3xl md:text-5xl font-bold text-[#DAA745] mb-1">15+</div>
             <div className="text-xs md:text-sm text-[#F2F0ED]/80">años en producción</div>
           </div>
+        </div>
+        {/* SG-FACTORY-VIDEOS-202612 */}
+        <div className="mt-10 max-w-2xl">
+          <p className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold mb-2">Imágenes de la entrada de la fábrica</p>
+          <div className="rounded-xl overflow-hidden border border-white/10">
+            <YouTubeEmbed videoId="HIUzIrgjsyk" title="Entrada de la fábrica de Sincere Glass en Wuhan" aspectRatio="16/9" />
+            <VideoSchema videoId="HIUzIrgjsyk" name="Sincere Glass Wuhan factory entrance" description="Entrada exterior de las instalaciones de fabricación de vidrio arquitectónico de Sincere Glass (Wuhan Xincheng Glass Co., Ltd.) en Wuhan, Hubei, China." uploadDate="2026-12-01" duration="PT8S" />
+          </div>
+          <p className="mt-2 text-xs text-[#F2F0ED]/70">Puerta exterior de nuestra instalación de fabricación de vidrio arquitectónico en Wuhan, Distrito de Hannan, Hubei.</p>
         </div>
       </div>
     </FactoryBrollLoop>;

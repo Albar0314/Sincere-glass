@@ -1,7 +1,6 @@
 'use client';
 
 import { useState } from 'react';
-
 interface Props {
   videoId: string;
   title: string;
@@ -36,7 +35,7 @@ export default function YouTubeEmbed({
   thumbnailQuality = 'maxresdefault',
   aspectRatio = '16/9',
   className = '',
-  autoLoad = false,
+  autoLoad = false
 }: Props) {
   const [loaded, setLoaded] = useState<boolean>(autoLoad);
   const thumb = `https://i.ytimg.com/vi/${videoId}/${thumbnailQuality}.jpg`;
@@ -45,26 +44,13 @@ export default function YouTubeEmbed({
   // (i.e. click-to-load path). When autoLoad put us straight into iframe
   // mode, respect the user by NOT auto-starting playback.
   const embedUrl = `https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1${autoLoad ? '' : '&autoplay=1'}`;
-
-  return (
-    <div
-      className={`relative w-full rounded-xl overflow-hidden bg-[#1C1F26] group ${className} ${loaded ? '' : 'cursor-pointer'}`}
-      style={{ aspectRatio: aspectRatio.replace('/', ' / ') }}
-      onClick={!loaded ? () => setLoaded(true) : undefined}
-      role={!loaded ? 'button' : undefined}
-      aria-label={!loaded ? `Play video: ${title}` : undefined}
-    >
-      {!loaded ? (
-        <>
-          <img
-            src={thumb}
-            alt={title}
-            loading="lazy"
-            className="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity"
-            onError={(e) => {
-              (e.currentTarget as HTMLImageElement).src = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
-            }}
-          />
+  return <div className={`relative w-full rounded-xl overflow-hidden bg-[#1C1F26] group ${className} ${loaded ? '' : 'cursor-pointer'}`} style={{
+    aspectRatio: aspectRatio.replace('/', ' / ')
+  }} onClick={!loaded ? () => setLoaded(true) : undefined} role={!loaded ? 'button' : undefined} aria-label={!loaded ? `Play video: ${title}` : undefined}>
+      {!loaded ? <>
+          <img src={thumb} alt={title} loading="lazy" className="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" onError={e => {
+        (e.currentTarget as HTMLImageElement).src = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+      }} />
           <div className="absolute inset-0 flex items-center justify-center">
             <div className="w-16 h-16 md:w-20 md:h-20 rounded-full bg-[#DAA745] flex items-center justify-center shadow-xl group-hover:scale-110 transition-transform">
               <svg className="w-7 h-7 md:w-8 md:h-8 text-[#1C1F26] ml-1" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -75,16 +61,6 @@ export default function YouTubeEmbed({
           <div className="absolute bottom-3 left-4 right-4 text-[#F2F0ED] text-sm font-medium drop-shadow-lg">
             {title}
           </div>
-        </>
-      ) : (
-        <iframe
-          src={embedUrl}
-          title={title}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-          className="absolute inset-0 w-full h-full border-0"
-        />
-      )}
-    </div>
-  );
+        </> : <iframe src={embedUrl} title={title} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen className="absolute inset-0 w-full h-full border-0" />}
+    </div>;
 }

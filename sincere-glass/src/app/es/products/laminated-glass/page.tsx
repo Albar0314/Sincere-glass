@@ -15,9 +15,11 @@ import SocialProof from "@/_i18n/es/components/products/tempered/SocialProof";
 import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
 import { makeAlternates } from "@/lib/i18n";
 import ProductEquipmentShowcase from "@/_i18n/es/components/ProductEquipmentShowcase";
+import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
+import VideoSchema from "@/_i18n/es/components/VideoSchema";
 export const metadata: Metadata = {
   title: "Fabricante de Vidrio Laminado en China — Lámina Intermedia PVB (polivinil butiral) y SGP (SentryGlas Plus)",
-  description: "Vidrio laminado de seguridad personalizado de China. Opciones de lámina intermedia PVB (polivinil butiral) y SGP (SentryGlas Plus), bloqueo UV del 99%, aislamiento acústico superior. Autoclave de hasta 3.3 m × 15 m. Certificado 3C.",
+  description: "Vidrio laminado de seguridad a medida desde China. Opciones de lámina intermedia PVB (polivinil butiral) y SGP (SentryGlas Plus), bloqueo UV del 99 %, aislamiento acústico superior. Autoclave de hasta 3,3 m × 15 m. Certificación 3C.",
   openGraph: {
     title: "Fabricante de Vidrio Laminado — Sincere Glass",
     description: "Vidrio laminado de seguridad con lámina intermedia PVB (polivinil butiral)/SGP (SentryGlas Plus). Bloqueo UV del 99%, aislamiento acústico, resistencia a la intrusión. Certificación 3C.",
@@ -94,6 +96,20 @@ export default function LaminatedGlassPage() {
         <LaminatedHero />
         <WhatIsLaminated />
         <LayerBuilder />
+        <section className="py-16 md:py-20 bg-brand-dark border-t border-white/10">
+          <div className="max-w-5xl mx-auto px-6 md:px-12">
+            <div className="mb-6">
+              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">Imágenes de la fábrica</p>
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-white">Interior del autoclave de laminado</h2>
+              <p className="mt-2 text-sm text-white/60">Vidrio laminado con lámina intermedia PVB (polivinil butiral) y SGP (SentryGlas Plus) procesado en el autoclave de alta presión a 140 °C y 12 bar.</p>
+            </div>
+            <div className="rounded-xl overflow-hidden">
+              <YouTubeEmbed videoId="inNYYEAnWOo" title="Interior del autoclave de laminado" aspectRatio="16/9" autoLoad />
+              <VideoSchema videoId="inNYYEAnWOo" name="Laminating autoclave in operation" description="Producción de vidrio laminado — unión de lámina intermedia PVB (polivinil butiral) y SGP (SentryGlas Plus) en el autoclave en Sincere Glass Wuhan." uploadDate="2026-11-03" duration="PT20S" /> {/* SG-PRODUCT-VIDEO-SCHEMA-V1 */}
+            </div>
+          </div>
+        </section>
+
 
         <div className="py-10 bg-brand-dark">
           <div className="max-w-5xl mx-auto px-6 md:px-12">

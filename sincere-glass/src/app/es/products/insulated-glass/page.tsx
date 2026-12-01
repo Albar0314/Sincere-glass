@@ -16,6 +16,11 @@ import InsulatedFAQ from "@/_i18n/es/components/products/insulated/InsulatedFAQ"
 import SocialProof from "@/_i18n/es/components/products/tempered/SocialProof";
 import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
 import ProductEquipmentShowcase from "@/_i18n/es/components/ProductEquipmentShowcase";
+import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
+import VideoSchema from "@/_i18n/es/components/VideoSchema";
+import IGUConfigurationTable from "@/_i18n/es/components/products/insulated/IGUConfigurationTable";
+import IGUSpecBuilder from "@/_i18n/es/components/products/insulated/IGUSpecBuilder";
+import InsulatedGuides from "@/_i18n/es/components/products/insulated/InsulatedGuides";
 const faqItems = [{
   q: "What is insulated glass (IGU)?",
   a: "An insulated glass unit consists of two or more glass panes separated by a sealed air or gas-filled space. The sealed gap acts as thermal and acoustic insulation, significantly reducing heat transfer and noise compared to single-pane glass."
@@ -91,6 +96,30 @@ export default function InsulatedGlassPage() {
 
         <EnergyPerformance />
         <GasFillComparison />
+        <section className="py-16 md:py-20 bg-brand-dark border-t border-white/10">
+          <div className="max-w-5xl mx-auto px-6 md:px-12">
+            <div className="mb-6">
+              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">Imágenes de la fábrica</p>
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-white">Línea de producción de UVA (Unidad de Vidrio Aislante) de doble sello</h2>
+              <p className="mt-2 text-sm text-white/60">Doblado automático de perfil separador, relleno de desecante e inyección de argón — consistencia de tasa de relleno superior al 90 %.</p>
+            </div>
+            <div className="rounded-xl overflow-hidden">
+              <YouTubeEmbed videoId="qcSV4WG8nL0" title="Línea de producción de UVA (Unidad de Vidrio Aislante) de doble sello" aspectRatio="16/9" autoLoad />
+              <VideoSchema videoId="qcSV4WG8nL0" name="Dual-seal insulated glass production line" description="Ensamblaje de unidad de vidrio aislante en la línea de producción de doble sello en Sincere Glass Wuhan." uploadDate="2026-11-03" duration="PT20S" /> {/* SG-PRODUCT-VIDEO-SCHEMA-V1 */}
+            </div>
+            {/* SG-FACTORY-VIDEOS-202612 */}
+            <div className="mt-10">
+              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">Manipulación de UVA (Unidad de Vidrio Aislante) terminada</p>
+              <h3 className="font-display text-xl md:text-2xl font-bold text-white mb-2">Carga con ventosa de vacío en bastidores en A</h3>
+              <p className="mb-4 text-sm text-white/60">Ventosa elevadora cenital transfiriendo unidades de vidrio aislante terminadas a bastidores de transporte de acero tipo A.</p>
+              <div className="rounded-xl overflow-hidden">
+                <YouTubeEmbed videoId="aKs0cPhugtk" title="Ventosa elevadora manipulando vidrio aislante sobre bastidor de transporte tipo A" aspectRatio="16/9" />
+                <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Ventosa elevadora cenital transfiriendo unidades de vidrio aislante de gran formato terminadas a bastidores de transporte de acero tipo A en Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
+              </div>
+            </div>
+          </div>
+        </section>
+
         <WhySincereIGU />
         <section className="py-8 bg-brand-lighter">
         <div className="max-w-5xl mx-auto px-6 md:px-12">
@@ -98,6 +127,9 @@ export default function InsulatedGlassPage() {
         </div>
       </section>
         <InsulatedSpecs />
+        {/* SG-IGU-PRODUCT-UPGRADE-V1 */}
+        <IGUConfigurationTable />
+        <IGUSpecBuilder />
 
         <div className="bg-brand-lighter pb-8">
           <div className="max-w-5xl mx-auto px-6 md:px-12">
@@ -106,6 +138,7 @@ export default function InsulatedGlassPage() {
         </div>
 
         <InsulatedApplications />
+        <InsulatedGuides />
         <InsulatedFAQ faqItems={faqItems} />
         <SocialProof />
 

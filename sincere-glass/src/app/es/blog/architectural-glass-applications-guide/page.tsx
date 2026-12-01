@@ -256,6 +256,11 @@ export default function Page() {
 
         <LeadMagnetCTA title="PDF de Comparación Global de Normativas de Construcción con Vidrio" description="Una referencia comparativa de 20 páginas en formato paralelo que compara los requisitos normativos de vidrio arquitectónico según IBC (Código Internacional de Construcción), EN, GB y AS, organizada por zona de aplicación." />
 
+        {/* SG-ORPHAN-LINKS-202611 */}
+        <div className="my-8 rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm leading-relaxed text-slate-700">
+          <strong className="text-slate-900">Guía relacionada: </strong>
+          ¿Especifica paneles opacos de canto de losa o de caja de sombra junto con acristalamiento de visión? Consulte nuestra <Link href="/blog/spandrel-glass-guide" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">guía de especificación y tensión térmica para vidrio spandrel</Link> que cubre frita cerámica, opacificantes y requisitos de templado térmico.
+        </div>
         <FAQ items={faqItems} />
 
         {article.buyerFaq && article.buyerFaq.length > 0 && <FAQ items={article.buyerFaq} title="Adquisición y Entrega" />}

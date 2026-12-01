@@ -178,7 +178,7 @@ export default function ContactClient() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div>
                       <label className="block text-sm font-medium text-brand-dark mb-1.5">Correo electrónico *</label>
-                      <input type="email" name="email" required className="w-full px-4 py-2.5 bg-brand-lighter border border-brand-light rounded-lg text-sm text-brand-dark placeholder:text-brand-muted/50 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent/30 transition-colors" placeholder="you@company.com" aria-label="Correo electrónico" />
+                      <input type="email" name="email" required className="w-full px-4 py-2.5 bg-brand-lighter border border-brand-light rounded-lg text-sm text-brand-dark placeholder:text-brand-muted/50 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent/30 transition-colors" placeholder="you@company.com" aria-label="Email" />
                     </div>
                     <div>
                       <label className="block text-sm font-medium text-brand-dark mb-1.5">Teléfono / WhatsApp</label>
@@ -199,7 +199,7 @@ export default function ContactClient() {
                   </div>
                   <div>
                     <label className="block text-sm font-medium text-brand-dark mb-1.5">Mensaje *</label>
-                    <textarea name="message" required rows={5} className="w-full px-4 py-2.5 bg-brand-lighter border border-brand-light rounded-lg text-sm text-brand-dark placeholder:text-brand-muted/50 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent/30 transition-colors resize-none" placeholder="Cuéntenos sobre su proyecto: tipo de vidrio, dimensiones, cantidad, plazos..." aria-label="Mensaje" />
+                    <textarea name="message" required rows={5} className="w-full px-4 py-2.5 bg-brand-lighter border border-brand-light rounded-lg text-sm text-brand-dark placeholder:text-brand-muted/50 focus:outline-none focus:border-brand-accent focus:ring-1 focus:ring-brand-accent/30 transition-colors resize-none" placeholder="Cuéntenos sobre su proyecto: tipo de vidrio, dimensiones, cantidad, plazos..." aria-label="Message" />
                   </div>
                   <button type="submit" disabled={status === "submitting"} className="w-full sm:w-auto px-8 py-3 bg-brand-accent hover:bg-brand-accent-hover disabled:opacity-60 text-brand-dark font-semibold rounded-lg transition-colors text-sm flex items-center justify-center gap-2">
                     {status === "submitting" ? <>

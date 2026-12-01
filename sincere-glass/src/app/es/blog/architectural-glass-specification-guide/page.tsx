@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Script from "next/script";
 import { blogArticles, type BlogArticle } from "@/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd } from "@/_i18n/es/components/blog/BlogArticleLayout";
@@ -269,6 +270,11 @@ export default function Page() {
           Para una visión completa de cómo la redacción de especificaciones encaja en el ciclo completo de adquisición, consulte nuestra <a href="/blog/architectural-glass-china-buyer-guide" className="text-[#DAA745] hover:underline">guía del comprador</a>. Para los procesos de fabricación que hacen posible cada producto especificado, consulte el <a href="/blog/architectural-glass-manufacturing-guide" className="text-[#DAA745] hover:underline">pilar de fabricación</a>. Para ver cómo las especificaciones se corresponden con aplicaciones reales en construcción, consulte el <a href="/blog/architectural-glass-applications-guide" className="text-[#DAA745] hover:underline">pilar de aplicaciones</a>.
         </p>
 
+        {/* SG-ORPHAN-LINKS-202611 */}
+        <div className="my-8 rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm leading-relaxed text-slate-700">
+          <strong className="text-slate-900">Guía relacionada: </strong>
+          Para zonas de fachada opacas donde predominan la acumulación de calor, la cobertura con frita cerámica y la retención ante rotura, consulte nuestra <Link href="/blog/spandrel-glass-guide" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">guía de opacificantes, retención ante rotura y templado térmico para vidrio spandrel</Link>.
+        </div>
         <FAQ items={faqItems} />
 
         <LeadMagnetCTA variant="footer" articleSlug={SLUG} title="Gratis: Comparativa Global de Códigos de Construcción para Vidrio Arquitectónico" description="Un PDF de 11 páginas en formato comparativo que analiza los requisitos de IBC (Código Internacional de Construcción), EN europeo, GB chino y AS australiano para vidrio arquitectónico en productos templados, laminados, aislantes y de baja emisividad (Low-E). Gratuito para arquitectos, especificadores y equipos de compras." />

@@ -1,4 +1,5 @@
 import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import Link from "next/link";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -306,6 +307,22 @@ export default function Page() {
           </p>
         </TechNote>
 
+      {/* SG-GSC-OPT-202611-V1:link-to-annealed-and-igulam-from-types-pillar */}
+      <div className="my-8 rounded-xl border border-amber-500/30 bg-slate-900/5 p-5 dark:bg-slate-800/40">
+        <p className="mb-2 text-sm font-semibold text-slate-900 dark:text-slate-100">
+          Guías de Decisión Clave en Este Conjunto
+        </p>
+        <ul className="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+          <li>¿No tiene claro dónde termina el acristalamiento de vidrio flotado estándar y dónde comienzan las exigencias de los códigos de seguridad? Comience con nuestra <a href="/blog/tempered-glass-vs-annealed-glass" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">guía de resistencia y normativa: vidrio flotado recocido frente a vidrio templado de seguridad</a>.</li>
+          <li>¿Busca equilibrar el cumplimiento del código energético con los objetivos acústicos STC (Clase de Transmisión Sonora)? Compare <a href="/blog/insulated-glass-vs-laminated-glass" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">las compensaciones acústicas y térmicas entre el vidrio aislante y el vidrio laminado</a>.</li>
+        </ul>
+      </div>
+
+        {/* SG-ORPHAN-LINKS-202611 */}
+        <div className="my-8 rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm leading-relaxed text-slate-700">
+          <strong className="text-slate-900">Guía relacionada: </strong>
+          ¿Contempla elevaciones cilíndricas o curvas en lugar de paneles planos segmentados? Explore los radios de curvatura mínimos, las tolerancias ópticas y las compensaciones de coste en nuestra <Link href="/blog/curved-glass-vs-flat-glass" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">comparación de diseño y coste: vidrio curvado frente a vidrio plano</Link>.
+        </div>
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={['tempered-glass', 'laminated-glass', 'insulated-glass', 'low-e-glass', 'enameled-glass']} />

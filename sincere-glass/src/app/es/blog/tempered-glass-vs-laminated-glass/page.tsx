@@ -390,6 +390,14 @@ export default function TemperedVsLaminatedPage() {
         {/* C7: Footer Lead Magnet CTA */}
         <LeadMagnetCTA variant="footer" articleSlug={SLUG} />
 
+      {/* SG-GSC-OPT-202611-V1:link-to-12mm-from-art1 */}
+      <div className="my-8 rounded-xl border border-amber-500/30 bg-slate-900/5 p-5 dark:bg-slate-800/40">
+        <p className="mb-2 text-sm font-semibold text-slate-900 dark:text-slate-100">
+          ¿Especificando paneles de vidrio templado monolítico de 12 mm?
+        </p>
+        <p className="text-sm text-slate-700 dark:text-slate-300">Para entradas sin marco, barandillas de vidrio y particiones interiores jumbo de gran formato, consulte nuestras <a href="/blog/12mm-tempered-glass-specifications" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">especificaciones de vidrio templado de 12 mm (peso, tamaño máximo jumbo y tolerancias ASTM/EN)</a> antes de cerrar los programas de herrajes.</p>
+      </div>
+
       </BlogArticleLayout>
     </>;
 }

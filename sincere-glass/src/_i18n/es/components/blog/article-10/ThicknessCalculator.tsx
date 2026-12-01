@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import { useQuote } from "@/lib/QuoteContext";
 type Support = 'frameless' | 'semi-frameless' | 'framed';
 type UseCase = 'door' | 'fixed-panel' | 'return-panel' | 'single-slab-enclosure';
 interface Recommendation {
@@ -17,6 +18,9 @@ interface Recommendation {
  * and typical hinge/clamp manufacturer ratings for shower hardware.
  */
 export default function ThicknessCalculator() {
+  const {
+    openQuote
+  } = useQuote();
   const [support, setSupport] = useState<Support>('frameless');
   const [useCase, setUseCase] = useState<UseCase>('door');
   const [heightMm, setHeightMm] = useState<number>(1900);
@@ -146,7 +150,7 @@ export default function ThicknessCalculator() {
           <span className="block text-xs text-[#8B95A5] mb-1.5 uppercase tracking-wider">
             Altura del panel (mm): <strong className="text-[#F2F0ED]">{heightMm}</strong>
           </span>
-          <input type="range" min={1500} max={2400} step={50} value={heightMm} onChange={e => setHeightMm(Number(e.target.value))} className="w-full accent-[#DAA745]" aria-label="Altura del panel (mm)" />
+          <input type="range" min={1500} max={2400} step={50} value={heightMm} onChange={e => setHeightMm(Number(e.target.value))} className="w-full accent-[#DAA745]" aria-label="Alto del panel (mm)" />
           <div className="flex justify-between text-[10px] text-[#8B95A5] mt-1">
             <span>1500</span>
             <span>2400 mm</span>
@@ -188,5 +192,12 @@ export default function ThicknessCalculator() {
       <p className="text-[11px] text-[#8B95A5]/70 mt-3 m-0 leading-relaxed">
         Solo herramienta de referencia — la especificación final debe verificarse con su fabricante y la autoridad de construcción local. Todo el vidrio para mamparas de ducha debe ser vidrio templado de seguridad conforme a CPSC 16 CFR 1201 Categoría II (EE. UU.) o su equivalente regional.
       </p>
+      {/* SG-C23-TOP10-V1 */}
+      <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
+        <span className="text-xs text-[#8B95A5]">¿Necesita precios de fábrica para esta configuración?</span>
+        <button type="button" onClick={() => openQuote("Tempered Glass", `Shower Glass Quote Request | Support: ${support} | Type: ${useCase} | Panel: ${widthMm}mm x ${heightMm}mm (Tempered Safety Glass)`)} className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer">
+          Solicitar Cotización para Esta Especificación de Vidrio de Mampara de Ducha
+        </button>
+      </div>
     </div>;
 }

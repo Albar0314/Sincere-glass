@@ -61,7 +61,7 @@ export default function IGUDiagram() {
             <div className="mt-4 space-y-3 text-sm text-brand-muted leading-relaxed">
               <p>Dos o más hojas de vidrio se separan mediante un perfil separador y se sellan herméticamente. La cámara sellada atrapa una capa de aire estático o gas inerte (argón) que resiste la conducción de calor y la convección.</p>
               <p>The <span className="text-brand-accent font-medium">sistema de doble sello</span> utiliza un sello primario de PIB (poliisobutileno) para la retención del gas y un sello secundario de silicona estructural para la resistencia mecánica y la resistencia a la humedad.</p>
-              <p>Opcional: <span className="text-brand-accent font-medium">Recubrimiento de baja emisividad (Low-E)</span> en la superficie #3 (cara interior de la hoja exterior) refleja la radiación infrarroja de onda larga de vuelta al interior en invierno y hacia el exterior del edificio en verano.</p>
+              <p>Opcional: <span className="text-brand-accent font-medium">Recubrimiento de baja emisividad (Low-E)</span> en la superficie n.º 2 (cara interior de la hoja exterior) refleja la radiación infrarroja de onda larga de vuelta al interior en invierno y la aleja del edificio en verano.</p>
               <p>El resultado: valores U de hasta <span className="text-brand-dark font-medium">1,4 W/m²·K</span> — una mejora del 60–70 % respecto al acristalamiento simple.</p>
             </div>
           </div>

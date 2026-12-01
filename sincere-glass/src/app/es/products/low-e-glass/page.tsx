@@ -1,4 +1,6 @@
 import { Metadata } from "next";
+import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
+import VideoSchema from "@/_i18n/es/components/VideoSchema";
 import Link from "@/_i18n/es/components/LocalizedLink";
 import Image from "next/image";
 import { products } from "@/lib/products";
@@ -16,7 +18,7 @@ import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
 import ProductEquipmentShowcase from "@/_i18n/es/components/ProductEquipmentShowcase";
 import { makeAlternates } from "@/lib/i18n";
 export const metadata: Metadata = {
-  title: "Fabricante de Vidrio de Baja Emisividad (Low-E) en China — Vidrio con Recubrimiento Energéticamente Eficiente",
+  title: "Fabricante de Vidrio de Baja Emisividad (Low-E) en China — Vidrio con Recubrimiento de Alta Eficiencia Energética",
   description: "Vidrio de baja emisividad (Low-E) personalizado desde China. Opciones de capa blanda y capa dura, ahorro energético del 30–50%, alta transmitancia visible. Combinado con UVA (Unidad de Vidrio Aislante) para un rendimiento térmico máximo.",
   openGraph: {
     title: "Fabricante de Vidrio de Baja Emisividad (Low-E) — Sincere Glass",
@@ -104,6 +106,32 @@ export default function LowEGlassPage() {
         <div className="bg-white pb-8"><div className="max-w-5xl mx-auto px-6 md:px-12"><InlineQuoteCTA text="Tell us your thermal targets and we will recommend the right Low-E configuration." product="low-e" /></div></div>
         <LowEApps />
         <LowEFAQ faqItems={faqItems} />
+        {/* SG-FACTORY-VIDEOS-202612 */}
+        <section className="py-16 md:py-20 bg-brand-dark border-t border-white/10">
+          <div className="max-w-5xl mx-auto px-6 md:px-12">
+            <div className="mb-8">
+              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">Almacén y expedición</p>
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-white">Almacenamiento de vidrio terminado y expedición desde fábrica</h2>
+              <p className="mt-2 text-sm text-white/60">Cada pedido de vidrio de baja emisividad (Low-E) se organiza en bastidores de acero en A en nuestra instalación de 20.000 m² en Wuhan y se expide directamente desde la puerta de la fábrica.</p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div>
+                <div className="rounded-xl overflow-hidden">
+                  <YouTubeEmbed videoId="ISj_xLTZYEc" title="Almacenamiento en bastidores tipo A de vidrio arquitectónico terminado" aspectRatio="16/9" />
+                  <VideoSchema videoId="ISj_xLTZYEc" name="Finished architectural glass A-frame rack storage" description="Paneles de vidrio de seguridad arquitectónico terminados, organizados en bastidores tipo A de acero resistente dentro del almacén de Sincere Glass en Wuhan, antes del despacho." uploadDate="2026-12-01" duration="PT10S" />
+                </div>
+                <p className="mt-3 text-xs text-white/60">Paneles de vidrio de seguridad terminados dispuestos en bastidores tipo A de acero en nuestro almacén de producto terminado en Wuhan.</p>
+              </div>
+              <div>
+                <div className="rounded-xl overflow-hidden">
+                  <YouTubeEmbed videoId="7jN6dhjsXls" title="Camión de transporte de vidrio cargado saliendo de la puerta de la fábrica de Wuhan" aspectRatio="16/9" />
+                  <VideoSchema videoId="7jN6dhjsXls" name="Loaded glass transport truck departing Wuhan factory gate" description="Pedido de vidrio arquitectónico terminado cargado en un camión de transporte, saliendo de la puerta de la fábrica de Sincere Glass en Wuhan, China." uploadDate="2026-12-01" />
+                </div>
+                <p className="mt-3 text-xs text-white/60">Envío de vidrio arquitectónico cargado saliendo directamente desde la puerta de nuestra fábrica en Wuhan.</p>
+              </div>
+            </div>
+          </div>
+        </section>
         <SocialProof />
         <section className="py-20 md:py-28 bg-brand-dark">
           <div className="max-w-3xl mx-auto px-6 md:px-12 text-center">

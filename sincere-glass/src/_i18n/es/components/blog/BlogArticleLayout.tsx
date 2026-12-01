@@ -53,35 +53,98 @@ export function generateArticleMetadata(article: BlogArticle): Metadata {
   };
 }
 
-/** Generates Article + FAQ structured data */
+/**
+ * Generates Article + FAQ structured data as a connected @graph.
+ * The Article node references the site-wide Organization (#organization)
+ * and WebSite (#website) entities defined in src/lib/schema.ts via @id,
+ * so every article plugs into one site entity graph instead of standing
+ * alone. Pillar pages additionally emit an ItemList (see ClusterHub) whose
+ * @id points back at this Article's #article node.
+ */
 export function articleJsonLd(article: BlogArticle, faqItems?: {
   q: string;
   a: string;
 }[]) {
-  const articleSchema = {
-    '@context': 'https://schema.org',
+  const SITE = 'https://sincereglass.com';
+  const url = `${SITE}/blog/${article.slug}`;
+  const image = article.heroImage ? article.heroImage.startsWith('http') ? article.heroImage : `${SITE}${article.heroImage}` : undefined;
+
+  // SG-GEO-INFRA-V1: Entity graph linking for GEO / AI search disambiguation
+  const ENTITY_URI_MAP: Record<string, string> = {
+    "low iron glass": "https://www.wikidata.org/wiki/Q1069727",
+    "ultra-clear glass": "https://www.wikidata.org/wiki/Q1069727",
+    "tempered glass": "https://www.wikidata.org/wiki/Q239891",
+    "laminated glass": "https://www.wikidata.org/wiki/Q1458565",
+    "insulated glass": "https://www.wikidata.org/wiki/Q1191295",
+    "low-e glass": "https://www.wikidata.org/wiki/Q2643083",
+    "astm c1036": "https://www.astm.org/c1036-21.html",
+    "astm c1048": "https://www.astm.org/c1048-18.html",
+    "astm e1300": "https://www.astm.org/e1300-16.html",
+    "astm e2190": "https://www.astm.org/e2190-19.html",
+    "en 12150": "https://standards.cencenelec.eu/",
+    "en 1279": "https://standards.cencenelec.eu/",
+    "en 14449": "https://standards.cencenelec.eu/",
+    "en 14179": "https://standards.cencenelec.eu/",
+    "starphire": "https://www.wikidata.org/wiki/Q7601532",
+    "optiwhite": "https://www.wikidata.org/wiki/Q1458565",
+    "saint-gobain": "https://www.wikidata.org/wiki/Q164974",
+    "guardian glass": "https://www.wikidata.org/wiki/Q1554873"
+  };
+  const toEntityNode = (label: string) => {
+    const clean = label.trim();
+    const uri = ENTITY_URI_MAP[clean.toLowerCase()];
+    return uri ? {
+      '@type': 'Thing',
+      name: clean,
+      sameAs: uri
+    } : {
+      '@type': 'Thing',
+      name: clean
+    };
+  };
+  const aboutEntities = [toEntityNode(article.targetKeyword), ...(article.tags || []).slice(0, 2).map(toEntityNode)];
+  const mentionCandidates = [...(article.secondaryKeywords || []).slice(0, 4), ...(article.relatedProductSlugs || []).map(s => s.replace(/-/g, ' '))];
+  const seenNames = new Set<string>(aboutEntities.map(e => String(e.name).toLowerCase()));
+  const mentionEntities = [];
+  for (const cand of mentionCandidates) {
+    const key = cand.trim().toLowerCase();
+    if (!key || seenNames.has(key)) continue;
+    seenNames.add(key);
+    mentionEntities.push(toEntityNode(cand));
+    if (mentionEntities.length >= 6) break;
+  }
+  const graph: object[] = [{
     '@type': 'Article',
+    '@id': `${url}#article`,
     headline: article.title,
     description: article.excerpt,
-    image: article.heroImage,
+    image,
     datePublished: article.publishDate,
     dateModified: article.updatedDate || article.publishDate,
+    inLanguage: 'en',
+    mainEntityOfPage: {
+      '@id': url
+    },
+    isPartOf: {
+      '@id': `${SITE}/#website`
+    },
     author: {
       '@type': 'Person',
       name: article.author.name,
       url: article.author.url
     },
     publisher: {
-      '@type': 'Organization',
-      name: 'Sincere Glass',
-      url: 'https://sincereglass.com'
-    }
-  };
-  const schemas: object[] = [articleSchema];
+      '@id': `${SITE}/#organization`
+    },
+    about: aboutEntities,
+    ...(mentionEntities.length > 0 ? {
+      mentions: mentionEntities
+    } : {})
+  }];
   if (faqItems && faqItems.length > 0) {
-    schemas.push({
-      '@context': 'https://schema.org',
+    graph.push({
       '@type': 'FAQPage',
+      '@id': `${url}#faq`,
       mainEntity: faqItems.map(item => ({
         '@type': 'Question',
         name: item.q,
@@ -92,7 +155,10 @@ export function articleJsonLd(article: BlogArticle, faqItems?: {
       }))
     });
   }
-  return schemas;
+  return [{
+    '@context': 'https://schema.org',
+    '@graph': graph
+  }];
 }
 export default function BlogArticleLayout({
   article,

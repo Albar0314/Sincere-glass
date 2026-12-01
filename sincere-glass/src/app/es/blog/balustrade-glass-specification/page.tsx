@@ -260,6 +260,19 @@ export default function Page() {
           desarrolla el árbol de decisión equivalente.
         </p>
 
+      {/* SG-GSC-OPT-202611-V1:link-to-12mm-from-balustrade */}
+      <div className="my-8 rounded-xl border border-amber-500/30 bg-slate-900/5 p-5 dark:bg-slate-800/40">
+        <p className="mb-2 text-sm font-semibold text-slate-900 dark:text-slate-100">
+          ¿Comparando barandillas de vidrio monolítico de 12 mm frente a laminado?
+        </p>
+        <p className="text-sm text-slate-700 dark:text-slate-300">Cuando la normativa local permite el uso de vidrio de seguridad monolítico, consulte nuestra <Link href="/blog/12mm-tempered-glass-specifications" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">especificaciones y límites de carga del vidrio templado monolítico de 12 mm</Link> para el peso del panel (30 kg/m²) y las reglas de holgura en los bordes.</p>
+      </div>
+
+        {/* SG-ORPHAN-LINKS-202611 */}
+        <div className="my-8 rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm leading-relaxed text-slate-700">
+          <strong className="text-slate-900">Guía relacionada: </strong>
+          ¿Necesita coordinar las soluciones de barandilla con los calendarios de muro cortina, claraboya y particiones interiores? Consulte nuestra <Link href="/blog/architectural-glass-applications-guide" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">matriz de aplicaciones de vidrio arquitectónico por zona del edificio</Link> para las reglas de selección de vidrio por zona.
+        </div>
         <FAQ items={faqItems} />
 
         {article.buyerFaq && article.buyerFaq.length > 0 && <FAQ items={article.buyerFaq} title="Adquisición y Entrega" />}

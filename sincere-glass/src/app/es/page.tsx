@@ -21,7 +21,6 @@ export const metadata: Metadata = {
   },
   alternates: makeAlternates("/", "es")
 };
-
 export default function HomePage() {
   return <>
       <main>
