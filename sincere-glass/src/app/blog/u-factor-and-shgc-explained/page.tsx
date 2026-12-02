@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import BlogArticleLayout, {
   generateArticleMetadata,
@@ -351,6 +352,20 @@ export default function Page() {
         </aside>
         <section id="faq">
           <h2>FAQ</h2>
+          {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+          <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Interactive ROI Tool</div>
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div>
+                <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Translate U-Factor Gains into Real Energy Payback</h3>
+                <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Turn lower U-factor glazing assemblies into dollar savings per square meter and simple payback periods for your climate zone.</p>
+              </div>
+              <Link href="/tools/triple-pane-roi-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+                Open Thermal ROI Calculator &rarr;
+              </Link>
+            </div>
+          </div>
+
           <FAQ items={faqItems} />
         </section>
 

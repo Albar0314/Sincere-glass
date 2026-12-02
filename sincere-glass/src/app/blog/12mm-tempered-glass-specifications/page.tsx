@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
@@ -459,6 +460,20 @@ export default function Page() {
         <p className="text-sm text-[#8B95A5] mt-6">
           For the pillar view of how this product-level decision fits into a complete architectural glass specification, see our <a href="/blog/architectural-glass-specification-guide" className="text-[#DAA745] hover:underline">architectural glass specification guide</a>.
         </p>
+
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Interactive Engineering Tool</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Check 12mm Tempered Max Panel Size & Jumbo Feasibility</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Test your exact panel width, height, support condition, and wind load against our 3.3m x 15m Wuhan furnace envelope before locking shop drawings.</p>
+            </div>
+            <Link href="/tools/glass-max-panel-size-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Open Max Panel Size Calculator &rarr;
+            </Link>
+          </div>
+        </div>
 
         <FAQ items={faqItems} />
 

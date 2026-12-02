@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from 'next';
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import VideoSchema from "@/components/VideoSchema";
@@ -557,6 +558,20 @@ export default function Page() {
           <VideoSchema videoId="HIUzIrgjsyk" name="Sincere Glass Wuhan factory entrance" description="Exterior entrance of the Sincere Glass (Wuhan Xincheng Glass Co., Ltd.) architectural glass manufacturing facility in Wuhan, Hubei, China." uploadDate="2026-12-01" duration="PT8S" />
         </div>
       </div>
+      {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+      <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+        <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Interactive Logistics Tool</div>
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Verify Packaging Weight & Container Utilization</h3>
+            <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Cross-check supplier packing lists against realistic 20ft and 40ft container payload limits and crate counts.</p>
+          </div>
+          <Link href="/tools/glass-container-load-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+            Launch Container Load Calculator &rarr;
+          </Link>
+        </div>
+      </div>
+
       <FAQ items={buyerFaq} title="Buyer FAQ" />
 
       {/* ─────────────────────────────────────────────────────────── */}

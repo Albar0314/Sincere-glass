@@ -288,6 +288,20 @@ export default function Page() {
           <strong className="text-slate-900">Related Guide: </strong>
           For opaque facade zones where heat buildup, ceramic frit coverage, and fallout retention govern the spec, read our <Link href="/blog/spandrel-glass-guide" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">spandrel glass opacifier, fallout, and heat-strengthening guide</Link>.
         </div>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Interactive Engineering Tool</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Validate Panel Dimensions Against Factory Limits</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Enter glass type, thickness, and wind load to check feasibility across standard and 3.3m x 15m jumbo processing lines.</p>
+            </div>
+            <Link href="/tools/glass-max-panel-size-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Launch Panel Size Calculator &rarr;
+            </Link>
+          </div>
+        </div>
+
         <FAQ items={faqItems} />
 
         <LeadMagnetCTA

@@ -365,6 +365,20 @@ export default function Page() {
           <strong className="text-slate-900">Related Guide: </strong>
           Evaluating curtain walls alongside other building zones or curved elevations? Review our <Link href="/blog/architectural-glass-applications-guide" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">architectural glass applications guide</Link> for zone-by-zone code rules, and compare radius limits and unit economics in our <Link href="/blog/curved-glass-vs-flat-glass" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">curved glass vs. flat glass facade comparison</Link>.
         </div>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Interactive Engineering Tool</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Verify Curtain Wall Unit Size & Aspect Ratio Limits</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Model facade panel dimensions, glass build-up, and wind load to confirm jumbo tempering and autoclave feasibility.</p>
+            </div>
+            <Link href="/tools/glass-max-panel-size-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Check Curtain Wall Size Limits &rarr;
+            </Link>
+          </div>
+        </div>
+
         <FAQ items={buyerFaqItems} />
 
         <RelatedProductsCards slugs={['insulated-glass', 'laminated-glass', 'tempered-glass', 'low-e-glass', 'enameled-glass']} />

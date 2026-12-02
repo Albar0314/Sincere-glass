@@ -1,3 +1,4 @@
+import Link from "next/link";
 import BlogArticleLayout, {
   generateArticleMetadata,
   articleJsonLd,
@@ -378,6 +379,20 @@ export default function Page() {
             <VideoSchema videoId="7jN6dhjsXls" name="Loaded glass transport truck departing Wuhan factory gate" description="Finished architectural glass order loaded onto a transport truck and departing the Sincere Glass factory gate in Wuhan, China." uploadDate="2026-12-01" />
           </div>
         </div>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Interactive Logistics Tool</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Plan Your Container Load Before Requesting FOB / CIF Quotes</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Estimate net glass tonnage, wood-crate fitment, and 20ft vs. 40ft Open Top utilization to minimize landed freight cost per square meter.</p>
+            </div>
+            <Link href="/tools/glass-container-load-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Estimate Container Load &rarr;
+            </Link>
+          </div>
+        </div>
+
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={article.relatedProductSlugs || []} />

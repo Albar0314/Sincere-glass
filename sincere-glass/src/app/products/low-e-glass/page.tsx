@@ -158,6 +158,40 @@ export default function LowEGlassPage() {
             </div>
           </div>
         </section>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:product-hub */}
+        <section className="border-t border-black/5 bg-white py-14">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
+            <h2 className="font-display text-2xl font-bold text-brand-dark tracking-tight">Engineering Tools & Technical Guides</h2>
+            <p className="mt-2 text-sm text-brand-muted max-w-2xl">Quantify Low-E energy savings, calculate container shipments, and optimize facade glazing specs.</p>
+            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <Link href="/tools/triple-pane-roi-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Calculator</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Triple-Pane & Low-E ROI Calculator</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Estimate annual HVAC savings and glazing payback period.</p>
+            </Link>
+            <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Calculator</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Container Load Calculator</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Estimate 20ft and 40ft shipment capacity for coated IGU units.</p>
+            </Link>
+            <Link href="/blog/u-factor-and-shgc-explained" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Thermal</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">U-Factor and SHGC Explained</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Selecting surface #2 vs. #3 Low-E coatings by climate.</p>
+            </Link>
+            <Link href="/blog/double-pane-vs-triple-pane-glass" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Comparison</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Double Pane vs. Triple Pane Glass</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Combining soft-coat Low-E with double or triple cavities.</p>
+            </Link>
+            <Link href="/blog/curtain-wall-glass-specification" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Facade</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Curtain Wall Glass Specification</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Thermal stress, optical coatings, and facade code compliance.</p>
+            </Link>
+            </div>
+          </div>
+        </section>
       </main>
     </>;
 }

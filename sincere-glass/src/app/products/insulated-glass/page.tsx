@@ -161,6 +161,40 @@ export default function InsulatedGlassPage() {
             </div>
           </div>
         </section>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:product-hub */}
+        <section className="border-t border-black/5 bg-white py-14">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
+            <h2 className="font-display text-2xl font-bold text-brand-dark tracking-tight">Engineering Tools & Deep-Dive Guides</h2>
+            <p className="mt-2 text-sm text-brand-muted max-w-2xl">Model energy payback, plan IGU export containers, and explore thermal performance trade-offs.</p>
+            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <Link href="/tools/triple-pane-roi-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Calculator</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Triple-Pane ROI Calculator</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Compare double vs. triple IGU payback by IECC climate zone.</p>
+            </Link>
+            <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Calculator</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Container Load Calculator</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Plan IGU thickness, crate spacing, and container utilization.</p>
+            </Link>
+            <Link href="/blog/insulated-glass-complete-guide" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Pillar Guide</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Insulated Glass Complete Guide</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Full breakdown of cavity widths, spacers, gas fill, and seals.</p>
+            </Link>
+            <Link href="/blog/double-pane-vs-triple-pane-glass" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Comparison</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Double Pane vs. Triple Pane Glass</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">U-factor, weight, framing cost, and when triple glazing pays off.</p>
+            </Link>
+            <Link href="/blog/u-factor-and-shgc-explained" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Thermal</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">U-Factor and SHGC Explained</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">How to balance winter heat retention and summer solar control.</p>
+            </Link>
+            </div>
+          </div>
+        </section>
       </main>
     </>
   );

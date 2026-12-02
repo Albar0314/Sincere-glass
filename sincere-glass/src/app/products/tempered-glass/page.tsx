@@ -183,6 +183,40 @@ export default function TemperedGlassPage() {
             </div>
           </div>
         </section>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:product-hub */}
+        <section className="border-t border-black/5 bg-white py-14">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
+            <h2 className="font-display text-2xl font-bold text-brand-dark tracking-tight">Engineering Tools & Technical Guides</h2>
+            <p className="mt-2 text-sm text-brand-muted max-w-2xl">Validate maximum panel dimensions, plan export container loads, or review tempered glass standards.</p>
+            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <Link href="/tools/glass-max-panel-size-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Calculator</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Max Panel Size Calculator</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Check 4mm to 19mm tempered span feasibility up to 3.3m x 15m.</p>
+            </Link>
+            <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Calculator</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Container Load Calculator</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Estimate 20ft and 40ft crate layout and glass payload weight.</p>
+            </Link>
+            <Link href="/blog/12mm-tempered-glass-specifications" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Spec Guide</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">12mm Tempered Glass Specifications</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Weight, wind load, deflection, and hardware tolerances.</p>
+            </Link>
+            <Link href="/blog/tempered-glass-vs-annealed-glass" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Comparison</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Tempered vs. Annealed Glass</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Strength, breakage patterns, and building code requirements.</p>
+            </Link>
+            <Link href="/blog/how-is-tempered-glass-made" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Process</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">How Is Tempered Glass Made</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Heating, quenching, roller wave control, and heat-soak testing.</p>
+            </Link>
+            </div>
+          </div>
+        </section>
       </main>
     </>;
 }

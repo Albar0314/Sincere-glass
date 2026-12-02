@@ -448,6 +448,20 @@ export default function Page() {
         <InlineQuoteCTA variant="dark" />
 
         <h2 id="faq">Technical FAQ: Selecting Low Iron Glass Thickness</h2>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Interactive Engineering Tool</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Check Max Span for Your Chosen Low Iron Thickness</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Cross-check your 6mm to 19mm low iron panel size against real tempering furnace limits and aspect-ratio rules.</p>
+            </div>
+            <Link href="/tools/glass-max-panel-size-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Run Max Panel Size Calculator &rarr;
+            </Link>
+          </div>
+        </div>
+
         <FAQ items={faqItems} title="" />
 
         <RelatedProductsCards

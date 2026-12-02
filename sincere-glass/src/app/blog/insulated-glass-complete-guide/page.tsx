@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ClusterHub from "@/components/blog/ClusterHub";
 import type { Metadata } from "next";
 import BlogArticleLayout, {
@@ -325,6 +326,20 @@ export default function Page() {
           <li>Need exact thermal targets for your climate zone? Read our <a href="/blog/u-factor-and-shgc-explained" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">U-factor vs. SHGC and European g-value climate selection guide</a>.</li>
         </ul>
       </div>
+
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Interactive ROI Tool</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Estimate Double vs. Triple IGU Energy Payback</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Compare annual heating and cooling savings, incremental glazing cost, and payback years across building climate zones.</p>
+            </div>
+            <Link href="/tools/triple-pane-roi-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Calculate IGU Payback &rarr;
+            </Link>
+          </div>
+        </div>
 
         <FAQ items={faqItems} title="Frequently Asked Questions" />
 

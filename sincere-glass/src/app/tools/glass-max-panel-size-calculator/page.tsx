@@ -158,6 +158,29 @@ export default function Page() {
           </div>
         </div>
       </section>
+      {/* SG-INTERNAL-LINKS-TRIANGLE-V1:tool-to-blog */}
+      <section className="border-t border-[#3A4250]/30 py-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-lg font-bold text-[#F2F0ED] mb-4">Related Technical & Specification Guides</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <Link href="/blog/architectural-glass-specification-guide" className="rounded-lg border border-[#3A4250]/40 bg-[#3A4250]/15 p-4 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs text-[#DAA745] uppercase tracking-wider mb-1">Pillar Guide</div>
+              <div className="text-base font-semibold text-[#F2F0ED]">Architectural Glass Specification Guide</div>
+              <p className="mt-1 text-xs text-[#8B95A5] leading-relaxed">Complete 6-attribute framework for thickness, coating, and size.</p>
+            </Link>
+            <Link href="/blog/12mm-tempered-glass-specifications" className="rounded-lg border border-[#3A4250]/40 bg-[#3A4250]/15 p-4 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs text-[#DAA745] uppercase tracking-wider mb-1">Spec Guide</div>
+              <div className="text-base font-semibold text-[#F2F0ED]">12mm Tempered Glass Specifications</div>
+              <p className="mt-1 text-xs text-[#8B95A5] leading-relaxed">Weight per m2, wind load limits, and framing tolerances.</p>
+            </Link>
+            <Link href="/blog/low-iron-glass-thickness" className="rounded-lg border border-[#3A4250]/40 bg-[#3A4250]/15 p-4 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs text-[#DAA745] uppercase tracking-wider mb-1">Thickness</div>
+              <div className="text-base font-semibold text-[#F2F0ED]">4mm to 19mm Low Iron Glass Thickness</div>
+              <p className="mt-1 text-xs text-[#8B95A5] leading-relaxed">Optical clarity vs. structural span across ultra-clear panels.</p>
+            </Link>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }

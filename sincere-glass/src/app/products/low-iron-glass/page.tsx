@@ -376,6 +376,30 @@ export default function LowIronGlassProductPage() {
           ))}
         </div>
       </section>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:product-hub */}
+        <section className="border-t border-slate-200 bg-slate-50 py-14">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
+            <h2 className="text-2xl font-bold text-slate-900 tracking-tight">Interactive Engineering Calculators</h2>
+            <p className="mt-2 text-sm text-slate-600 max-w-2xl">Validate ultra-clear panel dimensions and export container loading before requesting a factory quote.</p>
+            <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <Link href="/tools/glass-max-panel-size-calculator" className="group rounded-xl border border-slate-200 bg-white p-5 hover:border-amber-500/70 hover:shadow-sm transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-amber-700">Calculator</div>
+              <h3 className="mt-1.5 text-base font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">Max Panel Size Calculator</h3>
+              <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">Verify 6mm to 19mm low iron panel limits up to 3.3m x 15m.</p>
+            </Link>
+            <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-slate-200 bg-white p-5 hover:border-amber-500/70 hover:shadow-sm transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-amber-700">Calculator</div>
+              <h3 className="mt-1.5 text-base font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">Container Load Calculator</h3>
+              <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">Estimate A-frame crate layout and 20ft / 40ft container weight.</p>
+            </Link>
+            <Link href="/tools" className="group rounded-xl border border-slate-200 bg-white p-5 hover:border-amber-500/70 hover:shadow-sm transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-amber-700">Tools Hub</div>
+              <h3 className="mt-1.5 text-base font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">All Glass Engineering Tools</h3>
+              <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">Browse panel sizing, thermal ROI, and logistics calculators.</p>
+            </Link>
+            </div>
+          </div>
+        </section>
     </main>
   );
 }

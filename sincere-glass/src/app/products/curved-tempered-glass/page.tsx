@@ -449,6 +449,35 @@ export default function CurvedTemperedGlassPage() {
           </div>
         </div>
       </section>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:product-hub */}
+        <section className="border-t border-[#3A4250]/40 bg-[#1C1F26] py-14">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
+            <h2 className="text-2xl font-bold text-[#F2F0ED] tracking-tight">Engineering Tools & Technical Guides</h2>
+            <p className="mt-2 text-sm text-[#8B95A5] max-w-2xl">Check dimensional envelopes, plan export packaging, and compare curved vs. flat facade glazing.</p>
+            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <Link href="/tools/glass-max-panel-size-calculator" className="group rounded-xl border border-[#3A4250]/50 bg-[#3A4250]/15 p-5 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Calculator</div>
+              <h3 className="mt-1.5 text-base font-semibold text-[#F2F0ED] group-hover:text-[#DAA745] transition-colors">Max Panel Size Calculator</h3>
+              <p className="mt-1.5 text-xs text-[#8B95A5] leading-relaxed">Check curved tempered arc length, thickness, and feasibility.</p>
+            </Link>
+            <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-[#3A4250]/50 bg-[#3A4250]/15 p-5 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Calculator</div>
+              <h3 className="mt-1.5 text-base font-semibold text-[#F2F0ED] group-hover:text-[#DAA745] transition-colors">Container Load Calculator</h3>
+              <p className="mt-1.5 text-xs text-[#8B95A5] leading-relaxed">Estimate export crate footprint and container payload weight.</p>
+            </Link>
+            <Link href="/blog/curved-glass-vs-flat-glass" className="group rounded-xl border border-[#3A4250]/50 bg-[#3A4250]/15 p-5 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Comparison</div>
+              <h3 className="mt-1.5 text-base font-semibold text-[#F2F0ED] group-hover:text-[#DAA745] transition-colors">Curved Glass vs. Flat Glass</h3>
+              <p className="mt-1.5 text-xs text-[#8B95A5] leading-relaxed">Cost multipliers, minimum bend radius, and faceted trade-offs.</p>
+            </Link>
+            <Link href="/blog/curtain-wall-glass-specification" className="group rounded-xl border border-[#3A4250]/50 bg-[#3A4250]/15 p-5 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Facade</div>
+              <h3 className="mt-1.5 text-base font-semibold text-[#F2F0ED] group-hover:text-[#DAA745] transition-colors">Curtain Wall Glass Specification</h3>
+              <p className="mt-1.5 text-xs text-[#8B95A5] leading-relaxed">Structural glazing tolerances and regional facade standards.</p>
+            </Link>
+            </div>
+          </div>
+        </section>
     </>
   );
 }

@@ -135,6 +135,40 @@ export default function EnamelGlassPage() {
             </div>
           </div>
         </section>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:product-hub */}
+        <section className="border-t border-black/5 bg-white py-14">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
+            <h2 className="font-display text-2xl font-bold text-brand-dark tracking-tight">Engineering Tools & Technical Guides</h2>
+            <p className="mt-2 text-sm text-brand-muted max-w-2xl">Check ceramic-frit panel size limits, plan export crating, and review spandrel and facade guides.</p>
+            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <Link href="/tools/glass-max-panel-size-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Calculator</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Max Panel Size Calculator</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Check jumbo tempered and ceramic-frit dimensional limits.</p>
+            </Link>
+            <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Calculator</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Container Load Calculator</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Estimate crate count and net tonnage for facade orders.</p>
+            </Link>
+            <Link href="/blog/spandrel-glass-guide" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Facade</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Spandrel Glass Specification Guide</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Opacifier options, thermal shock, and fallout protection.</p>
+            </Link>
+            <Link href="/blog/architectural-glass-types-guide" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Pillar Guide</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Architectural Glass Types Guide</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">How enameled glass pairs with tempered, laminated, and IGU.</p>
+            </Link>
+            <Link href="/blog/architectural-glass-applications-guide" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Applications</div>
+              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Architectural Glass Applications Guide</h3>
+              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Matching decorative frit and safety glass by building zone.</p>
+            </Link>
+            </div>
+          </div>
+        </section>
       </main>
     </>;
 }
