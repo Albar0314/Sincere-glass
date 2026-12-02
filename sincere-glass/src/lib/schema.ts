@@ -19,7 +19,7 @@ export function getOrganizationSchema() {
     logo: `${SITE}/images/logo.png`,
     image: `${SITE}/images/logo.png`,
     description:
-      "Architectural glass manufacturer in China specializing in tempered, insulated, laminated, enameled and Low-E glass. Two factories, 20,000 m\u00b2, 3C certified, exporting worldwide.",
+      "Architectural glass manufacturer in China specializing in tempered, insulated, laminated, Low-E, low iron, curved tempered, and enameled glass up to 3.3m x 15m. Two factories, 20,000 m\u00b2, 3C certified, serving global projects.",
     foundingDate: "2005",
     industry: "Architectural Glass Manufacturing",
     address: [
@@ -43,7 +43,7 @@ export function getOrganizationSchema() {
         "@type": "ContactPoint",
         contactType: "Sales",
         email: "inquiry@sincereglass.com",
-        availableLanguage: ["English", "Chinese"],
+        availableLanguage: ["English", "Spanish", "Chinese"],
         areaServed: "Worldwide",
       },
       {
@@ -65,6 +65,8 @@ export function getOrganizationSchema() {
       "Laminated Glass",
       "Enameled Glass",
       "Low-E Glass",
+      "Low Iron Glass",
+      "Curved Tempered Glass",
       "Architectural Glazing",
       "Curtain Wall Glass",
     ],
