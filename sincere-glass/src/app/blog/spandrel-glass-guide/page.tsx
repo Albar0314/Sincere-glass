@@ -221,6 +221,17 @@ export default function SpandrelGlassGuidePage() {
 
         <CostDisclaimer />
 
+        {/* SG-ART37-FRITTED-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Related Ceramic Frit Guide</div>
+          <p className="mt-1.5 text-sm text-[#C5CCD6] m-0">
+            Specifying patterned vision glazing alongside opaque spandrels? Read our complete{" "}
+            <Link href="/blog/fritted-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Fritted Glass (Ceramic Frit) Specification Guide
+            </Link>{" "}
+            for dot coverage %, VLT/SHGC shading math, surface #2 vs. #3 rules, and bird-safe 2x4 patterns.
+          </p>
+        </div>
         <FAQ items={faqItems} />
 
         <LeadMagnetCTA
