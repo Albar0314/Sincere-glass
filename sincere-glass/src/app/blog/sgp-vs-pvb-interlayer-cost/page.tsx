@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from "next/link";
 import Script from 'next/script';
 import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
 import BlogArticleLayout, {
@@ -478,6 +479,14 @@ export default function Page() {
         <p className="text-sm text-[#8B95A5] mt-6">
           For the pillar view of how this product-level decision fits into a complete architectural glass specification, see our <a href="/blog/architectural-glass-specification-guide" className="text-[#DAA745] hover:underline">architectural glass specification guide</a>.
         </p>
+        {/* SG-ART38-RECIP-V1 */}
+        <div className="my-6 rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-sm text-slate-800">
+          <strong>Related Acoustic Guide:</strong> Comparing interlayers for soundproofing rather than wind load? Read why rigid ionoplasts lose damping in our 
+          <Link href="/blog/acoustic-laminated-glass-guide" className="font-semibold text-amber-900 underline hover:text-amber-700">
+            acoustic laminated glass & interlayer damping guide
+          </Link>.
+        </div>
+
 
         <FAQ items={faqItems} />
 

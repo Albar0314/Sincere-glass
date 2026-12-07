@@ -1,4 +1,5 @@
 import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import Link from "next/link";
 import BlogArticleLayout, {
   generateArticleMetadata,
   articleJsonLd,
@@ -269,6 +270,14 @@ export default function Page() {
             rare elsewhere.
           </li>
         </ul>
+        {/* SG-ART38-RECIP-V1 */}
+        <div className="my-6 rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-sm text-slate-800">
+          <strong>Related Acoustic Guide:</strong> Need both thermal efficiency and highway/airport noise reduction? Explore asymmetric assemblies in our 
+          <Link href="/blog/acoustic-laminated-glass-guide" className="font-semibold text-amber-900 underline hover:text-amber-700">
+            acoustic laminated glass & IGU specification guide
+          </Link>.
+        </div>
+
 
         <FAQ items={buyerFaqItems} />
 
