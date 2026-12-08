@@ -1,18 +1,11 @@
+// SG-TEMPERED-V2-MONEY-PAGE
 import { Metadata } from "next";
-import TemperedHero from "@/components/products/tempered/TemperedHero";
-import WhatIs from "@/components/products/tempered/WhatIs";
-import StressDiagram from "@/components/products/tempered/StressDiagram";
-import RequestSample from "@/components/products/tempered/RequestSample";
-import ManufacturingProcess from "@/components/products/tempered/ManufacturingProcess";
-import BreakageComparison from "@/components/products/tempered/BreakageComparison";
-import TemperedAdvantages from "@/components/products/tempered/TemperedAdvantages";
-import WhySincere from "@/components/products/tempered/WhySincere";
+import TemperedHeroV2 from "@/components/products/tempered/TemperedHeroV2";
 import TemperedSpecs from "@/components/products/tempered/TemperedSpecs";
 import InlineQuoteCTA from "@/components/products/InlineQuoteCTA";
 import GlassComparison from "@/components/products/tempered/GlassComparison";
 import TemperedApplications from "@/components/products/tempered/TemperedApplications";
 import TemperedFAQ from "@/components/products/tempered/TemperedFAQ";
-import SocialProof from "@/components/products/tempered/SocialProof";
 import TemperedCTA from "@/components/products/tempered/TemperedCTA";
 import Link from "@/components/LocalizedLink";
 import Image from "next/image";
@@ -21,56 +14,68 @@ import { makeAlternates } from "@/lib/i18n";
 import ProductEquipmentShowcase from "@/components/ProductEquipmentShowcase";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import VideoSchema from "@/components/VideoSchema";
+
 export const metadata: Metadata = {
   title: "Tempered Glass Manufacturer China — Custom Sizes up to 3.3 m × 15 m",
-  description: "Custom tempered glass from China. 3.8-19mm, panels up to 3.3 m × 15 m, 3C certified. 4-5× stronger than annealed glass. Factory-direct pricing, 7-15 day lead time.",
+  description:
+    "Custom tempered glass from China. 3.8-19mm, panels up to 3.3 m × 15 m, 3C certified. 4-5× stronger than annealed glass. Factory-direct pricing, 7-15 day lead time.",
   openGraph: {
     title: "Tempered Glass Manufacturer — Sincere Glass",
-    description: "Custom architectural tempered glass. Flat & bent, 3.8-19mm, max 3.3 m × 15 m. 3C certified, factory direct.",
+    description:
+      "Custom architectural tempered glass. Flat & bent, 3.8-19mm, max 3.3 m × 15 m. 3C certified, factory direct.",
     url: "https://sincereglass.com/products/tempered-glass",
-    images: [{
-      url: "https://sincereglass.com/images/products/tempered.jpg"
-    }]
+    images: [{ url: "https://sincereglass.com/images/products/tempered.jpg" }],
   },
-  alternates: makeAlternates("/products/tempered-glass")
+  alternates: makeAlternates("/products/tempered-glass"),
 };
-const faqItems = [{
-  q: "What is the difference between tempered glass and normal glass?",
-  a: "Tempered glass is 4-5 times stronger than standard annealed glass. It is made by heating float glass to near its softening point (around 620°C) and then rapidly cooling it. When broken, it shatters into small, blunt granules instead of dangerous sharp shards."
-}, {
-  q: "Can tempered glass be cut after tempering?",
-  a: "No. Once glass is tempered, it cannot be cut, drilled, or edge-worked. All fabrication must be completed before the tempering process. This is why precise measurements are critical when ordering."
-}, {
-  q: "What thickness of tempered glass do you manufacture?",
-  a: "We manufacture tempered glass from 3.8mm to 19mm. Common architectural thicknesses are 6mm, 8mm, 10mm, and 12mm. Our furnaces handle panels up to 3m wide and 15m long."
-}, {
-  q: "Is your tempered glass certified?",
-  a: "Yes, all our tempered glass carries China’s 3C (CCC) certification and complies with GB 15763.2-2005. We provide full test reports and compliance documentation."
-}, {
-  q: "What is the lead time for tempered glass orders?",
-  a: "Standard orders: 7-15 business days. Oversized or special processing: 15-25 business days. Contact us with your specs for an accurate timeline."
-}, {
-  q: "Can tempered glass be used for structural applications?",
-  a: "Yes — curtain walls, glass doors, skylights, balustrades, and canopies. For post-breakage integrity, we recommend laminated tempered glass."
-}];
+
+const faqItems = [
+  {
+    q: "What is the MOQ and lead time for custom tempered glass orders?",
+    a: "Standard MOQ is 100 m2 for common architectural thicknesses (6mm, 8mm, 10mm, 12mm) and 200-500 m2 for 15mm/19mm or jumbo plates. Production lead time is 7-15 working days for standard orders, and 15-25 working days for oversized panels, heavy CNC drilling, or heat-soaked batches.",
+  },
+  {
+    q: "What is the maximum tempered glass panel size you can manufacture?",
+    a: "Our two convection tempering furnaces in Wuhan process architectural panels up to 3.3 m x 15 m (thickness 3.8mm to 19mm). Because all cutting, edge grinding, and hole drilling must happen before tempering, we verify every panel against our furnace envelope before order confirmation.",
+  },
+  {
+    q: "Do you offer Heat-Soak Testing (HST) to prevent spontaneous breakage?",
+    a: "Yes. For high-rise curtain walls, balustrades, and overhead glazing where nickel sulfide (NiS) spontaneous breakage risk must be minimized, we offer EN 14179 heat-soak testing (290 C hold) on request. Add approximately 2-3 working days to standard lead time.",
+  },
+  {
+    q: "How is tempered glass packed for ocean freight to prevent breakage?",
+    a: "Export orders are packed in fumigation-free plywood crates with interleaving paper or anti-mold powder between every lite, corner protection, and heavy-duty steel strapping. Crates are engineered for 20ft GP, 40ft HQ, or Open-Top containers (for jumbo panels).",
+  },
+  {
+    q: "What certifications and quality test reports come with export shipments?",
+    a: "All tempered glass produced at our 20,000 m2 Wuhan facility carries mandatory China 3C (CCC) certification under GB 15763.2-2005. We supply raw float mill test certificates (MTC), batch fragmentation and surface stress inspection reports, and can arrange third-party lab testing to ASTM C1048 or EN 12150 when specified.",
+  },
+  {
+    q: "What information do you need to provide an accurate factory quote?",
+    a: "Send your glass thickness, substrate type (clear, low-iron, or tinted), panel dimensions and quantities (or CAD drawings for holes/cutouts), edge finish, heat-soak requirement, and destination port. We respond within 24 hours with an itemized EXW or FOB Wuhan quotation.",
+  },
+];
+
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: faqItems.map(f => ({
+  mainEntity: faqItems.map((f) => ({
     "@type": "Question",
     name: f.q,
     acceptedAnswer: {
       "@type": "Answer",
-      text: f.a
-    }
-  }))
+      text: f.a,
+    },
+  })),
 };
+
 const productSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   serviceType: "Architectural Glass Manufacturing",
   name: "Tempered Glass",
-  description: "Custom architectural tempered glass, 3.8-19mm, panels up to 3.3 m × 15 m. 3C certified.",
+  description:
+    "Custom architectural tempered glass, 3.8-19mm, panels up to 3.3 m × 15 m. 3C certified.",
   image: "https://sincereglass.com/images/products/tempered.jpg",
   category: "Architectural Glass",
   provider: {
@@ -87,136 +92,333 @@ const productSchema = {
     audienceType: "Architects, Contractors, Facade Engineers, Glass Importers",
   },
 };
-const otherProducts = products.filter(p => p.slug !== "tempered-glass");
+
+const FABRICATION_CAPABILITIES = [
+  {
+    title: "Float Substrates",
+    items: "Clear float, Ultra-clear low-iron (Fe2O3 < 0.01%), Euro grey, Ford blue, bronze, and Low-E coatable glass.",
+  },
+  {
+    title: "Edgework & Finishing",
+    items: "Arrised / seamed edge, flat polished, pencil polished, mitered, and beveled edges across 4 dedicated grinding lines.",
+  },
+  {
+    title: "CNC Holes & Cutouts",
+    items: "Precision countersunk holes, patch-fitting cutouts, hinge notches, and spider-fitting drilling prior to tempering.",
+  },
+  {
+    title: "Value-Added Treatments",
+    items: "Heat-Soak Testing (EN 14179), silk-screen ceramic frit borders, curved tempering (Rmin 500mm), and further lamination/IGU.",
+  },
+];
+
+const COMMERCIAL_GUARANTEES = [
+  {
+    step: "01",
+    title: "MOQ & Pre-Production Samples",
+    desc: "100 m2 MOQ for stock thicknesses (6-12mm); 200-500 m2 for 15-19mm or jumbo plates. Sample panes available for edgework and tint approval before mass production.",
+  },
+  {
+    step: "02",
+    title: "Predictable Lead Times",
+    desc: "7-15 working days for standard tempered orders; 15-25 working days for jumbo panels, complex CNC cutouts, or heat-soaked batches. EXW or FOB Wuhan terms.",
+  },
+  {
+    step: "03",
+    title: "Export-Grade Crating",
+    desc: "Fumigation-free plywood crates with moisture barrier, interleaving paper, and steel-strapped A-frame blocking sized for 20ft GP, 40ft HQ, or Open-Top containers.",
+  },
+  {
+    step: "04",
+    title: "Batch QC & Compliance Docs",
+    desc: "100% dimensional and visual inspection, 90-110 MPa surface stress verification, China 3C marking, float MTC, and third-party ASTM/EN test reports on request.",
+  },
+];
+
+const otherProducts = products.filter((p) => p.slug !== "tempered-glass");
+
 export default function TemperedGlassPage() {
-  return <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{
-      __html: JSON.stringify(faqSchema)
-    }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{
-      __html: JSON.stringify(productSchema)
-    }} />
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+      />
       <main>
-        {/* 1. Hero — first impression + CTA */}
-        <TemperedHero />
+        {/* 1. B2B Factory Hero — Hard specs + Dual CTA */}
+        <TemperedHeroV2 />
 
-        {/* 2. What is — educational hook */}
-        <WhatIs />
+        {/* 2. Technical Specifications + Fabrication Capabilities (Promoted to #2) */}
+        <TemperedSpecs />
 
-        {/* 3. Stress diagram — visual science (NEW) */}
-        <StressDiagram />
+        <section className="py-12 md:py-16 bg-white border-t border-black/5">
+          <div className="max-w-6xl mx-auto px-6 md:px-12">
+            <div className="mb-8">
+              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">
+                In-House Deep Processing
+              </p>
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-brand-dark tracking-tight">
+                Substrates, Edgework &amp; CNC Fabrication
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+              {FABRICATION_CAPABILITIES.map((cap) => (
+                <div
+                  key={cap.title}
+                  className="rounded-xl border border-black/10 bg-brand-lighter/50 p-5"
+                >
+                  <h3 className="font-display text-base font-semibold text-brand-dark">
+                    {cap.title}
+                  </h3>
+                  <p className="mt-2 text-sm text-brand-muted leading-relaxed">
+                    {cap.items}
+                  </p>
+                </div>
+              ))}
+            </div>
+            <div className="mt-8">
+              <InlineQuoteCTA
+                text="Have your glass schedule or CAD drawings ready? Get an EXW/FOB Wuhan quote within 24 hours."
+                product="Tempered Glass"
+              />
+            </div>
+          </div>
+        </section>
 
-        {/* 4. Request sample — low-friction CTA (NEW, breaks up education) */}
-        <RequestSample />
+        {/* 3. Commercial Terms & Export Readiness */}
+        <section className="py-16 md:py-20 bg-brand-lighter border-t border-black/5">
+          <div className="max-w-6xl mx-auto px-6 md:px-12">
+            <div className="max-w-2xl mb-10">
+              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">
+                Ordering &amp; Logistics
+              </p>
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-brand-dark tracking-tight">
+                Commercial Terms, Export Crating &amp; Quality Assurance
+              </h2>
+              <p className="mt-2 text-sm text-brand-muted">
+                Direct factory supply from our 20,000 m&sup2; Wuhan &amp; Honghu facilities &mdash; transparent MOQs, export packaging, and full batch documentation.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+              {COMMERCIAL_GUARANTEES.map((item) => (
+                <div
+                  key={item.step}
+                  className="rounded-xl bg-white border border-black/10 p-6 shadow-sm"
+                >
+                  <div className="text-xs font-bold text-brand-accent tracking-wider">
+                    {item.step}
+                  </div>
+                  <h3 className="mt-2 font-display text-base font-semibold text-brand-dark">
+                    {item.title}
+                  </h3>
+                  <p className="mt-2 text-sm text-brand-muted leading-relaxed">
+                    {item.desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
 
-        {/* 5. Manufacturing — interactive process (auto-rotate) */}
-        <ManufacturingProcess />
+        {/* 4. Factory Proof — Tempering Furnace Footage & Equipment */}
         <section className="py-16 md:py-20 bg-brand-dark border-t border-white/10">
           <div className="max-w-5xl mx-auto px-6 md:px-12">
             <div className="mb-6">
-              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">Factory footage</p>
-              <h2 className="font-display text-2xl md:text-3xl font-bold text-white">Inside the tempering furnace</h2>
-              <p className="mt-2 text-sm text-white/60">Our oversized tempering furnace in operation - jumbo panels up to 3.3 m x 15 m.</p>
+              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">
+                Factory Footage
+              </p>
+              <h2 className="font-display text-2xl md:text-3xl font-bold text-white">
+                Inside Our 3.3 m &times; 15 m Tempering Furnace
+              </h2>
+              <p className="mt-2 text-sm text-white/60">
+                Real production footage from our Wuhan plant &mdash; heating and air-quenching architectural glass panels up to jumbo dimensions.
+              </p>
             </div>
             <div className="rounded-xl overflow-hidden">
-              <YouTubeEmbed videoId="expE_icthfo" title="Inside the tempering furnace" aspectRatio="16/9" autoLoad />
-              <VideoSchema videoId="expE_icthfo" name="Tempering furnace in operation" description="Sincere Glass tempering furnace heating and air-quenching architectural glass panels at the Wuhan facility." uploadDate="2026-11-03" duration="PT20S" /> {/* SG-PRODUCT-VIDEO-SCHEMA-V1 */}
+              <YouTubeEmbed
+                videoId="expE_icthfo"
+                title="Inside the tempering furnace"
+                aspectRatio="16/9"
+                autoLoad
+              />
+              <VideoSchema
+                videoId="expE_icthfo"
+                name="Tempering furnace in operation"
+                description="Sincere Glass tempering furnace heating and air-quenching architectural glass panels at the Wuhan facility."
+                uploadDate="2026-11-03"
+                duration="PT20S"
+              />
             </div>
           </div>
         </section>
 
-
-        {/* 6. Breakage — visual wow (auto-switch) */}
-        <BreakageComparison />
-
-        {/* 7. Advantages — numbers that matter */}
-        <TemperedAdvantages />
-
-        {/* 8. Why Sincere — competitive differentiators */}
-        <WhySincere />
-        <section className="py-8 bg-brand-lighter">
-        <div className="max-w-5xl mx-auto px-6 md:px-12">
-         <ProductEquipmentShowcase
-         categoryKey="tempering"
-         heading="The furnace that tempers every panel"
-         tagline="Two tempering furnaces, up to 3.3 m × 15 m, 90-110 MPa surface compressive stress."
-        />
-        </div>
-        </section>
-        {/* 9. Specs */}
-        <TemperedSpecs />
-        <div className="bg-brand-lighter pb-8">
+        <section className="py-10 bg-brand-lighter">
           <div className="max-w-5xl mx-auto px-6 md:px-12">
-            <InlineQuoteCTA text="Have your dimensions ready? Get a precise quote within 24 hours." product="tempered" />
+            <ProductEquipmentShowcase
+              categoryKey="tempering"
+              heading="The furnaces that temper every panel"
+              tagline="Two convection tempering furnaces, up to 3.3 m × 15 m, 90-110 MPa surface compressive stress."
+            />
           </div>
-        </div>
+        </section>
 
-        {/* 10. Glass comparison table */}
+        {/* 5. Selection Comparison & Architectural Applications */}
         <GlassComparison />
-
-        {/* 11. Applications */}
         <TemperedApplications />
 
-        {/* 12. FAQ */}
-        <TemperedFAQ faqItems={faqItems} />
-
-        {/* 13. Social proof bar (NEW) */}
-        <SocialProof />
-
-        {/* 14. Final CTA */}
-        <TemperedCTA />
-
-        {/* 15. Related products */}
-        <section className="py-16 md:py-24 bg-brand-lighter">
-          <div className="max-w-7xl mx-auto px-6 md:px-12">
-            <h2 className="font-display text-2xl font-bold text-brand-dark tracking-tight mb-8">Other Products</h2>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-              {otherProducts.map(p => <Link key={p.slug} href={"/products/" + p.slug} className="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
-                  <div className="relative aspect-[16/9] overflow-hidden">
-                    <Image src={p.image} alt={p.name} fill className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="33vw" />
-                  </div>
-                  <div className="p-4">
-                    <h3 className="font-display font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">{p.name}</h3>
-                    <p className="mt-1 text-xs text-brand-muted line-clamp-1">{p.tagline}</p>
-                  </div>
-                </Link>)}
+        <div className="bg-white border-y border-black/5 py-6">
+          <div className="max-w-5xl mx-auto px-6 md:px-12 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-sm text-brand-muted">
+            <span>
+              Looking for manufacturing process details or breakage science?
+            </span>
+            <div className="flex flex-wrap gap-4 font-medium">
+              <Link
+                href="/blog/how-is-tempered-glass-made"
+                className="text-brand-dark hover:text-brand-accent underline underline-offset-4"
+              >
+                How Tempered Glass Is Made &rarr;
+              </Link>
+              <Link
+                href="/blog/tempered-glass-vs-annealed-glass"
+                className="text-brand-dark hover:text-brand-accent underline underline-offset-4"
+              >
+                Tempered vs. Annealed Glass &rarr;
+              </Link>
             </div>
           </div>
-        </section>
+        </div>
+
+        {/* 6. Buyer-Intent FAQ */}
+        <TemperedFAQ faqItems={faqItems} />
+
+        {/* 7. Final Conversion CTA */}
+        <TemperedCTA />
+
+        {/* Engineering Tools & Technical Guides (Triangle Links Preserved) */}
         {/* SG-INTERNAL-LINKS-TRIANGLE-V1:product-hub */}
         <section className="border-t border-black/5 bg-white py-14">
           <div className="max-w-7xl mx-auto px-6 md:px-12">
-            <h2 className="font-display text-2xl font-bold text-brand-dark tracking-tight">Engineering Tools & Technical Guides</h2>
-            <p className="mt-2 text-sm text-brand-muted max-w-2xl">Validate maximum panel dimensions, plan export container loads, or review tempered glass standards.</p>
+            <h2 className="font-display text-2xl font-bold text-brand-dark tracking-tight">
+              Engineering Tools &amp; Technical Guides
+            </h2>
+            <p className="mt-2 text-sm text-brand-muted max-w-2xl">
+              Validate maximum panel dimensions, plan export container loads, or review tempered glass standards.
+            </p>
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            <Link href="/tools/glass-max-panel-size-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
-              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Calculator</div>
-              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Max Panel Size Calculator</h3>
-              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Check 4mm to 19mm tempered span feasibility up to 3.3m x 15m.</p>
-            </Link>
-            <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
-              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Calculator</div>
-              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Container Load Calculator</h3>
-              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Estimate 20ft and 40ft crate layout and glass payload weight.</p>
-            </Link>
-            <Link href="/blog/12mm-tempered-glass-specifications" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
-              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Spec Guide</div>
-              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">12mm Tempered Glass Specifications</h3>
-              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Weight, wind load, deflection, and hardware tolerances.</p>
-            </Link>
-            <Link href="/blog/tempered-glass-vs-annealed-glass" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
-              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Comparison</div>
-              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">Tempered vs. Annealed Glass</h3>
-              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Strength, breakage patterns, and building code requirements.</p>
-            </Link>
-            <Link href="/blog/how-is-tempered-glass-made" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">
-              <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">Process</div>
-              <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">How Is Tempered Glass Made</h3>
-              <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">Heating, quenching, roller wave control, and heat-soak testing.</p>
-            </Link>
+              <Link
+                href="/tools/glass-max-panel-size-calculator"
+                className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all"
+              >
+                <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">
+                  Calculator
+                </div>
+                <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">
+                  Max Panel Size Calculator
+                </h3>
+                <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">
+                  Check 4mm to 19mm tempered span feasibility up to 3.3m x 15m.
+                </p>
+              </Link>
+              <Link
+                href="/tools/glass-container-load-calculator"
+                className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all"
+              >
+                <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">
+                  Calculator
+                </div>
+                <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">
+                  Container Load Calculator
+                </h3>
+                <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">
+                  Estimate 20ft and 40ft crate layout and glass payload weight.
+                </p>
+              </Link>
+              <Link
+                href="/blog/12mm-tempered-glass-specifications"
+                className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all"
+              >
+                <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">
+                  Spec Guide
+                </div>
+                <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">
+                  12mm Tempered Glass Specifications
+                </h3>
+                <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">
+                  Weight, wind load, deflection, and hardware tolerances.
+                </p>
+              </Link>
+              <Link
+                href="/blog/tempered-glass-vs-annealed-glass"
+                className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all"
+              >
+                <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">
+                  Comparison
+                </div>
+                <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">
+                  Tempered vs. Annealed Glass
+                </h3>
+                <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">
+                  Strength, breakage patterns, and building code requirements.
+                </p>
+              </Link>
+              <Link
+                href="/blog/how-is-tempered-glass-made"
+                className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all"
+              >
+                <div className="text-xs font-semibold uppercase tracking-wider text-brand-accent">
+                  Process
+                </div>
+                <h3 className="mt-1.5 font-display text-base font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">
+                  How Is Tempered Glass Made
+                </h3>
+                <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">
+                  Heating, quenching, roller wave control, and heat-soak testing.
+                </p>
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* Related Products */}
+        <section className="py-16 md:py-24 bg-brand-lighter">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
+            <h2 className="font-display text-2xl font-bold text-brand-dark tracking-tight mb-8">
+              Other Architectural Glass Products
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              {otherProducts.map((p) => (
+                <Link
+                  key={p.slug}
+                  href={"/products/" + p.slug}
+                  className="group bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300"
+                >
+                  <div className="relative aspect-[16/9] overflow-hidden">
+                    <Image
+                      src={p.image}
+                      alt={p.name}
+                      fill
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                      sizes="33vw"
+                    />
+                  </div>
+                  <div className="p-4">
+                    <h3 className="font-display font-semibold text-brand-dark group-hover:text-brand-accent transition-colors">
+                      {p.name}
+                    </h3>
+                    <p className="mt-1 text-xs text-brand-muted line-clamp-1">
+                      {p.tagline}
+                    </p>
+                  </div>
+                </Link>
+              ))}
             </div>
           </div>
         </section>
       </main>
-    </>;
+    </>
+  );
 }
