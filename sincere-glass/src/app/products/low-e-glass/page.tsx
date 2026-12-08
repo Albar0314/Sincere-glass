@@ -9,6 +9,8 @@ import Image from "next/image";
 import { products } from "@/lib/products";
 import LowEHeroV4 from "@/components/products/low-e/LowEHeroV4";
 import LowEPriceMatrixV4 from "@/components/products/low-e/LowEPriceMatrixV4";
+import LowESurfaceSelector from "@/components/products/low-e/LowESurfaceSelector";
+import LowEWhyUsComparison from "@/components/products/low-e/LowEWhyUsComparison";
 import LowESpecTableV4 from "@/components/products/low-e/LowESpecTableV4";
 import LowEMobileStickyCTA from "@/components/products/low-e/LowEMobileStickyCTA";
 import LowEApps from "@/components/products/low-e/LowEApps";
@@ -20,11 +22,28 @@ export const metadata: Metadata = {
   title: "Low-E Glass Manufacturer China — Energy-Efficient Coated Glass",
   description:
     "Custom Low-E glass from China. Soft-coat (Single/Double/Triple Silver) & hard-coat options, 30-50% energy savings, U-value down to 1.3 W/m2K, MOQ 100 m2, 3C certified.",
+  // SG-LOWE-V4-GROK-UPGRADE
   openGraph: {
-    title: "Low-E Glass Manufacturer — Sincere Glass",
+    title: "Low-E Glass Manufacturer China — Single, Double & Triple Silver | Sincere Glass",
     description:
-      "Energy-efficient Low-E coated glass. Reflects heat, transmits light. 3C certified, factory direct.",
+      "Factory-direct soft-coat & hard-coat Low-E glass with in-house convection tempering, automated edge deletion & 90%+ argon IGU sealing. 3C certified.",
     url: "https://sincereglass.com/products/low-e-glass",
+    type: "website",
+    images: [
+      {
+        url: "https://sincereglass.com/images/products/low-e.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Sincere Glass custom Low-E coated architectural glass panels",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Low-E Glass Manufacturer China — Sincere Glass",
+    description:
+      "Single, Double & Triple Silver Low-E glass processed in-house (convection tempering + automated edge deletion + 90% argon IGU). 24h FOB Wuhan quote.",
+    images: ["https://sincereglass.com/images/products/low-e.jpg"],
   },
   alternates: makeAlternates("/products/low-e-glass"),
 };
@@ -112,6 +131,12 @@ export default function LowEGlassPage() {
 
         {/* 2. Indicative FOB Pricing & Optical/Thermal Matrix */}
         <LowEPriceMatrixV4 />
+
+        {/* Interactive Surface #2 vs #3 Climate Decision Tool */}
+        <LowESurfaceSelector />
+
+        {/* Low-E Specific Process Comparison: Sincere vs. Traders vs. Small Shops */}
+        <LowEWhyUsComparison />
 
         {/* 3. Plain-Spoken Service & Headache-Prevention Matrix */}
         <WhyWorkWithUs product="Low-E Glass" />
