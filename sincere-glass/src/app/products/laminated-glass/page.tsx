@@ -7,7 +7,8 @@ import { products } from "@/lib/products";
 import LaminatedHeroV3 from "@/components/products/laminated/LaminatedHeroV3";
 import LaminatedPriceMatrix from "@/components/products/laminated/LaminatedPriceMatrix";
 import MobileStickyCTA from "@/components/products/laminated/MobileStickyCTA";
-import LaminatedSpecs from "@/components/products/laminated/LaminatedSpecs";
+import ProductComparisonTable from "@/components/products/ProductComparisonTable";
+import LaminatedSpecTable from "@/components/products/laminated/LaminatedSpecTable";
 import LaminatedApps from "@/components/products/laminated/LaminatedApps";
 import LaminatedFAQ from "@/components/products/laminated/LaminatedFAQ";
 import { makeAlternates } from "@/lib/i18n";
@@ -25,6 +26,12 @@ export const metadata: Metadata = {
       "Safety laminated glass with PVB/SGP interlayer. 99% UV block, sound insulation, anti-intrusion. 3C certified.",
     url: "https://sincereglass.com/products/laminated-glass",
     images: [{ url: "https://sincereglass.com/images/products/laminated.jpg" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Laminated Glass Manufacturer China - Sincere Glass",
+    description: "PVB, acoustic PVB & SGP laminated safety glass up to 3.3 m x 15 m. 24h FOB Wuhan quote.",
+    images: ["https://sincereglass.com/images/products/laminated.jpg"],
   },
   alternates: makeAlternates("/products/laminated-glass"),
 };
@@ -93,26 +100,18 @@ const productSchema = {
   },
 };
 
-const COMMERCIAL_PILLARS = [
+const LAMI_TECH_ROWS = [
   {
-    step: "01",
-    title: "MOQ & Pre-Order Samples",
-    desc: "100 m2 MOQ for standard PVB builds; 200 m2 for SGP or jumbo formats. Cut samples available to verify edge polish, milky PVB opacity, or low-iron clarity.",
+    factor: "Cleanroom & 140 C Autoclave",
+    sincere: "Humidity-controlled cleanroom layup + 140 C / 12 bar autoclave up to 3.3 m x 15 m (zero edge bubbles or delamination).",
+    trader: "Cannot control workshop humidity or autoclave pressure at outsourced plants.",
+    smallShop: "Vacuum-bag EVA ovens only - prone to edge yellowing and moisture delamination outdoors.",
   },
   {
-    step: "02",
-    title: "Cleanroom + Autoclave QC",
-    desc: "Controlled-humidity layup room, vacuum pre-press, and 140 C / 12 bar autoclave bonding. Batch visual inspection and boil-test verification under GB 15763.3.",
-  },
-  {
-    step: "03",
-    title: "Ocean-Freight Plywood Crates",
-    desc: "Fumigation-free plywood crates with interleaving paper, corner guards, and steel strapping engineered for 20ft GP, 40ft HQ, or Open-Top jumbo loads.",
-  },
-  {
-    step: "04",
-    title: "Full Export Documentation",
-    desc: "China 3C marking, raw float Mill Test Certificates (MTC), packing list with crate-by-crate panel mapping, and ASTM/EN lab testing on project request.",
+    factor: "True PVB, Acoustic PVB & SGP",
+    sincere: "In-house tempering + genuine PVB, tri-layer acoustic PVB & rigid SGP with boil-test verification.",
+    trader: "Occasionally swaps SGP or acoustic PVB for generic film without telling buyers.",
+    smallShop: "Buys tempered plies externally - bow mismatch causes hazy interlayer bonding.",
   },
 ];
 
@@ -136,64 +135,23 @@ export default function LaminatedGlassPage() {
         {/* 2. Transparent Indicative FOB Price & Spec Matrix with Row-Level Quote Buttons */}
         <LaminatedPriceMatrix />
 
-        {/* 3. Ordering Guarantees + Low-Friction Building Codes PDF Download */}
-        <section className="py-16 md:py-20 bg-brand-lighter border-b border-black/5">
-          <div className="max-w-7xl mx-auto px-6 md:px-12">
-            <div className="max-w-2xl mb-10">
-              <p className="text-xs uppercase tracking-wider text-brand-accent font-semibold mb-2">
-                Ordering &amp; Export Readiness
-              </p>
-              <h2 className="font-display text-2xl md:text-3xl font-bold text-brand-dark tracking-tight">
-                How We Manufacture, Inspect &amp; Crate Laminated Orders
-              </h2>
-            </div>
+        {/* 3. Single Unified Factory + Plain-Spoken Service Comparison */}
+        <ProductComparisonTable product="Laminated Glass" technicalRows={LAMI_TECH_ROWS} />
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-              {COMMERCIAL_PILLARS.map((item) => (
-                <div
-                  key={item.step}
-                  className="rounded-xl bg-white border border-black/10 p-6 shadow-sm"
-                >
-                  <div className="text-xs font-bold text-brand-accent tracking-wider">
-                    {item.step}
-                  </div>
-                  <h3 className="mt-2 font-display text-base font-semibold text-brand-dark">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-sm text-brand-muted leading-relaxed">
-                    {item.desc}
-                  </p>
-                </div>
-              ))}
-            </div>
+        {/* 4. Parseable Spec Table + Free 11-Page Building Codes PDF */}
+        <LaminatedSpecTable />
 
-            {/* Low-Friction Specifier Resource Banner (Not ready to RFQ yet) */}
-            <div className="mt-10 rounded-2xl bg-brand-dark text-white p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 border border-white/10">
+        <section className="py-10 bg-brand-lighter border-b border-black/5">
+          <div className="max-w-6xl mx-auto px-6 md:px-12">
+            <div className="rounded-2xl bg-brand-dark text-white p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 border border-white/10">
               <div className="max-w-2xl">
-                <div className="text-xs font-bold uppercase tracking-wider text-brand-accent">
-                  Free Specifier Resource (11-Page PDF)
-                </div>
-                <h3 className="mt-1 font-display text-xl font-bold text-white">
-                  Still Comparing Building Codes Before Ordering?
-                </h3>
-                <p className="mt-1.5 text-sm text-white/70">
-                  Download our side-by-side reference comparing US IBC/ASTM, EU EN 14449, China GB 15763, and Australian AS safety glazing requirements &mdash; no signup required.
-                </p>
+                <div className="text-xs font-bold uppercase tracking-wider text-brand-accent">Free Specifier Resource (11-Page PDF)</div>
+                <h3 className="mt-1 font-display text-xl font-bold text-white">Still Comparing Building Codes Before Ordering?</h3>
+                <p className="mt-1.5 text-sm text-white/70">Download our side-by-side reference comparing US IBC/ASTM, EU EN 14449, China GB 15763, and Australian AS safety glazing requirements &mdash; instant download, no signup.</p>
               </div>
               <div className="flex flex-wrap gap-3 flex-shrink-0">
-                <a
-                  href="/downloads/glass-building-codes-comparison.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="px-5 py-3 bg-white hover:bg-white/90 text-brand-dark font-semibold text-sm rounded-lg transition-colors"
-                >
-                  Download Free PDF &darr;
-                </a>
-                <QuoteButton
-                  product="Laminated Glass"
-                  label="Ask an Engineer"
-                  className="px-5 py-3 border border-white/25 hover:border-brand-accent text-white font-semibold text-sm rounded-lg transition-colors cursor-pointer"
-                />
+                <a href="/downloads/glass-building-codes-comparison.pdf" target="_blank" rel="noopener noreferrer" className="px-5 py-3 bg-white hover:bg-white/90 text-brand-dark font-semibold text-sm rounded-lg transition-colors">Download Free PDF &darr;</a>
+                <QuoteButton product="Laminated Glass" label="Ask an Engineer" className="px-5 py-3 border border-white/25 hover:border-brand-accent text-white font-semibold text-sm rounded-lg transition-colors cursor-pointer" />
               </div>
             </div>
           </div>
@@ -242,7 +200,7 @@ export default function LaminatedGlassPage() {
         </section>
 
         {/* 5. Technical Specs & Architectural Applications */}
-        <LaminatedSpecs />
+        
         <LaminatedApps />
 
         <div className="bg-white border-y border-black/5 py-6">

@@ -1,7 +1,7 @@
 // SG-LOWE-V4-CONVERSION-ENGINE
 import { Metadata } from "next";
 import QuoteButton from "@/components/products/QuoteButton";
-import WhyWorkWithUs from "@/components/products/WhyWorkWithUs";
+import ProductComparisonTable from "@/components/products/ProductComparisonTable";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import VideoSchema from "@/components/VideoSchema";
 import Link from "@/components/LocalizedLink";
@@ -9,8 +9,6 @@ import Image from "next/image";
 import { products } from "@/lib/products";
 import LowEHeroV4 from "@/components/products/low-e/LowEHeroV4";
 import LowEPriceMatrixV4 from "@/components/products/low-e/LowEPriceMatrixV4";
-import LowESurfaceSelector from "@/components/products/low-e/LowESurfaceSelector";
-import LowEWhyUsComparison from "@/components/products/low-e/LowEWhyUsComparison";
 import LowESpecTableV4 from "@/components/products/low-e/LowESpecTableV4";
 import LowEMobileStickyCTA from "@/components/products/low-e/LowEMobileStickyCTA";
 import LowEApps from "@/components/products/low-e/LowEApps";
@@ -112,6 +110,20 @@ const productSchema = {
   },
 };
 
+const LOWE_TECH_ROWS = [
+  {
+    factor: "In-House Tempering & Edge Deletion",
+    sincere: "Convection tempering + automated perimeter edge deletion + 90% argon IGU sealing within hours (zero blackened edges).",
+    trader: "Ships coated sheets across 2-3 plants - humidity oxidizes silver layers before sealing.",
+    smallShop: "Radiation furnaces overheat silver coatings; manual grinding misses edges and corrodes in 1-2 years.",
+  },
+  {
+    factor: "Same-Batch Facade Color Match",
+    sincere: "Locks Tier-1 float (CSG / Xinyi / Taiwan Glass) from one coating campaign so elevations show zero patchwork tint.",
+    trader: "Mixes leftover distributor stock from different runs - visible color mismatch on facades.",
+    smallShop: "Small-lot remnants with no coating batch traceability.",
+  },
+];
 const otherProducts = products.filter((p) => p.slug !== "low-e-glass").slice(0, 3);
 
 export default function LowEGlassPage() {
@@ -132,14 +144,8 @@ export default function LowEGlassPage() {
         {/* 2. Indicative FOB Pricing & Optical/Thermal Matrix */}
         <LowEPriceMatrixV4 />
 
-        {/* Interactive Surface #2 vs #3 Climate Decision Tool */}
-        <LowESurfaceSelector />
-
-        {/* Low-E Specific Process Comparison: Sincere vs. Traders vs. Small Shops */}
-        <LowEWhyUsComparison />
-
         {/* 3. Plain-Spoken Service & Headache-Prevention Matrix */}
-        <WhyWorkWithUs product="Low-E Glass" />
+        <ProductComparisonTable product="Low-E Glass" technicalRows={LOWE_TECH_ROWS} />
 
         {/* 4. Parseable Technical Specification Table + Free Building Codes PDF */}
         <LowESpecTableV4 />

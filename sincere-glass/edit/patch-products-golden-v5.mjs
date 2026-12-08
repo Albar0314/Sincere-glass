@@ -68,7 +68,7 @@ const SHARED_COMPARISON = [
   '  },',
   '  {',
   '    factor: "Zero Radio Silence",',
-  '    sincere: "Real photos & videos of your glass being processed, measured, crated & strapped — before we seal the container.",',
+  '    sincere: "Real photos & videos of your glass being processed, measured, crated & strapped - before we seal the container.",',
   '    trader: "You wire a deposit and hear nothing for three weeks until the ship sails.",',
   '    smallShop: "No export QC workflow or pre-shipment photo verification.",',
   '  },',
@@ -76,7 +76,7 @@ const SHARED_COMPARISON = [
   '    factor: "Ocean Crating & Site Unloading",',
   '    sincere: "Fumigation-free plywood crates mapped by floor/zone + interleaving paper + 2-3% spare pane reminder.",',
   '    trader: "Mixed-size crating that stalls your crew on site; slow breakage claims.",',
-  '    smallShop: "Domestic steel A-frames only — not engineered for ocean freight.",',
+  '    smallShop: "Domestic steel A-frames only - not engineered for ocean freight.",',
   '  },',
   '  {',
   '    factor: "Pricing & Customs Docs",',
@@ -89,7 +89,7 @@ const SHARED_COMPARISON = [
   'export default function ProductComparisonTable({',
   '  product,',
   '  heading = "Buying glass from China shouldn\'t feel like a gamble.",',
-  '  subheading = "You\'re not just buying glass — you\'re buying a project that stays on schedule. Here is how our 20,000 m2 Wuhan factory saves you the usual headaches.",',
+  '  subheading = "You\'re not just buying glass - you\'re buying a project that stays on schedule. Here is how our 20,000 m2 Wuhan factory saves you the usual headaches.",',
   '  technicalRows,',
   '}: {',
   '  product: string;',
@@ -171,7 +171,7 @@ const SHARED_COMPARISON = [
 ].join("\n");
 
 // ===========================================================================
-// 2. TEMPERED GLASS — Full Golden 6-Screen Upgrade
+// 2. TEMPERED GLASS - Full Golden 6-Screen Upgrade
 // ===========================================================================
 const TEMPERED_HERO = [
   '"use client";',
@@ -498,19 +498,19 @@ const TEMPERED_PAGE = [
   'import VideoSchema from "@/components/VideoSchema";',
   '',
   'export const metadata: Metadata = {',
-  '  title: "Tempered Glass Manufacturer China — Custom Sizes up to 3.3 m × 15 m",',
-  '  description: "Factory-direct custom tempered glass from Wuhan, China. 3.8-19mm, jumbo up to 3.3 m × 15 m, CNC holes, Heat-Soak Testing (HST), MOQ 100 m2, 7-15 day lead time, 3C certified.",',
+  '  title: "Tempered Glass Manufacturer China - Custom Sizes up to 3.3 m x 15 m",',
+  '  description: "Factory-direct custom tempered glass from Wuhan, China. 3.8-19mm, jumbo up to 3.3 m x 15 m, CNC holes, Heat-Soak Testing (HST), MOQ 100 m2, 7-15 day lead time, 3C certified.",',
   '  openGraph: {',
   '    title: "Tempered Glass Manufacturer China | Sincere Glass",',
-  '    description: "Custom architectural tempered glass (3.8-19mm, up to 3.3 m × 15 m). 24h FOB Wuhan quote, 7-15 day lead time, 3C certified.",',
+  '    description: "Custom architectural tempered glass (3.8-19mm, up to 3.3 m x 15 m). 24h FOB Wuhan quote, 7-15 day lead time, 3C certified.",',
   '    url: "https://sincereglass.com/products/tempered-glass",',
   '    type: "website",',
   '    images: [{ url: "https://sincereglass.com/images/products/tempered.jpg", width: 1200, height: 630, alt: "Sincere Glass custom architectural tempered safety glass" }],',
   '  },',
   '  twitter: {',
   '    card: "summary_large_image",',
-  '    title: "Tempered Glass Manufacturer China — Sincere Glass",',
-  '    description: "3.8-19mm custom tempered glass up to 3.3 m × 15 m. Free CAD check + 24h FOB Wuhan quote.",',
+  '    title: "Tempered Glass Manufacturer China - Sincere Glass",',
+  '    description: "3.8-19mm custom tempered glass up to 3.3 m x 15 m. Free CAD check + 24h FOB Wuhan quote.",',
   '    images: ["https://sincereglass.com/images/products/tempered.jpg"],',
   '  },',
   '  alternates: makeAlternates("/products/tempered-glass"),',
@@ -520,7 +520,7 @@ const TEMPERED_PAGE = [
   '  {',
   '    factor: "Convection Furnace & Flatness",',
   '    sincere: "Two forced-convection furnaces up to 3.3 m x 15 m deliver 90-110 MPa stress with minimal roller wave distortion.",',
-  '    trader: "Outsources to whichever local furnace is cheapest — inconsistent flatness and bow across batches.",',
+  '    trader: "Outsources to whichever local furnace is cheapest - inconsistent flatness and bow across batches.",',
   '    smallShop: "Older radiation furnaces capped at small sizes with visible optical distortion.",',
   '  },',
   '  {',
@@ -534,14 +534,14 @@ const TEMPERED_PAGE = [
   'const faqItems = [',
   '  { q: "What is the MOQ and lead time for custom tempered glass orders?", a: "Standard MOQ is 100 m2 for common thicknesses (6mm, 8mm, 10mm, 12mm) and 200-500 m2 for 15mm/19mm or jumbo plates. Production lead time is 7-15 working days for standard orders, and 15-25 working days for oversized panels, heavy CNC drilling, or heat-soaked batches." },',
   '  { q: "What is the maximum tempered glass panel size you can manufacture?", a: "Our two convection tempering furnaces in Wuhan process architectural panels up to 3.3 m x 15 m (thickness 3.8mm to 19mm). Keeping panels under 2.4 m x 3.6 m avoids Open-Top container surcharges." },',
-  '  { q: "Do you offer Heat-Soak Testing (HST) to prevent spontaneous breakage?", a: "Yes. For high-rise curtain walls, balustrades, and overhead glazing, we offer EN 14179 heat-soak testing (290 C hold) on request — adding 2-3 working days to standard lead time." },',
+  '  { q: "Do you offer Heat-Soak Testing (HST) to prevent spontaneous breakage?", a: "Yes. For high-rise curtain walls, balustrades, and overhead glazing, we offer EN 14179 heat-soak testing (290 C hold) on request - adding 2-3 working days to standard lead time." },',
   '  { q: "How is tempered glass packed for ocean freight to prevent breakage?", a: "Export orders are packed in fumigation-free plywood crates mapped by floor/zone, with interleaving paper, corner guards, and steel strapping engineered for 20ft GP, 40ft HQ, or Open-Top containers." },',
   '  { q: "What certifications and quality test reports come with export shipments?", a: "All tempered glass carries China 3C (CCC) certification under GB 15763.2-2005. We include float Mill Test Certificates (MTC) and batch stress inspection reports, and arrange ASTM C1048 or EN 12150 third-party lab testing on request." },',
   '  { q: "What information do you need for a 24-hour factory quote?", a: "Send your glass thickness, substrate (clear, low-iron, or tinted), panel dimensions and quantities (or CAD drawings for holes/cutouts), edge finish, heat-soak requirement, and destination port. We check manufacturability for free and quote EXW/FOB Wuhan within 24 hours." },',
   '];',
   '',
   'const faqSchema = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };',
-  'const productSchema = { "@context": "https://schema.org", "@type": "Service", serviceType: "Architectural Glass Manufacturing", name: "Tempered Glass", description: "Custom architectural tempered glass, 3.8-19mm, panels up to 3.3 m × 15 m. 3C certified.", image: "https://sincereglass.com/images/products/tempered.jpg", category: "Architectural Glass", provider: { "@type": "Organization", name: "Sincere Glass", url: "https://sincereglass.com" }, areaServed: { "@type": "Place", name: "Worldwide" }, audience: { "@type": "BusinessAudience", audienceType: "Architects, Contractors, Facade Engineers, Glass Importers" } };',
+  'const productSchema = { "@context": "https://schema.org", "@type": "Service", serviceType: "Architectural Glass Manufacturing", name: "Tempered Glass", description: "Custom architectural tempered glass, 3.8-19mm, panels up to 3.3 m x 15 m. 3C certified.", image: "https://sincereglass.com/images/products/tempered.jpg", category: "Architectural Glass", provider: { "@type": "Organization", name: "Sincere Glass", url: "https://sincereglass.com" }, areaServed: { "@type": "Place", name: "Worldwide" }, audience: { "@type": "BusinessAudience", audienceType: "Architects, Contractors, Facade Engineers, Glass Importers" } };',
   'const otherProducts = products.filter((p) => p.slug !== "tempered-glass");',
   '',
   'export default function TemperedGlassPage() {',
@@ -555,9 +555,7 @@ const TEMPERED_PAGE = [
   '        {/* 2. Row-Level Indicative FOB Price Matrix */}',
   '        <TemperedPriceMatrix />',
   '        {/* 3. Single Unified Factory + Plain-Spoken Service Comparison */}',
-  '        
-
-<ProductComparisonTable product="Tempered Glass" technicalRows={TECH_ROWS} />',
+  '        <ProductComparisonTable product="Tempered Glass" technicalRows={TECH_ROWS} />',
   '        {/* 4. Parseable Spec Table + Free 11-Page Building Codes PDF */}',
   '        <TemperedSpecTable />',
   '        <section className="py-10 bg-brand-lighter border-b border-black/5">',
@@ -575,7 +573,7 @@ const TEMPERED_PAGE = [
   '            </div>',
   '          </div>',
   '        </section>',
-  '        {/* 5. Factory Proof — Tempering Furnace Video & Equipment */}',
+  '        {/* 5. Factory Proof - Tempering Furnace Video & Equipment */}',
   '        <section className="py-16 md:py-20 bg-brand-dark border-t border-white/10">',
   '          <div className="max-w-5xl mx-auto px-6 md:px-12">',
   '            <div className="mb-6">',
@@ -591,7 +589,7 @@ const TEMPERED_PAGE = [
   '        </section>',
   '        <section className="py-10 bg-brand-lighter">',
   '          <div className="max-w-5xl mx-auto px-6 md:px-12">',
-  '            <ProductEquipmentShowcase categoryKey="tempering" heading="The furnaces that temper every panel" tagline="Two convection tempering furnaces, up to 3.3 m × 15 m, 90-110 MPa surface compressive stress." />',
+  '            <ProductEquipmentShowcase categoryKey="tempering" heading="The furnaces that temper every panel" tagline="Two convection tempering furnaces, up to 3.3 m x 15 m, 90-110 MPa surface compressive stress." />',
   '          </div>',
   '        </section>',
   '        {/* 6. Applications, Buyer FAQ & 3-Channel Final CTA */}',
@@ -645,7 +643,7 @@ const TEMPERED_PAGE = [
 ].join("\n");
 
 // ===========================================================================
-// 3. LAMINATED GLASS — Add Parseable SpecTable + Unified Comparison + Twitter OG
+// 3. LAMINATED GLASS - Add Parseable SpecTable + Unified Comparison + Twitter OG
 // ===========================================================================
 const LAMINATED_SPEC_TABLE = [
   '// ' + MARKER,
@@ -692,7 +690,6 @@ function patchLaminatedPage() {
   let src = fs.readFileSync(p, "utf8");
   const eol = src.includes("\r\n") ? "\r\n" : "\n";
 
-  // 1. Imports
   if (!src.includes("ProductComparisonTable")) {
     src = src.replace(
       'import LaminatedSpecs from "@/components/products/laminated/LaminatedSpecs";',
@@ -703,15 +700,14 @@ function patchLaminatedPage() {
     );
   }
 
-  // 2. Add Twitter metadata if missing
   if (!src.includes("twitter:")) {
     src = src.replace(
       'alternates: makeAlternates("/products/laminated-glass"),',
       [
         'twitter: {',
         '    card: "summary_large_image",',
-        '    title: "Laminated Glass Manufacturer China — Sincere Glass",',
-        '    description: "PVB, acoustic PVB & SGP laminated safety glass up to 3.3 m × 15 m. 24h FOB Wuhan quote.",',
+        '    title: "Laminated Glass Manufacturer China - Sincere Glass",',
+        '    description: "PVB, acoustic PVB & SGP laminated safety glass up to 3.3 m x 15 m. 24h FOB Wuhan quote.",',
         '    images: ["https://sincereglass.com/images/products/laminated.jpg"],',
         '  },',
         '  alternates: makeAlternates("/products/laminated-glass"),',
@@ -719,7 +715,6 @@ function patchLaminatedPage() {
     );
   }
 
-  // 3. Replace COMMERCIAL_PILLARS with LAMI_TECH_ROWS + mount ProductComparisonTable & LaminatedSpecTable
   const pillarsRe = /const COMMERCIAL_PILLARS = \[[\s\S]*?\];/;
   if (pillarsRe.test(src)) {
     src = src.replace(
@@ -730,27 +725,24 @@ function patchLaminatedPage() {
         '    factor: "Cleanroom & 140 C Autoclave",',
         '    sincere: "Humidity-controlled cleanroom layup + 140 C / 12 bar autoclave up to 3.3 m x 15 m (zero edge bubbles or delamination).",',
         '    trader: "Cannot control workshop humidity or autoclave pressure at outsourced plants.",',
-        '    smallShop: "Vacuum-bag EVA ovens only — prone to edge yellowing and moisture delamination outdoors.",',
+        '    smallShop: "Vacuum-bag EVA ovens only - prone to edge yellowing and moisture delamination outdoors.",',
         '  },',
         '  {',
         '    factor: "True PVB, Acoustic PVB & SGP",',
         '    sincere: "In-house tempering + genuine PVB, tri-layer acoustic PVB & rigid SGP with boil-test verification.",',
         '    trader: "Occasionally swaps SGP or acoustic PVB for generic film without telling buyers.",',
-        '    smallShop: "Buys tempered plies externally — bow mismatch causes hazy interlayer bonding.",',
+        '    smallShop: "Buys tempered plies externally - bow mismatch causes hazy interlayer bonding.",',
         '  },',
         '];',
       ].join(eol)
     );
   }
 
-  // Replace section 3 (Ordering Guarantees + PDF) with ProductComparisonTable + LaminatedSpecTable + PDF banner
   const sec3Re = /\{\/\* 3\. Ordering Guarantees[\s\S]*?\{\/\* 4\. Factory Proof/;
   if (sec3Re.test(src)) {
     const newSec3 = [
       '{/* 3. Single Unified Factory + Plain-Spoken Service Comparison */}',
-      '        
-
-<ProductComparisonTable product="Laminated Glass" technicalRows={LAMI_TECH_ROWS} />',
+      '        <ProductComparisonTable product="Laminated Glass" technicalRows={LAMI_TECH_ROWS} />',
       '',
       '        {/* 4. Parseable Spec Table + Free 11-Page Building Codes PDF */}',
       '        <LaminatedSpecTable />',
@@ -776,14 +768,12 @@ function patchLaminatedPage() {
     src = src.replace(sec3Re, newSec3);
   }
 
-  // Remove old <LaminatedSpecs /> if still present
   src = src.replace(/<LaminatedSpecs\s*\/>/g, "");
-
   writeWithBackup(p, src);
 }
 
 // ===========================================================================
-// 4. INSULATED GLASS (IGU) — Swap to Unified Plain-Spoken Comparison + Twitter OG
+// 4. INSULATED GLASS (IGU) - Swap to Unified Plain-Spoken Comparison + Twitter OG
 // ===========================================================================
 function patchInsulatedPage() {
   const p = path.join(ROOT, "src", "app", "products", "insulated-glass", "page.tsx");
@@ -803,7 +793,7 @@ function patchInsulatedPage() {
       [
         'twitter: {',
         '    card: "summary_large_image",',
-        '    title: "Insulated Glass (IGU) Manufacturer China — Sincere Glass",',
+        '    title: "Insulated Glass (IGU) Manufacturer China - Sincere Glass",',
         '    description: "Dual-seal double & triple IGUs with automated 90%+ argon fill. 10-18 day lead time, 24h FOB Wuhan quote.",',
         '    images: ["https://sincereglass.com/images/products/insulated.jpg"],',
         '  },',
@@ -819,7 +809,7 @@ function patchInsulatedPage() {
         'const IGU_TECH_ROWS = [',
         '  {',
         '    factor: "Automated Online Argon Fill",',
-        '    sincere: "Press-filled online at 90%+ fill consistency — never manual hole-drilling that leaks within years.",',
+        '    sincere: "Press-filled online at 90%+ fill consistency - never manual hole-drilling that leaks within years.",',
         '    trader: "Unknown fill rate; cannot verify whether argon was actually injected.",',
         '    smallShop: "Manual hole-drilling & injection with high long-term gas loss.",',
         '  },',
@@ -837,16 +827,14 @@ function patchInsulatedPage() {
 
   src = src.replace(
     "<IGUWhyUsComparison />",
-    '
-
-<ProductComparisonTable product="Insulated Glass" technicalRows={IGU_TECH_ROWS} />'
+    '<ProductComparisonTable product="Insulated Glass" technicalRows={IGU_TECH_ROWS} />'
   );
 
   writeWithBackup(p, src);
 }
 
 // ===========================================================================
-// 5. LOW-E GLASS — Streamline Hero back to 3-Step + Single Unified Comparison
+// 5. LOW-E GLASS - Streamline Hero back to 3-Step + Single Unified Comparison
 // ===========================================================================
 const LOWE_HERO_3STEP = [
   '"use client";',
@@ -1017,7 +1005,6 @@ function patchLowEPage() {
   let src = fs.readFileSync(p, "utf8");
   const eol = src.includes("\r\n") ? "\r\n" : "\n";
 
-  // Remove redundant imports & add ProductComparisonTable
   src = src.replace(/import WhyWorkWithUs from "@\/components\/products\/WhyWorkWithUs";\r?\n?/g, "");
   src = src.replace(/import LowESurfaceSelector from "@\/components\/products\/low-e\/LowESurfaceSelector";\r?\n?/g, "");
   src = src.replace(/import LowEWhyUsComparison from "@\/components\/products\/low-e\/LowEWhyUsComparison";\r?\n?/g, "");
@@ -1040,13 +1027,13 @@ function patchLowEPage() {
         '  {',
         '    factor: "In-House Tempering & Edge Deletion",',
         '    sincere: "Convection tempering + automated perimeter edge deletion + 90% argon IGU sealing within hours (zero blackened edges).",',
-        '    trader: "Ships coated sheets across 2-3 plants — humidity oxidizes silver layers before sealing.",',
+        '    trader: "Ships coated sheets across 2-3 plants - humidity oxidizes silver layers before sealing.",',
         '    smallShop: "Radiation furnaces overheat silver coatings; manual grinding misses edges and corrodes in 1-2 years.",',
         '  },',
         '  {',
         '    factor: "Same-Batch Facade Color Match",',
         '    sincere: "Locks Tier-1 float (CSG / Xinyi / Taiwan Glass) from one coating campaign so elevations show zero patchwork tint.",',
-        '    trader: "Mixes leftover distributor stock from different runs — visible color mismatch on facades.",',
+        '    trader: "Mixes leftover distributor stock from different runs - visible color mismatch on facades.",',
         '    smallShop: "Small-lot remnants with no coating batch traceability.",',
         '  },',
         '];',
@@ -1055,23 +1042,20 @@ function patchLowEPage() {
     );
   }
 
-  // Replace the triple stacked comparison/selector/service block with ONE ProductComparisonTable
   src = src.replace(/\{\/\* Interactive Surface #2[\s\S]*?<LowESurfaceSelector\s*\/>\s*/g, "");
   src = src.replace(/\{\/\* Low-E Specific Process Comparison[\s\S]*?<LowEWhyUsComparison\s*\/>\s*/g, "");
   src = src.replace(/<LowESurfaceSelector\s*\/>/g, "");
   src = src.replace(/<LowEWhyUsComparison\s*\/>/g, "");
   src = src.replace(
     /<WhyWorkWithUs\s+product="Low-E Glass"\s*\/>/,
-    '
-
-<ProductComparisonTable product="Low-E Glass" technicalRows={LOWE_TECH_ROWS} />'
+    '<ProductComparisonTable product="Low-E Glass" technicalRows={LOWE_TECH_ROWS} />'
   );
 
   writeWithBackup(p, src);
 }
 
 // ===========================================================================
-// 6. ENAMELED (CERAMIC FRIT) GLASS — Streamline Hero to 3-Step + Single Unified Comparison
+// 6. ENAMELED (CERAMIC FRIT) GLASS - Streamline Hero to 3-Step + Single Unified Comparison
 // ===========================================================================
 const ENAMEL_HERO_3STEP = [
   '"use client";',
@@ -1261,7 +1245,7 @@ function patchEnameledPage() {
         'const ENAMEL_TECH_ROWS = [',
         '  {',
         '    factor: "620 C True Frit vs. Cold Paint",',
-        '    sincere: "Inorganic ceramic frit permanently fused into glass at 620 C during tempering — zero peeling, bubbling, or UV fading.",',
+        '    sincere: "Inorganic ceramic frit permanently fused into glass at 620 C during tempering - zero peeling, bubbling, or UV fading.",',
         '    trader: "Sometimes substitutes cheaper low-temp organic paint on spandrels without telling buyers.",',
         '    smallShop: "Cold-painted or film-backed glass that yellows and delaminates in 2-5 years.",',
         '  },',
@@ -1283,9 +1267,7 @@ function patchEnameledPage() {
   src = src.replace(/<EnamelWhyUsComparison\s*\/>/g, "");
   src = src.replace(
     /<WhyWorkWithUs\s+product="Ceramic Frit Glass"\s*\/>/,
-    '
-
-<ProductComparisonTable product="Ceramic Frit Glass" technicalRows={ENAMEL_TECH_ROWS} />'
+    '<ProductComparisonTable product="Ceramic Frit Glass" technicalRows={ENAMEL_TECH_ROWS} />'
   );
 
   writeWithBackup(p, src);
@@ -1298,4 +1280,25 @@ log("=== Running " + MARKER + " ===");
 writeWithBackup(path.join(ROOT, "src", "components", "products", "ProductComparisonTable.tsx"), SHARED_COMPARISON);
 
 // Tempered
-writeWithBackup(path.join(ROOT
+writeWithBackup(path.join(ROOT, "src", "components", "products", "tempered", "TemperedHeroGolden.tsx"), TEMPERED_HERO);
+writeWithBackup(path.join(ROOT, "src", "components", "products", "tempered", "TemperedPriceMatrix.tsx"), TEMPERED_PRICE_MATRIX);
+writeWithBackup(path.join(ROOT, "src", "components", "products", "tempered", "TemperedSpecTable.tsx"), TEMPERED_SPEC_TABLE);
+writeWithBackup(path.join(ROOT, "src", "components", "products", "tempered", "TemperedMobileStickyCTA.tsx"), TEMPERED_MOBILE_STICKY);
+writeWithBackup(path.join(ROOT, "src", "app", "products", "tempered-glass", "page.tsx"), TEMPERED_PAGE);
+
+// Laminated
+writeWithBackup(path.join(ROOT, "src", "components", "products", "laminated", "LaminatedSpecTable.tsx"), LAMINATED_SPEC_TABLE);
+patchLaminatedPage();
+
+// Insulated
+patchInsulatedPage();
+
+// Low-E
+writeWithBackup(path.join(ROOT, "src", "components", "products", "low-e", "LowEHeroV4.tsx"), LOWE_HERO_3STEP);
+patchLowEPage();
+
+// Enameled
+writeWithBackup(path.join(ROOT, "src", "components", "products", "enameled", "EnamelHeroV4.tsx"), ENAMEL_HERO_3STEP);
+patchEnameledPage();
+
+log("=== Done ===");

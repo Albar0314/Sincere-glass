@@ -7,7 +7,7 @@ import { products } from "@/lib/products";
 import { makeAlternates } from "@/lib/i18n";
 import IGUHeroV4 from "@/components/products/insulated/IGUHeroV4";
 import IGUPriceMatrixV4 from "@/components/products/insulated/IGUPriceMatrixV4";
-import IGUWhyUsComparison from "@/components/products/insulated/IGUWhyUsComparison";
+import ProductComparisonTable from "@/components/products/ProductComparisonTable";
 import IGUSpecTableV4 from "@/components/products/insulated/IGUSpecTableV4";
 import IGUMobileStickyCTA from "@/components/products/insulated/IGUMobileStickyCTA";
 import InsulatedApplications from "@/components/products/insulated/InsulatedApplications";
@@ -26,6 +26,12 @@ export const metadata: Metadata = {
       "Dual-seal insulated glass units with automated argon fill and Low-E options. 10-18 day lead time, 3C certified, factory direct.",
     url: "https://sincereglass.com/products/insulated-glass",
     images: [{ url: "https://sincereglass.com/images/products/insulated.jpg" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Insulated Glass (IGU) Manufacturer China - Sincere Glass",
+    description: "Dual-seal double & triple IGUs with automated 90%+ argon fill. 10-18 day lead time, 24h FOB Wuhan quote.",
+    images: ["https://sincereglass.com/images/products/insulated.jpg"],
   },
   alternates: makeAlternates("/products/insulated-glass"),
 };
@@ -91,6 +97,20 @@ const productSchema = {
   },
 };
 
+const IGU_TECH_ROWS = [
+  {
+    factor: "Automated Online Argon Fill",
+    sincere: "Press-filled online at 90%+ fill consistency - never manual hole-drilling that leaks within years.",
+    trader: "Unknown fill rate; cannot verify whether argon was actually injected.",
+    smallShop: "Manual hole-drilling & injection with high long-term gas loss.",
+  },
+  {
+    factor: "20+ Year Dual-Seal System",
+    sincere: "Continuous bent aluminum or warm-edge spacer + PIB primary barrier + structural silicone secondary seal.",
+    trader: "Depends on whichever sub-factory quotes cheapest sealant.",
+    smallShop: "Single-seal or cheap polysulfide that fogs up in 3-5 years.",
+  },
+];
 const otherProducts = products.filter((p) => p.slug !== "insulated-glass");
 
 export default function InsulatedGlassPage() {
@@ -112,7 +132,7 @@ export default function InsulatedGlassPage() {
         <IGUPriceMatrixV4 />
 
         {/* 3. Why Sincere Glass vs. Traders & Small Shops */}
-        <IGUWhyUsComparison />
+        <ProductComparisonTable product="Insulated Glass" technicalRows={IGU_TECH_ROWS} />
 
         {/* 4. Parseable Technical Specification Table + Free Building Codes PDF */}
         <IGUSpecTableV4 />

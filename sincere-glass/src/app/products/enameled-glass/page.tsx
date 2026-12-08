@@ -1,14 +1,12 @@
 // SG-ENAMELED-V41-CONVERSION-ENGINE
 import { Metadata } from "next";
 import QuoteButton from "@/components/products/QuoteButton";
-import WhyWorkWithUs from "@/components/products/WhyWorkWithUs";
+import ProductComparisonTable from "@/components/products/ProductComparisonTable";
 import Link from "@/components/LocalizedLink";
 import Image from "next/image";
 import { products } from "@/lib/products";
 import EnamelHeroV4 from "@/components/products/enameled/EnamelHeroV4";
 import EnamelPriceMatrixV4 from "@/components/products/enameled/EnamelPriceMatrixV4";
-import EnamelProcessSelector from "@/components/products/enameled/EnamelProcessSelector";
-import EnamelWhyUsComparison from "@/components/products/enameled/EnamelWhyUsComparison";
 import EnamelSpecTableV4 from "@/components/products/enameled/EnamelSpecTableV4";
 import EnamelMobileStickyCTA from "@/components/products/enameled/EnamelMobileStickyCTA";
 import EnamelApps from "@/components/products/enameled/EnamelApps";
@@ -109,6 +107,20 @@ const productSchema = {
   },
 };
 
+const ENAMEL_TECH_ROWS = [
+  {
+    factor: "620 C True Frit vs. Cold Paint",
+    sincere: "Inorganic ceramic frit permanently fused into glass at 620 C during tempering - zero peeling, bubbling, or UV fading.",
+    trader: "Sometimes substitutes cheaper low-temp organic paint on spandrels without telling buyers.",
+    smallShop: "Cold-painted or film-backed glass that yellows and delaminates in 2-5 years.",
+  },
+  {
+    factor: "True Whites & Physical Swatch",
+    sincere: "Floor-stocked low-iron float (no green tint on white) + real fired glass color mockup before mass production.",
+    trader: "Quotes clear float by default (white turns mint-green) and sends digital renders only.",
+    smallShop: "Skips sample firing and outsources tempering/IGU sealing to separate plants.",
+  },
+];
 const otherProducts = products.filter((p) => p.slug !== "enameled-glass");
 
 export default function EnamelGlassPage() {
@@ -129,14 +141,8 @@ export default function EnamelGlassPage() {
         {/* 2. Indicative FOB Pricing & Process Matrix */}
         <EnamelPriceMatrixV4 />
 
-        {/* 3. Interactive Silk-Screen vs Digital & Surface Placement Selector */}
-        <EnamelProcessSelector />
-
-        {/* 4. Ceramic Frit Quality Comparison: Sincere vs. Traders vs. Cold-Paint Shops */}
-        <EnamelWhyUsComparison />
-
         {/* 5. Plain-Spoken Service & Headache-Prevention Matrix */}
-        <WhyWorkWithUs product="Ceramic Frit Glass" />
+        <ProductComparisonTable product="Ceramic Frit Glass" technicalRows={ENAMEL_TECH_ROWS} />
 
         {/* 6. Parseable Technical Specification Table + Free Building Codes PDF */}
         <EnamelSpecTableV4 />
