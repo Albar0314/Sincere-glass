@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import QuoteButton from "@/components/products/QuoteButton";
 import Link from "@/components/LocalizedLink";
 import Image from "next/image";
 import { products } from "@/lib/products";
@@ -119,7 +120,7 @@ export default function EnamelGlassPage() {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight">Bring Your Design to Life in Glass</h2>
             <p className="mt-4 text-white/60 text-lg">Send us your color, pattern, and dimensions. We will produce a sample for your approval before full production.</p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="px-7 py-3.5 bg-brand-accent hover:bg-brand-accent-hover text-brand-dark font-semibold rounded-md transition-colors">Get a Free Quote</button>
+              <QuoteButton product="Ceramic Frit Glass" label="Get a Free Quote" />
               <a href="mailto:inquiry@sincereglass.com" className="px-7 py-3.5 border border-white/20 hover:border-white/40 text-white font-medium rounded-md transition-colors text-center">Email Us Directly</a>
             </div>
           </div>

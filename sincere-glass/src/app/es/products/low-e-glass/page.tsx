@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import QuoteButton from "@/components/products/QuoteButton";
 import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
 import VideoSchema from "@/_i18n/es/components/VideoSchema";
 import Link from "@/_i18n/es/components/LocalizedLink";
@@ -138,7 +139,7 @@ export default function LowEGlassPage() {
             <h2 className="font-display text-3xl md:text-4xl font-bold text-white tracking-tight">¿Necesita Vidrio de Baja Emisividad (Low-E) para su Proyecto?</h2>
             <p className="mt-4 text-white/60 text-lg">Envíenos sus requisitos de rendimiento energético y especificaremos la configuración óptima de vidrio de baja emisividad (Low-E).</p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="px-7 py-3.5 bg-brand-accent hover:bg-brand-accent-hover text-brand-dark font-semibold rounded-md transition-colors">Obtener Cotización Gratuita</button>
+              <QuoteButton product="Low-E Glass" label="Obtener Cotización Gratuita" />
               <a href="mailto:inquiry@sincereglass.com" className="px-7 py-3.5 border border-white/20 hover:border-white/40 text-white font-medium rounded-md transition-colors text-center">Escríbanos Directamente</a>
             </div>
           </div>

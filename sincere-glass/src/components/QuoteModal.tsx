@@ -10,6 +10,18 @@ export default function QuoteModal() {
   const t = useT();
   // TOOLS-HUB-V1:QuoteModal.messageDefault
   const { isOpen, closeQuote, preselectedProduct, prefillMessage } = useQuote();
+  // SG-PRODUCT-CTA-FIX-V1
+  const PRODUCT_ALIAS: Record<string, string> = {
+    tempered: "Tempered Glass",
+    insulated: "Insulated Glass",
+    laminated: "Laminated Glass",
+    enameled: "Ceramic Frit Glass",
+    "ceramic-frit": "Ceramic Frit Glass",
+    "low-e": "Low-E Glass",
+    "low-iron": "Low Iron Glass",
+    "curved-tempered": "Curved Tempered Glass",
+  };
+  const normalizedProduct = PRODUCT_ALIAS[(preselectedProduct || "").toLowerCase()] || preselectedProduct || "";
   const [status, setStatus] = useState<FormStatus>("idle");
   const [errorMsg, setErrorMsg] = useState("");
 
@@ -179,7 +191,7 @@ export default function QuoteModal() {
                   id="q-product"
                   name="product"
                   required
-                  defaultValue={preselectedProduct || ""}
+                  defaultValue={normalizedProduct}
                   className="w-full px-4 py-2.5 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#DAA745]/50 focus:border-[#DAA745] outline-none transition-all text-[#1C1F26] bg-white"
                 >
                   <option value="" disabled>{t("quote.form.selectProduct")}</option>
@@ -188,6 +200,8 @@ export default function QuoteModal() {
                   <option value="Laminated Glass">{t("product.laminated.name")}</option>
                   <option value="Ceramic Frit Glass">{t("quote.form.productCeramic")}</option>
                   <option value="Low-E Glass">{t("product.lowE.name")}</option>
+                  <option value="Low Iron Glass">{t("product.lowIron.name")}</option>
+                  <option value="Curved Tempered Glass">{t("product.curvedTempered.name")}</option>
                   <option value="Other">{t("quote.form.productOther")}</option>
                 </select>
               </div>
