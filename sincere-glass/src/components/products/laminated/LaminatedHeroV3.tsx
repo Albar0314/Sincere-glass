@@ -7,7 +7,7 @@ const BUILDUPS = [
   { id: "5+5", label: "5+5 mm (10.76)", baseLow: 24, baseHigh: 30 },
   { id: "6+6", label: "6+6 mm (12.76)", baseLow: 29, baseHigh: 36 },
   { id: "8+8", label: "8+8 mm (17.52)", baseLow: 38, baseHigh: 48 },
-  { id: "10+10", label: "10+10 mm (21.52)", baseLow: 48, baseHigh: 60 },
+  { id: "10+10", label: "10+10 mm (21.52)", baseLow: 46, baseHigh: 55 },
   { id: "custom", label: "Jumbo / Multi-Ply", baseLow: 65, baseHigh: 110 },
 ];
 
