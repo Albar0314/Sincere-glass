@@ -5,17 +5,19 @@ export default function InlineQuoteCTA({
   text = "Get a quote for this product",
   product = "",
   variant = "default",
+  prefillMessage = "",
 }: {
   text?: string;
   product?: string;
   variant?: "default" | "dark" | "compact";
+  prefillMessage?: string;
 }) {
   const { openQuote } = useQuote();
 
   if (variant === "compact") {
     return (
       <button
-        onClick={() => openQuote(product)}
+        onClick={() => openQuote(product, prefillMessage)}
         className="text-sm font-medium text-brand-accent hover:text-brand-accent-hover transition-colors inline-flex items-center gap-1"
       >
         {text}
@@ -36,7 +38,7 @@ export default function InlineQuoteCTA({
     <div className={"flex flex-col sm:flex-row items-center justify-between gap-4 p-5 rounded-xl border transition-all " + bg}>
       <p className={"text-sm font-medium " + textColor}>{text}</p>
       <button
-        onClick={() => openQuote(product)}
+        onClick={() => openQuote(product, prefillMessage)}
         className={"flex-shrink-0 px-5 py-2 font-semibold text-sm rounded-md transition-colors " + btnBg}
       >
         Request Quote

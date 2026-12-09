@@ -6,6 +6,7 @@ import BlogArticleLayout, {
 import type { TOCItem } from '@/components/blog/BlogArticleLayout';
 import TLDRBox from '@/components/blog/TLDRBox';
 import CostDisclaimer from '@/components/blog/CostDisclaimer';
+import InlineQuoteCTA from '@/components/products/InlineQuoteCTA';
 import RelatedProductsCards from '@/components/blog/RelatedProductsCards';
 import LeadMagnetCTA from '@/components/blog/LeadMagnetCTA';
 import BreakagePatternSVG from './BreakagePatternSVG';
@@ -97,6 +98,16 @@ export default function TemperedVsLaminatedPage() {
             'FOB factory reference pricing: tempered $8–25/m², laminated $18–50/m², tempered laminated $30–80/m² (2026, varies with specs and volume).',
           ]}
         />
+
+        {/* SG-BLOG1-FOB-CTA-V1: FOB pricing click-intent capture under TLDRBox */}
+        <div className="not-prose my-6">
+          <InlineQuoteCTA
+            variant="dark"
+            product="Tempered Glass"
+            text="Need exact 2026 FOB Wuhan factory pricing for tempered or laminated glass?"
+            prefillMessage="Requesting 2026 FOB Wuhan factory reference pricing for tempered vs. laminated glass (from comparison guide)."
+          />
+        </div>
 
         {/* ---- INTRO (C5: internal product links) ---- */}
         <p>
@@ -209,6 +220,15 @@ export default function TemperedVsLaminatedPage() {
             </tbody>
           </table>
         </div>
+        {/* SG-BLOG1-FOB-CTA-V1: Compact FOB quote trigger below comparison table */}
+        <div className="not-prose -mt-4 mb-6 flex justify-end">
+          <InlineQuoteCTA
+            variant="compact"
+            product="Tempered Glass"
+            text="Get a side-by-side FOB Wuhan quote for your specs"
+            prefillMessage="Requesting a side-by-side FOB Wuhan quote comparing tempered vs. laminated glass for my project."
+          />
+        </div>
 
         <p>
           Tempered glass wins on raw mechanical strength and thermal shock resistance &mdash; it tolerates temperature differentials of around 250&nbsp;&deg;C without cracking. Laminated glass wins on every metric that involves what happens <em>after</em> the glass is damaged: holding together, blocking UV, reducing noise, and resisting repeated impacts.
@@ -313,6 +333,16 @@ export default function TemperedVsLaminatedPage() {
         </div>
 
         <CostDisclaimer />
+
+        {/* SG-BLOG1-FOB-CTA-V1: Section 7 FOB pricing cards conversion CTA */}
+        <div className="not-prose my-6">
+          <InlineQuoteCTA
+            variant="dark"
+            product="Laminated Glass"
+            text="Send your dimensions & volume for a binding FOB Wuhan or CIF quotation within 24 hours."
+            prefillMessage="Requesting a binding FOB Wuhan / CIF quotation (tempered, laminated, or tempered-laminated hybrid)."
+          />
+        </div>
 
         <p>
           Prices rise with Low-E coatings, larger panel sizes, tinted substrates, and premium interlayer types (SGP instead of PVB). Volume matters &mdash; most Chinese glass processors offer meaningful price breaks above 500&nbsp;m&sup2;.
