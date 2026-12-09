@@ -149,7 +149,7 @@ export default function Page() {
         <h3>4. Local building code and safety glazing requirement</h3>
 
         <p>
-          Shower enclosures are classified as a hazardous glazing location in essentially every modern building code. In the US, <a href="https://www.cpsc.gov/Regulations-Laws--Standards/Statutes/Safety-Standard-for-Architectural-Glazing-Materials" target="_blank" rel="noopener noreferrer">CPSC 16 CFR 1201 Category II</a> is the controlling standard, requiring a 400 ft-lb impact-resistance test. The EU uses EN 14428 (shower-specific) and EN 12600 (impact classification). China mandates GB 15763.2 safety glass and 3C certification. Australia and New Zealand follow AS 1288 §5.14 with AS/NZS 2208 Grade A safety glass. All of these effectively require tempered or laminated construction — annealed glass is prohibited.
+          Shower enclosures are classified as a hazardous glazing location in essentially every modern building code. In the US, <a href="https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1201" target="_blank" rel="noopener noreferrer">CPSC 16 CFR 1201 Category II</a> is the controlling standard, requiring a 400 ft-lb impact-resistance test. The EU uses EN 14428 (shower-specific) and EN 12600 (impact classification). China mandates GB 15763.2 safety glass and 3C certification. Australia and New Zealand follow AS 1288 §5.14 with AS/NZS 2208 Grade A safety glass. All of these effectively require tempered or laminated construction — annealed glass is prohibited.
         </p>
 
         <h2 id="decision-matrix">Thickness-by-configuration decision matrix</h2>

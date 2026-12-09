@@ -100,7 +100,7 @@ export default function TemperedVsLaminatedPage() {
           <a href="/products/tempered-glass"><strong>vidrio templado</strong></a> and{' '}
           <a href="/products/laminated-glass"><strong>vidrio laminado</strong></a>.
           Ambos están clasificados como acristalamiento de seguridad según{' '}
-          <a href="https://codes.iccsafe.org/content/IBC2021P7" target="_blank" rel="noopener noreferrer">IBC 2021 &sect;2406</a>{' '}
+          <a href="https://codes.iccsafe.org/content/IBC2021P1/chapter-24-glass-and-glazing" target="_blank" rel="noopener noreferrer">IBC 2021 &sect;2406</a>{' '}
           y la serie GB 15763 de China. Ambos pueden superar las inspecciones de código de construcción. Y desde el otro lado de una habitación, la mayoría de las personas no puede distinguirlos.
         </p>
         <p>
@@ -144,7 +144,7 @@ export default function TemperedVsLaminatedPage() {
         </p>
         <p>
           El vidrio laminado, por el contrario, se agrieta pero permanece en su lugar. La lámina intermedia mantiene los fragmentos rotos unidos en un patrón de "tela de araña", conservando la hoja como barrera física incluso tras el impacto. El vidrio laminado roto puede seguir resistiendo cargas de viento, impedir la entrada de lluvia y dificultar la intrusión —razón por la cual{' '}
-          <a href="https://codes.iccsafe.org/content/IBC2021P7" target="_blank" rel="noopener noreferrer">IBC 2021 &sect;2406.4.1</a>{' '}
+          <a href="https://codes.iccsafe.org/content/IBC2021P1/chapter-24-glass-and-glazing" target="_blank" rel="noopener noreferrer">IBC 2021 &sect;2406.4.1</a>{' '}
           lo exige en acristalamientos en altura y ubicaciones con riesgo de caída.
         </p>
 

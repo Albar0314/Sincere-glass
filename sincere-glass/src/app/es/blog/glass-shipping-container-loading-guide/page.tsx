@@ -119,7 +119,7 @@ export default function Page() {
         </p>
 
         <p>
-          En los envíos en caja cerrada, el cumplimiento de la norma ISPM-15 importa más de lo que la mayoría de los compradores imagina. Australia, la UE, Canadá, Japón y EE. UU. rechazan en puerto el embalaje de madera no conforme — el contenedor queda retenido, se somete a fumigación adicional y los costes se repercuten al receptor, con 7–14 días de demurrage. Cada caja de madera que sale de nuestra fábrica lleva el sello IPPC de un centro de fumigación certificado en la zona de libre comercio de Wuhan. (Referencia: <a href="https://www.ippc.int/en/core-activities/standards-setting/ispm-15/" target="_blank" rel="noopener">Norma IPPC ISPM-15</a>, revisión 2018, de aplicación obligatoria para todos los signatarios.)
+          En los envíos en caja cerrada, el cumplimiento de la norma ISPM-15 importa más de lo que la mayoría de los compradores imagina. Australia, la UE, Canadá, Japón y EE. UU. rechazan en puerto el embalaje de madera no conforme — el contenedor queda retenido, se somete a fumigación adicional y los costes se repercuten al receptor, con 7–14 días de demurrage. Cada caja de madera que sale de nuestra fábrica lleva el sello IPPC de un centro de fumigación certificado en la zona de libre comercio de Wuhan. (Referencia: <a href="https://www.ippc.int/static/media/files/publication/en/2019/02/ISPM_15_2018_En_WoodPackaging_Post-CPM13_Rev_Annex1and2_Fixed_2019-02-01.pdf" target="_blank" rel="noopener">Norma IPPC ISPM-15</a>, revisión 2018, de aplicación obligatoria para todos los signatarios.)
         </p>
 
         <h2 id="container-math">Cuánto vidrio cabe en un contenedor (y lo que los cálculos no tienen en cuenta)</h2>

@@ -91,7 +91,6 @@ export const DEFAULT_AUTHOR = {
   url: 'https://sincereglass.com/about',
   title: 'CEO at Sincere Glass',
   bio: 'CEO at Sincere Glass (\u6b23\u57ce\u73bb\u7483) with 10+ years in architectural glass. Oversees production and quality at our 20,000 m\u00b2 Wuhan facility.',
-  image: '/images/author-images.jpg',
 };
 
 /**
@@ -1344,7 +1343,6 @@ export const blogArticles: BlogArticle[] = [
       url: "https://sincereglass.com/about",
       title: "CEO at Sincere Glass",
       bio: "CEO at Sincere Glass with 10+ years in architectural glass. Oversees production and quality at our 20,000 m2 Wuhan facility.",
-      image: "/images/author-images.jpg",
     },
     readingTime: 13,
     featured: false,

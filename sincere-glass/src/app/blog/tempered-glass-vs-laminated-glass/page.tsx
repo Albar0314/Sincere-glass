@@ -115,7 +115,7 @@ export default function TemperedVsLaminatedPage() {
           <a href="/products/tempered-glass"><strong>tempered glass</strong></a> and{' '}
           <a href="/products/laminated-glass"><strong>laminated glass</strong></a>.
           Both are classified as safety glazing under{' '}
-          <a href="https://codes.iccsafe.org/content/IBC2021P7" target="_blank" rel="noopener noreferrer">IBC 2021 &sect;2406</a>{' '}
+          <a href="https://codes.iccsafe.org/content/IBC2021P1/chapter-24-glass-and-glazing" target="_blank" rel="noopener noreferrer">IBC 2021 &sect;2406</a>{' '}
           and China&rsquo;s GB 15763 series. Both can pass building-code inspections. And from across a room, most people cannot tell them apart.
         </p>
         <p>
@@ -160,7 +160,7 @@ export default function TemperedVsLaminatedPage() {
         </p>
         <p>
           Laminated glass, by contrast, cracks but stays in place. The interlayer holds the broken fragments together in a &ldquo;spider web&rdquo; pattern, maintaining the pane as a physical barrier even after impact. Broken laminated glass can still resist wind loads, keep out rain, and slow down an intruder &mdash; which is why{' '}
-          <a href="https://codes.iccsafe.org/content/IBC2021P7" target="_blank" rel="noopener noreferrer">IBC 2021 &sect;2406.4.1</a>{' '}
+          <a href="https://codes.iccsafe.org/content/IBC2021P1/chapter-24-glass-and-glazing" target="_blank" rel="noopener noreferrer">IBC 2021 &sect;2406.4.1</a>{' '}
           mandates it for overhead glazing and fall-risk locations.
         </p>
 

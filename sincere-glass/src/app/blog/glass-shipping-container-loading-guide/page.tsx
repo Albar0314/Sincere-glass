@@ -116,7 +116,7 @@ export default function Page() {
         </p>
 
         <p>
-          For enclosed shipments, ISPM-15 compliance matters more than most buyers realise. Australia, the EU, Canada, Japan, and the US all refuse non-compliant wooden packaging at port — the container is held, re-fumigated, and billed back to the receiver, with 7–14 days of demurrage. Every wooden crate leaving our factory carries the IPPC stamp from a certified fumigation site in the Wuhan free trade zone. (Reference: <a href="https://www.ippc.int/en/core-activities/standards-setting/ispm-15/" target="_blank" rel="noopener">IPPC ISPM-15 Standard</a>, revised 2018, binding on all signatories.)
+          For enclosed shipments, ISPM-15 compliance matters more than most buyers realise. Australia, the EU, Canada, Japan, and the US all refuse non-compliant wooden packaging at port — the container is held, re-fumigated, and billed back to the receiver, with 7–14 days of demurrage. Every wooden crate leaving our factory carries the IPPC stamp from a certified fumigation site in the Wuhan free trade zone. (Reference: <a href="https://www.ippc.int/static/media/files/publication/en/2019/02/ISPM_15_2018_En_WoodPackaging_Post-CPM13_Rev_Annex1and2_Fixed_2019-02-01.pdf" target="_blank" rel="noopener">IPPC ISPM-15 Standard</a>, revised 2018, binding on all signatories.)
         </p>
 
         <h2 id="container-math">How much glass fits in a container (and what the math misses)</h2>

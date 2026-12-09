@@ -14,7 +14,8 @@ export default function AuthorBioBox({ article }: Props) {
       itemType="https://schema.org/Person"
     >
       <div className="flex flex-col sm:flex-row gap-5 items-start">
-        {author.image && (
+        {/* SG-DEAD-LINKS-FIX-V1: graceful initials avatar fallback when author photo is pending */}
+        {author.image ? (
           <img
             src={author.image}
             alt={`${author.name} profile photo`}
@@ -24,6 +25,18 @@ export default function AuthorBioBox({ article }: Props) {
             className="rounded-full w-20 h-20 object-cover flex-shrink-0 border-2 border-[#DAA745]/40"
             itemProp="image"
           />
+        ) : (
+          <div
+            aria-hidden="true"
+            className="rounded-full w-20 h-20 flex-shrink-0 border-2 border-[#DAA745]/40 bg-[#DAA745]/10 text-[#DAA745] font-bold text-xl flex items-center justify-center tracking-wider"
+          >
+            {author.name
+              .split(/\s+/)
+              .filter(Boolean)
+              .slice(0, 2)
+              .map((w) => w[0]?.toUpperCase() || "")
+              .join("")}
+          </div>
         )}
         <div className="flex-1">
           <div className="flex items-center gap-2 mb-1">

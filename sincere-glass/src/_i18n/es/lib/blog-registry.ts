@@ -91,7 +91,6 @@ export const DEFAULT_AUTHOR = {
   url: 'https://sincereglass.com/about',
   title: "CEO en Sincere Glass",
   bio: "CEO en Sincere Glass (欣城玻璃) con más de 10 años en vidrio arquitectónico. Supervisa la producción y la calidad en nuestra instalación de 20,000 m² en Wuhan.",
-  image: '/images/author-images.jpg'
 };
 
 /**
@@ -968,7 +967,6 @@ export const blogArticles: BlogArticle[] = [
     url: "https://sincereglass.com/about",
     title: "CEO en Sincere Glass",
     bio: "Director General de Sincere Glass con más de 10 años en vidrio arquitectónico. Supervisa la producción y la calidad en nuestra instalación de 20,000 m² en Wuhan.",
-    image: "/images/author-images.jpg"
   },
   readingTime: 13,
   featured: false,
