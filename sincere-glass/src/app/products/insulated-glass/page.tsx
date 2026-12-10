@@ -16,21 +16,22 @@ import ProductEquipmentShowcase from "@/components/ProductEquipmentShowcase";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import VideoSchema from "@/components/VideoSchema";
 
+// SG-GSC-OPT-202612-V1
 export const metadata: Metadata = {
-  title: "Insulated Glass (IGU) Manufacturer China — Automated Argon Fill & Dual Seal",
+  title: "Insulated Glazing & IGU Manufacturer China | Double & Triple",
   description:
-    "Factory-direct double & triple insulated glass units (IGU) from Wuhan, China. Automated 90%+ argon fill, PIB + silicone dual seal, U-value 1.4-2.8 W/m2K, MOQ 100 m2, 3C certified.",
+    "Factory-direct insulated glazing (IGU) from Wuhan, China. Solar-control Low-E, 90%+ argon fill, dual seal, up to 3.3x15m. 3C certified, 24h FOB quote.",
   openGraph: {
-    title: "Insulated Glass (IGU) Manufacturer — Sincere Glass",
+    title: "Insulated Glazing & IGU Manufacturer China - Sincere Glass",
     description:
-      "Dual-seal insulated glass units with automated argon fill and Low-E options. 10-18 day lead time, 3C certified, factory direct.",
+      "Double & triple insulated glazing units (IGU) with solar-control Low-E, 90%+ argon fill, and dual seal. 10-18 day lead time, 3C certified, factory direct from Wuhan.",
     url: "https://sincereglass.com/products/insulated-glass",
     images: [{ url: "https://sincereglass.com/images/products/insulated.jpg" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Insulated Glass (IGU) Manufacturer China - Sincere Glass",
-    description: "Dual-seal double & triple IGUs with automated 90%+ argon fill. 10-18 day lead time, 24h FOB Wuhan quote.",
+    title: "Insulated Glazing & IGU Manufacturer China - Sincere Glass",
+    description: "Solar-control double & triple insulated glazing (IGU) with 90%+ argon fill. 10-18 day lead time, 24h FOB Wuhan quote.",
     images: ["https://sincereglass.com/images/products/insulated.jpg"],
   },
   alternates: makeAlternates("/products/insulated-glass"),

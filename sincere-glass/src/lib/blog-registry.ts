@@ -809,8 +809,8 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: '12mm-tempered-glass-specifications',
-    title: "12mm Tempered Glass Specs: Weight, Max Size & Code Guide",
-    excerpt: "Complete 12mm tempered glass specifications: 30 kg/m2 weight, ASTM C1048 & EN 12150 strength, max jumbo size (3.3x15m), and balustrade/door load limits.",
+    title: "12mm Tempered Glass: Weight, Max Size, Specs & Price",
+    excerpt: "12mm tempered glass specs: 30 kg/m2 weight, max jumbo size 3.3x15m, balustrade & storefront load limits, plus 2026 FOB Wuhan pricing & 10-15 day lead time.",
     targetKeyword: '12mm tempered glass',
     secondaryKeywords: ['12mm toughened glass', '12mm tempered glass specifications', '12mm tempered glass max size', '12mm tempered glass price', '12mm safety glass'],
     searchKeywords: [
@@ -982,8 +982,8 @@ export const blogArticles: BlogArticle[] = [
 
   {
     slug: "architectural-glass-specification-guide",
-    title: "Architectural Glass Specifications: 6-Step Spec Guide",
-    excerpt: "Write airtight architectural glass specifications. Compare ASTM C1048 & EN 12150 tolerances, thickness limits up to 3.3x15m, and glazing schedule formats.",
+    title: "Architectural Glass Specification: Specs, Sizes & RFQ Guide",
+    excerpt: "Specify architectural glass without errors: ASTM/EN tolerances, 4-19mm thickness limits up to 3.3x15m, glazing schedule format & Wuhan factory RFQ tips.",
     targetKeyword: "architectural glass specification",
     secondaryKeywords: [
       "how to specify architectural glass",
@@ -1172,9 +1172,9 @@ export const blogArticles: BlogArticle[] = [
     ],
   },  {
     slug: "spandrel-glass-guide",
-    title: "Spandrel Glass Guide: Ceramic Frit, ASTM C1048 & Specs",
+    title: "Spandrel Glass: Ceramic Frit, Thermal Stress & Facade Specs",
     excerpt:
-      "Prevent thermal breakage and color mismatch in facade spandrel glass. Compare ceramic frit vs. opacifier film, heat-strengthened specs, and fallout rules.",
+      "Prevent facade spandrel glass thermal breakage & color mismatch. Compare ceramic frit vs opacifier film, heat-strengthened vs tempered specs, and shadow boxes.",
     targetKeyword: "spandrel glass",
     secondaryKeywords: [
       "spandrel glass thickness",
@@ -1357,10 +1357,11 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: 'insulated-glass-complete-guide',
-    title: "Insulated Glass: The Complete Guide to IGU Specification, Performance, and 25-Year Life",
-    excerpt: "A factory-perspective complete guide to Insulated Glass Units: anatomy, U-value and SHGC performance, build-up selection by climate, condensation control, standards, jumbo IGU limits, and procurement realities from a Wuhan manufacturer.",
+    title: "Insulated Glazing (IGU) Guide: SHGC, Specs & 25-Yr Life",
+    excerpt: "Complete insulated glazing (IGU) spec guide from our Wuhan factory: double vs triple build-ups, low SHGC solar control, argon fill, 3.3x15m limits & 3C QC.",
     targetKeyword: 'insulated glass complete guide',
     secondaryKeywords: [
+      "insulated glazing",
       'insulated glass unit guide',
       'igu specification',
       'double glazing complete guide',
