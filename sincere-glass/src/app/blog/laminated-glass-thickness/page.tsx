@@ -495,7 +495,7 @@ export default function Page() {
           </figure>
           <figure className="overflow-hidden rounded-xl border border-[#3A4250]/50 bg-[#111419] m-0">
             <img
-              src="/images/equipment/laminating/2.webp"
+              src="/images/equipment/laminating/3.webp"
               alt="Sincere Glass Wuhan 3.3m x 15m high-pressure laminating autoclave chamber"
               className="h-52 w-full object-cover"
               loading="lazy"
