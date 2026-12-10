@@ -488,6 +488,11 @@ export default function Page() {
         </div>
 
 
+        {/* SG-ART39-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/35 bg-[#3A4250]/15 p-5 text-sm text-[#F2F0ED]">
+          <strong>Selecting exact ply combinations (6.38mm, 10.76mm, 13.52mm, 17.52mm, or 21.52mm)?</strong> Compare ASTM E1300 effective thickness and PVB vs. EVA vs. SGP trade-offs in our <Link href="/blog/laminated-glass-thickness" className="font-semibold text-[#DAA745] underline">complete laminated glass thickness guide</Link>.
+        </div>
+
         <FAQ items={faqItems} />
 
         <RelatedProductsCards

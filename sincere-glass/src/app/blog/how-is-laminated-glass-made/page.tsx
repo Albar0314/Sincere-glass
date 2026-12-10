@@ -357,6 +357,11 @@ export default function Page() {
         </div>
 
 
+        {/* SG-ART39-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/35 bg-[#3A4250]/15 p-5 text-sm text-[#F2F0ED]">
+          <strong>Ready to translate autoclave lamination specs into a project glazing schedule?</strong> Run your panel dimensions through our <Link href="/blog/laminated-glass-thickness" className="font-semibold text-[#DAA745] underline">laminated glass thickness chart & PVB vs. EVA calculator</Link>.
+        </div>
+
         <FAQ items={buyerFaqItems} />
 
         

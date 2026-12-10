@@ -399,6 +399,11 @@ export default function Page() {
           <strong className="text-slate-900">Related Guide: </strong>
           Need to align railing build-ups with curtain wall, skylight, and interior partition schedules? Check our <Link href="/blog/architectural-glass-applications-guide" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">architectural glass applications matrix by building zone</Link> for cross-zone glass selection rules.
         </div>
+        {/* SG-ART39-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/35 bg-[#3A4250]/15 p-5 text-sm text-[#F2F0ED]">
+          <strong>Comparing 13.52mm vs. 17.52mm vs. 21.52mm laminated guardrails?</strong> Check caliper tolerances, effective stiffness, and base-shoe clearances in our <Link href="/blog/laminated-glass-thickness" className="font-semibold text-[#DAA745] underline">laminated glass thickness & interlayer engineering guide</Link>.
+        </div>
+
         <FAQ items={faqItems} />
 
         {article.buyerFaq && article.buyerFaq.length > 0 && (

@@ -504,6 +504,11 @@ export default function Page() {
         <LeadMagnetCTA articleSlug={SLUG} variant="inline" />
 
         <h2 id="faq">Acoustic Glazing Specification &amp; Buyer FAQ</h2>
+        {/* SG-ART39-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/35 bg-[#3A4250]/15 p-5 text-sm text-[#F2F0ED]">
+          <strong>Need structural sizing for 6.38mm-21.52mm+ laminates or PVB vs. EVA selection?</strong> Use our <Link href="/blog/laminated-glass-thickness" className="font-semibold text-[#DAA745] underline">laminated glass thickness & interlayer sizing guide</Link> to calculate dead load, effective stiffness, and Wuhan autoclave limits.
+        </div>
+
         <FAQ items={faqItems} title="Frequently Asked Questions About Acoustic Laminated Glass" />
 
         <RelatedProductsCards slugs={["laminated-glass", "insulated-glass", "tempered-glass"]} />
