@@ -576,6 +576,14 @@ export default function Page() {
         <LeadMagnetCTA articleSlug={SLUG} variant="inline" />
 
         <h2 id="faq">Laminated Glass Thickness &amp; Interlayer Engineering FAQ</h2>
+        {/* SG-ART40-RECIP-V1 */}
+        <div className="my-6 rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-sm text-slate-800">
+          <strong>Related Pricing Guide:</strong> Budgeting a commercial tender after selecting your thickness? Compare FOB Wuhan factory pricing and landed sea freight to Jebel Ali, ASEAN (FORM E), and Manzanillo in our 
+          <Link href="/blog/laminated-glass-cost" className="font-semibold text-amber-900 underline hover:text-amber-700">
+            2026 laminated glass cost & landed price guide
+          </Link>.
+        </div>
+
         <FAQ
           items={faqItems}
           title="Frequently Asked Questions About Laminated Glass Thickness & Interlayers"

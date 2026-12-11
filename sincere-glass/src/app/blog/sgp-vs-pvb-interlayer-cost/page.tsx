@@ -492,6 +492,14 @@ export default function Page() {
         <div className="my-8 rounded-xl border border-[#DAA745]/35 bg-[#3A4250]/15 p-5 text-sm text-[#F2F0ED]">
           <strong>Selecting exact ply combinations (6.38mm, 10.76mm, 13.52mm, 17.52mm, or 21.52mm)?</strong> Compare ASTM E1300 effective thickness and PVB vs. EVA vs. SGP trade-offs in our <Link href="/blog/laminated-glass-thickness" className="font-semibold text-[#DAA745] underline">complete laminated glass thickness guide</Link>.
         </div>
+        {/* SG-ART40-RECIP-V1 */}
+        <div className="my-6 rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-sm text-slate-800">
+          <strong>Related Pricing Guide:</strong> Need full container landed pricing across 6.38mm-21.52mm thicknesses and Middle East, Asian, or Latin American ports? Use our 
+          <Link href="/blog/laminated-glass-cost" className="font-semibold text-amber-900 underline hover:text-amber-700">
+            2026 laminated glass cost & FOB Wuhan calculator
+          </Link>.
+        </div>
+
 
         <FAQ items={faqItems} />
 

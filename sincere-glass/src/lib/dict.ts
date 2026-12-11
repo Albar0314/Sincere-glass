@@ -137,8 +137,8 @@ const es: Dict = {
   // ─── Products ───────────────────────────────────────────────────────
   'product.tempered.name': 'Vidrio templado',
   'product.tempered.desc': '4-5× más resistente, fragmentación segura',
-  'product.insulated.name': 'Vidrio aislante',
-  'product.insulated.desc': 'Aislamiento térmico y acústico',
+  'product.insulated.name': 'Vidrio insulado (DVH)',
+  'product.insulated.desc': 'Control solar, térmico y acústico (DVH)',
   'product.laminated.name': 'Vidrio laminado',
   'product.laminated.desc': 'Interlámina PVB resistente a impactos',
   'product.enameled.name': 'Vidrio esmaltado',

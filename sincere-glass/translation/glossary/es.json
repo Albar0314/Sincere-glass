@@ -2,16 +2,16 @@
   "_meta": {
     "locale": "es",
     "note": "Glass industry EN->ES glossary. These terms MUST be used in translations and will be enforced via system prompt. Add/edit as the client/reviewer flags issues.",
-    "lastUpdated": "2026-11-30"
+    "lastUpdated": "2026-12-10"
   },
   "productTypes": {
     "tempered glass": "vidrio templado",
     "toughened glass": "vidrio templado",
     "laminated glass": "vidrio laminado",
-    "insulated glass": "vidrio aislante",
-    "insulated glass unit": "unidad de vidrio aislante",
-    "IGU": "UVA (Unidad de Vidrio Aislante)",
-    "double-glazed": "doble acristalamiento",
+    "insulated glass": "vidrio insulado",
+    "insulated glass unit": "unidad de vidrio insulado (DVH)",
+    "IGU": "DVH (Vidrio Insulado)",
+    "double-glazed": "doble acristalamiento (DVH)",
     "triple-glazed": "triple acristalamiento",
     "Low-E glass": "vidrio de baja emisividad (Low-E)",
     "low-emissivity glass": "vidrio de baja emisividad",
@@ -30,7 +30,8 @@
     "ultra-clear glass": "vidrio extraclaro",
     "extra-clear glass": "vidrio extraclaro",
     "clear float glass": "vidrio flotado transparente",
-    "jumbo glass": "vidrio jumbo"
+    "jumbo glass": "vidrio jumbo",
+    "insulated glazing": "vidrio insulado (doble acristalamiento DVH)"
   },
   "components": {
     "PVB": "PVB (polivinil butiral)",
@@ -66,7 +67,8 @@
     "panel": "panel",
     "pane": "hoja",
     "VLT": "VLT (Transmitancia de Luz Visible)",
-    "CRI": "IRC (Índice de Reproducción Cromática)"
+    "CRI": "IRC (Índice de Reproducción Cromática)",
+    "solar control": "control solar"
   },
   "processes": {
     "tempering": "templado",
