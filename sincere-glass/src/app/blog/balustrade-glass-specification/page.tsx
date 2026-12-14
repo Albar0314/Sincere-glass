@@ -404,6 +404,21 @@ export default function Page() {
           <strong>Comparing 13.52mm vs. 17.52mm vs. 21.52mm laminated guardrails?</strong> Check caliper tolerances, effective stiffness, and base-shoe clearances in our <Link href="/blog/laminated-glass-thickness" className="font-semibold text-[#DAA745] underline">laminated glass thickness & interlayer engineering guide</Link>.
         </div>
 
+        {/* SG-ART41-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Related Curved Glazing Guide
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">Designing Curved Mall or Atrium Balustrades?</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            Curved exposed-edge balustrades require matching-radius tempered plies, SGP moisture stability, and +/-3 mm base-shoe clearance. Verify Rmin limits and build-ups in our 
+            <Link href="/blog/curved-laminated-glass-guide" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              Curved Laminated Glass Specification Guide
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ items={faqItems} />
 
         {article.buyerFaq && article.buyerFaq.length > 0 && (

@@ -512,6 +512,21 @@ export default function Page() {
         <LeadMagnetCTA articleSlug={SLUG} variant="inline" />
 
         <h2 id="faq">Laminated Glass Pricing, MOQ &amp; Export FAQ</h2>
+        {/* SG-ART41-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Related Curved Glazing Guide
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">Planning Curved Laminated Glass?</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            Curved laminated panels add CNC steel mold fees, nested outer-ply cutting, and thicker 1.52-2.28 mm PVB/SGP interlayers on top of flat FOB rates. Check feasibility, minimum bend radius (Rmin 500 mm at 6 mm), and bent vs. curved process trade-offs in our 
+            <Link href="/blog/curved-laminated-glass-guide" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              Curved Laminated Glass Engineering & Spec Guide
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ items={faqItems} title="Frequently Asked Questions About Laminated Glass Cost" />
 
         <RelatedProductsCards slugs={["laminated-glass", "insulated-glass", "tempered-glass"]} />

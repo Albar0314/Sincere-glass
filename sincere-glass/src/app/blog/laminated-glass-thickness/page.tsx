@@ -584,6 +584,21 @@ export default function Page() {
           </Link>.
         </div>
 
+        {/* SG-ART41-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Related Curved Glazing Guide
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">Specifying Curved Laminated Build-Ups?</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            Unlike flat laminates where 0.76 mm PVB is common, curved tempered laminates need 1.52-2.28 mm PVB or 1.52 mm SGP to absorb +/-1.0 to +/-1.5 mm radius variance. Review minimum bend radii and nested outer-ply math in our 
+            <Link href="/blog/curved-laminated-glass-guide" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              Curved Laminated Glass Guide
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ
           items={faqItems}
           title="Frequently Asked Questions About Laminated Glass Thickness & Interlayers"
