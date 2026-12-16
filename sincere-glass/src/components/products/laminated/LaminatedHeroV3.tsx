@@ -51,7 +51,7 @@ export default function LaminatedHeroV3() {
     ". Please send itemized EXW/FOB Wuhan factory quote and lead time.";
 
   const waUrl =
-    "https://wa.me/8613487671210?text=" + encodeURIComponent(specSummary);
+    "https://wa.me/8615927343932?text=" + encodeURIComponent(specSummary);
 
   return (
     <section className="relative bg-brand-dark text-white pt-28 pb-16 md:pt-32 md:pb-24 overflow-hidden">

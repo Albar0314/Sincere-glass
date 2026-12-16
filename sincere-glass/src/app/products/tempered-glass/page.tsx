@@ -121,7 +121,7 @@ export default function TemperedGlassPage() {
             <p className="mt-4 text-white/65 text-base sm:text-lg">Share your thickness, panel sizes, CNC holes, and destination port. We double-check manufacturability and send an itemized EXW/FOB quote within 24 hours.</p>
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
               <QuoteButton product="Tempered Glass" label="Get a Free Factory Quote" />
-              <a href="https://wa.me/8613487671210?text=Hi%2C%20I%20would%20like%20a%20factory%20quote%20for%20tempered%20glass." target="_blank" rel="noopener noreferrer" className="px-7 py-3.5 border border-white/25 hover:border-brand-accent text-white font-medium rounded-md transition-colors text-center">WhatsApp Engineering Sales</a>
+              <a href="https://wa.me/8615927343932?text=Hi%2C%20I%20would%20like%20a%20factory%20quote%20for%20tempered%20glass." target="_blank" rel="noopener noreferrer" className="px-7 py-3.5 border border-white/25 hover:border-brand-accent text-white font-medium rounded-md transition-colors text-center">WhatsApp Engineering Sales</a>
               <a href="mailto:inquiry@sincereglass.com" className="px-7 py-3.5 border border-white/15 hover:border-white/40 text-white/80 font-medium rounded-md transition-colors text-center">inquiry@sincereglass.com</a>
             </div>
           </div>

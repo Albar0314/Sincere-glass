@@ -269,7 +269,7 @@ export default function LowEGlassPage() {
             <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
               <QuoteButton product="Low-E Glass" label="Get a Free Factory Quote" />
               <a
-                href="https://wa.me/8613487671210?text=Hi%2C%20I%20would%20like%20a%20factory%20quote%20for%20Low-E%20glass."
+                href="https://wa.me/8615927343932?text=Hi%2C%20I%20would%20like%20a%20factory%20quote%20for%20Low-E%20glass."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-7 py-3.5 border border-white/25 hover:border-brand-accent text-white font-medium rounded-md transition-colors text-center"

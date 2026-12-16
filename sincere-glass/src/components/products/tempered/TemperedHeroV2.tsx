@@ -58,7 +58,7 @@ export default function TemperedHeroV2() {
                 Get Factory Quote in 24h
               </button>
               <a
-                href="https://wa.me/8613487671210?text=Hi%2C%20I%20need%20a%20factory%20quote%20for%20custom%20tempered%20glass.%20Can%20we%20review%20my%20specs%3F"
+                href="https://wa.me/8615927343932?text=Hi%2C%20I%20need%20a%20factory%20quote%20for%20custom%20tempered%20glass.%20Can%20we%20review%20my%20specs%3F"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-7 py-3.5 border border-white/25 hover:border-brand-accent/60 hover:text-brand-accent text-white font-medium rounded-md transition-colors text-center"

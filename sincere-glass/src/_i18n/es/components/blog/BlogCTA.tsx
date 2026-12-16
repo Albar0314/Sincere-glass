@@ -22,7 +22,7 @@ export default function BlogCTA({
           <button onClick={() => openQuote()} className="px-6 py-3 bg-[#DAA745] text-[#1C1F26] font-medium rounded-lg hover:bg-[#DAA745]/90 transition-colors">
             Solicitar Cotización
           </button>
-          <a href="https://wa.me/8613487671210" target="_blank" rel="noopener noreferrer" className="px-6 py-3 border border-[#8B95A5]/30 text-[#F2F0ED] rounded-lg hover:border-[#DAA745]/50 hover:text-[#DAA745] transition-colors">
+          <a href="https://wa.me/8615927343932" target="_blank" rel="noopener noreferrer" className="px-6 py-3 border border-[#8B95A5]/30 text-[#F2F0ED] rounded-lg hover:border-[#DAA745]/50 hover:text-[#DAA745] transition-colors">
             Chatear por WhatsApp
           </a>
         </div>

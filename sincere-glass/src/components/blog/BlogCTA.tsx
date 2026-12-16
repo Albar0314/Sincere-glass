@@ -28,7 +28,7 @@ export default function BlogCTA({
             Request a Quote
           </button>
           <a
-            href="https://wa.me/8613487671210"
+            href="https://wa.me/8615927343932"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-3 border border-[#8B95A5]/30 text-[#F2F0ED] rounded-lg hover:border-[#DAA745]/50 hover:text-[#DAA745] transition-colors"

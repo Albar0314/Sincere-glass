@@ -29,8 +29,8 @@ const factories = [{
 }];
 const contactMethods = [{
   label: "WhatsApp",
-  value: "+86 134 8767 1210",
-  href: "https://wa.me/8613487671210",
+  value: "+86 159 2734 3932",
+  href: "https://wa.me/8615927343932",
   desc: "Respuesta más rápida — normalmente en menos de 2 horas",
   icon: "M12 20.25c4.556 0 8.25-3.694 8.25-8.25S16.556 3.75 12 3.75 3.75 7.444 3.75 12c0 1.621.468 3.133 1.276 4.408L3.75 20.25l3.842-1.276A8.209 8.209 0 0012 20.25z"
 }, {

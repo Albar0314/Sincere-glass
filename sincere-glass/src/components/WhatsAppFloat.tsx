@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 
-const WHATSAPP_NUMBER = "8613487671210"; // TODO: confirm real number
+const WHATSAPP_NUMBER = "8615927343932"; // TODO: confirm real number
 const DEFAULT_MESSAGE = "Hi, I'm interested in your glass products. Could you send me a quote?";
 
 export default function WhatsAppFloat() {

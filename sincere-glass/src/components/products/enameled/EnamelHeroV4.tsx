@@ -48,7 +48,7 @@ export default function EnamelHeroV4() {
     volume.label +
     ". Please send itemized EXW/FOB Wuhan factory quote and physical sample timeline.";
 
-  const waUrl = "https://wa.me/8613487671210?text=" + encodeURIComponent(specSummary);
+  const waUrl = "https://wa.me/8615927343932?text=" + encodeURIComponent(specSummary);
 
   return (
     <section className="relative bg-brand-dark text-white pt-28 pb-16 md:pt-32 md:pb-24 overflow-hidden">
