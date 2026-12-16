@@ -527,6 +527,21 @@ export default function Page() {
           </p>
         </div>
 
+        {/* SG-ART42-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Related Curved Pricing Guide
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">Quoting Curved Laminated or Bent Facade Panels?</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            Curved assemblies add per-radius tooling, tight-curve surcharges, and contoured export crates on top of flat FOB rates. Model total landed spend in our 
+            <Link href="/blog/curved-glass-cost" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              2026 Curved Glass Cost & Landed Budget Guide
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ items={faqItems} title="Frequently Asked Questions About Laminated Glass Cost" />
 
         <RelatedProductsCards slugs={["laminated-glass", "insulated-glass", "tempered-glass"]} />

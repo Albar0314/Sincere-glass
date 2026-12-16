@@ -542,6 +542,21 @@ export default function CurvedLaminatedGlassGuidePage() {
           12150 / EN 14449, along with ASEAN FORM E or Middle East SABER clearance paperwork.
         </p>
 
+        {/* SG-ART42-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Related Curved Pricing Guide
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">Budgeting a Curved Glass Package?</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            See 2026 FOB Wuhan unit pricing for monolithic curved tempered, curved laminated, and hot-bent glass (including per-radius mold fees, contoured export crating, and Middle East/ASEAN/LATAM landed freight) in our 
+            <Link href="/blog/curved-glass-cost" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              2026 Curved Glass Cost & Mold Fee Guide
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ items={faqItems} title="Curved Laminated Glass Technical & Sourcing FAQ" />
 
         <div className="mt-10">

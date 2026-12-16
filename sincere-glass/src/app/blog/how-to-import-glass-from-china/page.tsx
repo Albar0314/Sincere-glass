@@ -393,6 +393,21 @@ export default function Page() {
           </div>
         </div>
 
+        {/* SG-ART42-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Related Curved Pricing Guide
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">Importing Curved Glass? Watch the 20' GP Fill Penalty</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            Curved plywood crates reduce 20-foot container payload from ~19 MT down to 9-13 MT and add per-radius setup fees. Check full FOB and landed numbers in our 
+            <Link href="/blog/curved-glass-cost" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              Curved Glass Cost & Export Shipping Guide
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={article.relatedProductSlugs || []} />

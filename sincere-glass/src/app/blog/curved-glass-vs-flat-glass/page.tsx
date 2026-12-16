@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from 'next';
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import VideoSchema from "@/components/VideoSchema";
@@ -578,6 +579,21 @@ export default function Page() {
             <VideoSchema videoId="_e_i5xgG_8g" name="Curved insulated glass secondary silicone edge sealing" description="Pneumatic secondary structural silicone edge sealing on curved tempered insulated glass units at the Sincere Glass Wuhan production floor." uploadDate="2026-12-01" duration="PT28S" />
           </div>
         </div>
+        {/* SG-ART42-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Related Curved Pricing Guide
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">Need Exact 2026 Curved Glass Pricing & Container Freight Math?</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            Compare monolithic curved tempered, curved laminated, and hot-bent mold fees alongside real 20-foot container fill loss and landed rates in our 
+            <Link href="/blog/curved-glass-cost" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              Curved Glass Cost Breakdown (FOB Wuhan & Landed)
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ items={faqItems} />
 
         <RelatedProductsCards
