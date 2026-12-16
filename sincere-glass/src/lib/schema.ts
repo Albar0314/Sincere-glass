@@ -115,6 +115,7 @@ export function getOrganizationSchema() {
       "https://www.youtube.com/@XinchenGlass",
       "https://www.facebook.com/people/SincereGlass/61594988708395/",
       "https://www.linkedin.com/in/%E5%9F%8E-%E6%9D%8E-3136a7441/",
+      "https://www.crunchbase.com/organization/wuhan-sincere-glss-co-ltd",
     ],
     knowsAbout: [
       {
