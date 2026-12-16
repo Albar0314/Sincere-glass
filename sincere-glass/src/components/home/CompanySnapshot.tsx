@@ -1,3 +1,4 @@
+import Link from "next/link";
 import FactoryBrollLoop from '@/components/FactoryBrollLoop';
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import VideoSchema from "@/components/VideoSchema";
@@ -28,13 +29,26 @@ export default function CompanySnapshot() {
             <div className="text-xs md:text-sm text-[#F2F0ED]/80">m² facility</div>
           </div>
           <div>
-            <div className="text-3xl md:text-5xl font-bold text-[#DAA745] mb-1">3×15</div>
+            <div className="text-3xl md:text-5xl font-bold text-[#DAA745] mb-1">3.3&times;15</div>
             <div className="text-xs md:text-sm text-[#F2F0ED]/80">m jumbo capability</div>
           </div>
           <div>
             <div className="text-3xl md:text-5xl font-bold text-[#DAA745] mb-1">15+</div>
             <div className="text-xs md:text-sm text-[#F2F0ED]/80">years in production</div>
           </div>
+        </div>
+                {/* SG-EEAT-ENTITY-V1: Homepage verified entity & disambiguation strip */}
+        <div className="mt-8 rounded-xl border border-white/10 bg-[#0F1115]/80 px-5 py-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div className="text-xs text-[#C5CCD6] leading-relaxed">
+            <span className="font-semibold text-[#DAA745]">Verified Chinese Manufacturer:</span>{" "}
+            Wuhan Xincheng Glass Co., Ltd. &amp; Hubei Xinzhicheng Glass Co., Ltd. (Wuhan &amp; Honghu, Hubei, China) &middot; China 3C Certified &middot; MTC &amp; SGS / Intertek / TUV Inspection Supported.
+          </div>
+          <Link
+            href="/about#entity-dossier"
+            className="shrink-0 text-xs font-semibold text-[#DAA745] hover:underline"
+          >
+            Factory Audit Dossier &rarr;
+          </Link>
         </div>
         {/* SG-FACTORY-VIDEOS-202612 */}
         <div className="mt-10 max-w-2xl">

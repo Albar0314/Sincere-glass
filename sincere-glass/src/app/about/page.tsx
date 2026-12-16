@@ -10,10 +10,10 @@ import Certifications from "@/components/about/Certifications";
 import AboutCTA from "@/components/about/AboutCTA";
 import { makeAlternates } from "@/lib/i18n";
 import FactoryBrollLoop from "@/components/FactoryBrollLoop";
-import { RawMaterialSection, GlobalShippingTrustStrip } from "@/components/about/FactoryTrustSections";
+import { RawMaterialSection, GlobalShippingTrustStrip, FactoryEntityDossier } from "@/components/about/FactoryTrustSections";
 export const metadata: Metadata = {
   title: "About Us",
-  description: "Founded in 2005, Sincere Glass operates two modern factories in Hubei, China. 20,000㎡ total area, 120+ employees, 3C certified. Learn about our story, leadership, and capabilities.",
+  description: "Founded in 2005 in Wuhan, China, Sincere Glass (Wuhan Xincheng Glass Co., Ltd.) operates two architectural glass factories totaling 20,000 m\u00b2 with 3.3m x 15m jumbo capacity, 120+ staff, and China 3C certification.",
   openGraph: {
     title: "About Sincere Glass — Two Factories, One Mission",
     description: "From a single workshop in Wuhan to two modern factories across Hubei. 15+ years of architectural glass manufacturing excellence.",
@@ -22,14 +22,71 @@ export const metadata: Metadata = {
   alternates: makeAlternates("/about")
 };
 
+// SG-EEAT-ENTITY-V1: Connected AboutPage + Person entity graph (@id linked to #organization and blog authors)
 const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "AboutPage",
-  "@id": "https://sincereglass.com/about#webpage",
-  url: "https://sincereglass.com/about",
-  name: "About Sincere Glass",
-  isPartOf: { "@id": "https://sincereglass.com/#website" },
-  about: { "@id": "https://sincereglass.com/#organization" }
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://sincereglass.com/about#webpage",
+      url: "https://sincereglass.com/about",
+      name: "About Sincere Glass (Wuhan Xincheng Glass Co., Ltd.)",
+      description:
+        "Corporate profile, dual-factory production lines (20,000 m\u00b2, up to 3.3m x 15m), leadership, and quality assurance governance of Sincere Glass in Wuhan and Honghu, Hubei, China.",
+      isPartOf: { "@id": "https://sincereglass.com/#website" },
+      about: { "@id": "https://sincereglass.com/#organization" },
+      mainEntity: { "@id": "https://sincereglass.com/#organization" },
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sincereglass.com/about#lichuanren",
+      name: "Li Chuanren",
+      alternateName: "\u674e\u4f20\u4ec1",
+      jobTitle: "Chairman & Founder",
+      url: "https://sincereglass.com/about#lichuanren",
+      worksFor: { "@id": "https://sincereglass.com/#organization" },
+      knowsAbout: [
+        "Architectural Glass Manufacturing",
+        "Glass Tempering Operations",
+        "Factory Quality Systems",
+      ],
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sincereglass.com/about#licheng",
+      name: "Li Cheng",
+      jobTitle: "Chief Executive Officer",
+      url: "https://sincereglass.com/about#licheng",
+      sameAs: ["https://www.linkedin.com/in/%E5%9F%8E-%E6%9D%8E-3136a7441/"],
+      worksFor: { "@id": "https://sincereglass.com/#organization" },
+      knowsAbout: [
+        "Architectural Glass Specification",
+        "Tempered Glass",
+        "Insulated Glass Units (IGU)",
+        "Laminated Glass",
+        "Low Iron Glass",
+        "Ceramic Frit Glass",
+        "Glass Export Logistics",
+      ],
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sincereglass.com/about#albar",
+      name: "Albar",
+      jobTitle: "Technical Lead",
+      url: "https://sincereglass.com/about#albar",
+      worksFor: { "@id": "https://sincereglass.com/#organization" },
+      knowsAbout: [
+        "ASTM C1048",
+        "ASTM E1300",
+        "EN 12150",
+        "EN 1279",
+        "EN 14449",
+        "GB 15763",
+        "Curtain Wall Glazing Engineering",
+      ],
+    },
+  ],
 };
 
 export default function AboutPage() {
@@ -98,6 +155,7 @@ export default function AboutPage() {
         <DualFactories />
         <Leadership />
         <Certifications />
+        <FactoryEntityDossier />
         <GlobalShippingTrustStrip />
         <AboutCTA />
       </main>

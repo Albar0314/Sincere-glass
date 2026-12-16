@@ -126,11 +126,33 @@ export function articleJsonLd(article: BlogArticle, faqItems?: { q: string; a: s
       inLanguage: 'en',
       mainEntityOfPage: { '@id': url },
       isPartOf: { '@id': `${SITE}/#website` },
+      // SG-EEAT-ENTITY-V1: Link article author & technical reviewer to /about Person @id graph
       author: {
         '@type': 'Person',
+        ...(article.author.name.toLowerCase().includes('li cheng')
+          ? { '@id': `${SITE}/about#licheng` }
+          : {}),
         name: article.author.name,
-        url: article.author.url,
+        ...(article.author.title ? { jobTitle: article.author.title } : {}),
+        url: article.author.name.toLowerCase().includes('li cheng')
+          ? `${SITE}/about#licheng`
+          : article.author.url,
+        worksFor: { '@id': `${SITE}/#organization` },
       },
+      ...(article.reviewedBy
+        ? {
+            editor: {
+              '@type': 'Person',
+              ...(article.reviewedBy.name.toLowerCase().includes('albar')
+                ? { '@id': `${SITE}/about#albar` }
+                : {}),
+              name: article.reviewedBy.name,
+              ...(article.reviewedBy.title ? { jobTitle: article.reviewedBy.title } : {}),
+              url: `${SITE}/about#albar`,
+              worksFor: { '@id': `${SITE}/#organization` },
+            },
+          }
+        : {}),
       publisher: { '@id': `${SITE}/#organization` },
       about: aboutEntities,
       ...(mentionEntities.length > 0 ? { mentions: mentionEntities } : {}),

@@ -17,6 +17,7 @@
 // ============================================================
 
 import Image from "next/image";
+import Link from "next/link";
 
 // ---------- SECTION 1 ----------
 export function RawMaterialSection() {
@@ -34,7 +35,7 @@ export function RawMaterialSection() {
     {
       src: "/images/about/raw-stock-3.png",
       alt: "Full-size architectural float glass panels in Sincere Glass raw material warehouse",
-      caption: "Jumbo panels for 3 m × 15 m tempering and lamination orders",
+      caption: "Jumbo panels for 3.3 m × 15 m tempering and lamination orders",
     },
   ];
 
@@ -51,7 +52,7 @@ export function RawMaterialSection() {
           <p className="text-[#8B95A5] max-w-2xl mx-auto leading-relaxed">
             We carry continuous raw-glass inventory across common thicknesses so most orders
             enter cutting within 48 hours of confirmation — no three-week wait on mill allocation.
-            Full-size jumbo stock stays on-hand for 3 m × 15 m tempering and lamination work.
+            Full-size jumbo stock stays on-hand for 3.3 m × 15 m tempering and lamination work.
           </p>
         </div>
 
@@ -138,6 +139,139 @@ export function GlobalShippingTrustStrip() {
                   In-transit breakage
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ---------- SECTION 3 (SG-EEAT-ENTITY-V1) ----------
+export function FactoryEntityDossier() {
+  const equipmentLedger = [
+    { line: "Intelligent CNC Cutting Lines", count: "4 lines", detail: "Automated optimization for clear, Low-E, and ultra-clear low-iron float sheets" },
+    { line: "Automated Edge-Grinding Lines", count: "4 lines", detail: "Flat-polished, pencil, and seamed edge profiles prior to tempering or lamination" },
+    { line: "Convection Tempering Furnaces", count: "2 furnaces", detail: "Flat and curved tempering up to 3.3 m x 15 m jumbo panels (min radius R500 mm)" },
+    { line: "High-Pressure Laminating Autoclaves", count: "2 autoclaves", detail: "PVB and SGP dry-lamination including one 3.3 m x 15 m jumbo autoclave" },
+    { line: "Insulated Glass (IGU) Assembly Lines", count: "2 lines", detail: "Dual-seal (PIB + structural silicone) including ultra-large automated online argon fill" },
+    { line: "Ceramic Frit / Enameled Glass Line", count: "In-house", detail: "Silk-screen and roller-coat ceramic frit vitrified permanently at 650-680 deg C" },
+    { line: "Centralized Warehousing System", count: "1 system", detail: "Dry raw-float racking plus heavy-duty steel A-frame finished-goods staging" },
+  ];
+
+  const complianceItems = [
+    {
+      title: "China 3C (CCC) Mandatory Certification",
+      detail: "Tempered and laminated safety glass produced under GB 15763.2 and GB 15763.3 factory quality systems.",
+    },
+    {
+      title: "Float Mill MTC & Batch Traceability",
+      detail: "Original raw float Material Test Certificates (MTC) plus batch stress, fragmentation, and dimensional QC logs.",
+    },
+    {
+      title: "Third-Party Witness Testing & Inspection",
+      detail: "We support buyer-appointed pre-shipment audits and accredited lab testing via CNAS, SGS, Intertek, and TUV.",
+    },
+    {
+      title: "Export & Regional Clearance Docs",
+      detail: "Full commercial invoice, packing list, FOB / CIF Shanghai & Ningbo booking, ASEAN FORM E, and Middle East SABER / SASO coordination.",
+    },
+  ];
+
+  return (
+    <section id="entity-dossier" className="py-20 bg-[#1C1F26] border-t border-[#3A4250]/40">
+      <div className="max-w-6xl mx-auto px-6">
+        <div className="max-w-3xl mb-12">
+          <p className="text-xs text-[#DAA745] font-semibold uppercase tracking-wider mb-3">
+            Verified Factory Entity &amp; Audit Dossier
+          </p>
+          <h2 className="text-3xl md:text-4xl font-bold text-[#F2F0ED] mb-4">
+            Real Chinese Manufacturing Entity, Auditable Before Your First PO
+          </h2>
+          <p className="text-[#8B95A5] leading-relaxed">
+            Sincere Glass is the international brand of <strong className="text-[#F2F0ED]">Wuhan Xincheng Glass Co., Ltd.</strong> and{" "}
+            <strong className="text-[#F2F0ED]">Hubei Xinzhicheng Glass Co., Ltd.</strong>, headquartered in Wuhan, Hubei Province, China
+            (distinct from unrelated namesake glass businesses in Southeast Asia). Buyers can audit our legal registration,
+            production lines, and batch QC records directly or via live factory video walk-through.
+          </p>
+        </div>
+
+        {/* Corporate Identity Strip */}
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-12">
+          <div className="rounded-xl border border-[#3A4250]/50 bg-[#0F1115] p-5">
+            <div className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold">Primary Legal Entity</div>
+            <div className="mt-2 text-sm font-bold text-[#F2F0ED]">Wuhan Xincheng Glass Co., Ltd.</div>
+            <div className="mt-1 text-xs text-[#8B95A5]">Hannan District, Wuhan, Hubei, China</div>
+          </div>
+          <div className="rounded-xl border border-[#3A4250]/50 bg-[#0F1115] p-5">
+            <div className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold">Jumbo Processing Entity</div>
+            <div className="mt-2 text-sm font-bold text-[#F2F0ED]">Hubei Xinzhicheng Glass Co., Ltd.</div>
+            <div className="mt-1 text-xs text-[#8B95A5]">Xintan Town Industrial Park, Honghu, Hubei</div>
+          </div>
+          <div className="rounded-xl border border-[#3A4250]/50 bg-[#0F1115] p-5">
+            <div className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold">Operating History &amp; Scale</div>
+            <div className="mt-2 text-sm font-bold text-[#F2F0ED]">Est. 2005 &middot; 20,000 m&sup2;</div>
+            <div className="mt-1 text-xs text-[#8B95A5]">120+ staff, 10 technical engineers, 3.3 m &times; 15 m max</div>
+          </div>
+          <div className="rounded-xl border border-[#3A4250]/50 bg-[#0F1115] p-5">
+            <div className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold">Direct Factory Verification</div>
+            <div className="mt-2 text-sm font-bold text-[#F2F0ED]">inquiry@sincereglass.com</div>
+            <div className="mt-1 text-xs text-[#8B95A5]">On-site audit, live floor video &amp; sample dispatch</div>
+          </div>
+        </div>
+
+        {/* Two-column Equipment Audit Ledger + Compliance Wall */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div className="lg:col-span-7 rounded-xl border border-[#3A4250]/50 bg-[#0F1115] p-6">
+            <div className="flex items-center justify-between gap-4 mb-4">
+              <h3 className="text-lg font-bold text-[#F2F0ED]">In-House Production Line Ledger</h3>
+              <Link href="/equipment" className="text-xs font-semibold text-[#DAA745] hover:underline">
+                Full Equipment Tour &rarr;
+              </Link>
+            </div>
+            <div className="divide-y divide-[#3A4250]/40">
+              {equipmentLedger.map((item) => (
+                <div key={item.line} className="py-3 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-4">
+                  <div>
+                    <div className="text-sm font-semibold text-[#F2F0ED]">{item.line}</div>
+                    <div className="text-xs text-[#8B95A5] mt-0.5">{item.detail}</div>
+                  </div>
+                  <span className="shrink-0 text-xs font-bold text-[#DAA745] bg-[#DAA745]/10 px-2.5 py-1 rounded-md self-start">
+                    {item.count}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="lg:col-span-5 flex flex-col justify-between rounded-xl border border-[#3A4250]/50 bg-[#0F1115] p-6">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] mb-4">
+                Quality Control, Certifications &amp; Export Docs
+              </h3>
+              <div className="space-y-4">
+                {complianceItems.map((c) => (
+                  <div key={c.title} className="rounded-lg border border-[#3A4250]/40 bg-[#1C1F26]/70 p-4">
+                    <div className="text-sm font-semibold text-[#F2F0ED]">{c.title}</div>
+                    <p className="mt-1 text-xs text-[#8B95A5] leading-relaxed">{c.detail}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="mt-6 pt-4 border-t border-[#3A4250]/40 flex flex-wrap gap-3">
+              <Link
+                href="/tools"
+                className="inline-flex items-center rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors"
+              >
+                Test Specs in Free Calculators &rarr;
+              </Link>
+              <Link
+                href="/contact"
+                className="inline-flex items-center rounded-lg border border-[#3A4250] px-4 py-2 text-xs font-semibold text-[#F2F0ED] hover:border-[#DAA745] transition-colors"
+              >
+                Schedule Factory Audit / Samples
+              </Link>
             </div>
           </div>
         </div>
