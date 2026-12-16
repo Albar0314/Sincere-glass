@@ -377,6 +377,35 @@ export default function Page() {
       </ul>
 
       {/* ─────────────────────────────────────────────────────────── */}
+      {/* SG-QC-VIDEO-202612 */}
+      <div className="my-8 rounded-2xl border border-[#3A4250]/60 bg-[#1B222C] p-5 md:p-6">
+        <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">
+          What Real Pre-Shipment QC Looks Like (Wuhan, China)
+        </p>
+        <p className="text-sm text-[#F2F0ED] font-semibold mb-3">
+          Live Floor Inspection: Catching Edge Chips, Checking Caliper Tolerance &amp; CMA Reports
+        </p>
+        <div className="rounded-xl overflow-hidden border border-white/10">
+          <YouTubeEmbed
+            videoId="CyLI0Iascvo"
+            title="Real architectural glass quality inspection at Sincere Glass Wuhan factory"
+            aspectRatio="16/9"
+          />
+          <VideoSchema
+            videoId="CyLI0Iascvo"
+            name="In-House Architectural Glass Quality Inspection and Testing - Sincere Glass Wuhan"
+            description="Real factory QC workflow in Wuhan, China: gloved flashlight screening catching edge chips and scratches, furnace control checks, CMA lab test reports, and vernier caliper thickness verification."
+            uploadDate="2026-12-16"
+            duration="PT27S"
+          />
+        </div>
+        <p className="mt-3 text-xs text-[#8B95A5] leading-relaxed m-0">
+          Notice the inspector flagging an edge defect under raking light rather than showing only
+          staged showroom samples. When vetting any glass factory in China, ask to see rejected
+          panes, caliper checks on stacked orders, and batch test reports matching the factory&apos;s
+          legal name.
+        </p>
+      </div>
       <h2 id="risk-5-financial">Risk 5: Mid-order financial collapse</h2>
 
       <p>

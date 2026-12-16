@@ -4,6 +4,8 @@ import CertificationsClient from "@/components/certifications/CertificationsClie
 import manifest from "@/lib/test-reports-manifest.json";
 const WITC_REPORT_COUNT = ["tempered", "laminated", "insulated", "lowE"].reduce((n, k) => n + (((manifest as any)[k])?.length || 0), 0);
 import { makeAlternates } from "@/lib/i18n";
+import YouTubeEmbed from "@/components/YouTubeEmbed";
+import VideoSchema from "@/components/VideoSchema";
 
 export const metadata: Metadata = {
   title: "Certifications & Independent Test Reports",
@@ -91,6 +93,54 @@ export default function CertificationsPage() {
       </section>
 
       <CertificationsClient />
+
+      {/* SG-QC-VIDEO-202612 */}
+      <section className="py-16 md:py-20 bg-[#1C1F26] text-[#F2F0ED] border-t border-white/10">
+        <div className="max-w-5xl mx-auto px-6 md:px-12">
+          <div className="mb-8 max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-2">
+              Factory Floor QC Evidence (Wuhan, China)
+            </p>
+            <h2 className="text-2xl md:text-3xl font-serif font-bold text-[#F2F0ED] mb-3">
+              Watch Our In-House Inspection &amp; CMA Lab Documentation
+            </h2>
+            <p className="text-sm text-[#8B95A5] leading-relaxed">
+              Certificates only matter when backed by daily shop-floor discipline. Watch how our
+              Wuhan QC team screens finished panes under high-intensity light for edge chips and
+              scratches, verifies furnace settings, logs CMA-accredited test reports, and checks
+              thickness tolerances with vernier calipers prior to export packing.
+            </p>
+          </div>
+          <div className="rounded-xl overflow-hidden border border-white/10 shadow-xl">
+            <YouTubeEmbed
+              videoId="CyLI0Iascvo"
+              title="In-house architectural glass quality inspection and CMA testing at Sincere Glass Wuhan"
+              aspectRatio="16/9"
+            />
+            <VideoSchema
+              videoId="CyLI0Iascvo"
+              name="In-House Architectural Glass Quality Inspection and Testing - Sincere Glass Wuhan"
+              description="Shop-floor quality control at Sincere Glass in Wuhan, China: flashlight surface and edge-defect screening, furnace parameter monitoring, vernier caliper thickness verification, and CMA-accredited lab test reports."
+              uploadDate="2026-12-16"
+              duration="PT27S"
+            />
+          </div>
+          <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-[#8B95A5]">
+            <div className="rounded-lg border border-white/10 bg-white/5 p-3">
+              <strong className="text-[#F2F0ED] block mb-0.5">1. Defect Screening</strong>
+              Gloved flashlight check flagging edge chips, scratches &amp; visual inclusions.
+            </div>
+            <div className="rounded-lg border border-white/10 bg-white/5 p-3">
+              <strong className="text-[#F2F0ED] block mb-0.5">2. Dimensional Accuracy</strong>
+              Vernier caliper thickness checks &amp; tempering furnace parameter logging.
+            </div>
+            <div className="rounded-lg border border-white/10 bg-white/5 p-3">
+              <strong className="text-[#F2F0ED] block mb-0.5">3. Verified Reports</strong>
+              China 3C + Tier-1 MTC + CMA lab reports; SGS / Intertek / TUV on request.
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section className="py-20 bg-[#1C1F26] text-white">
         <div className="max-w-4xl mx-auto px-6 text-center">

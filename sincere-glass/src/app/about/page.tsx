@@ -155,6 +155,50 @@ export default function AboutPage() {
         <DualFactories />
         <Leadership />
         <Certifications />
+        {/* SG-QC-VIDEO-202612 */}
+        <section className="py-16 md:py-20 bg-[#1B222C] border-t border-white/10">
+          <div className="max-w-5xl mx-auto px-6 md:px-12">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-5">
+                <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-2">
+                  In-House Quality Control
+                </p>
+                <h2 className="font-display text-2xl md:text-3xl font-bold text-[#F2F0ED] mb-4">
+                  Batch QC, Caliper Verification &amp; CMA Lab Reports
+                </h2>
+                <p className="text-sm text-[#8B95A5] leading-relaxed mb-4">
+                  Every commercial batch produced at our Wuhan, China facility undergoes gloved
+                  high-intensity flashlight surface and edge-defect screening, furnace parameter
+                  monitoring, and vernier caliper thickness checks before export crating.
+                </p>
+                <ul className="space-y-2 text-xs text-[#F2F0ED]/85">
+                  <li>- Edge-chip &amp; scratch rejection under raking inspection light</li>
+                  <li>- Vernier caliper thickness &amp; dimensional tolerance verification</li>
+                  <li>- China 3C (CCC), CMA lab test reports &amp; optional SGS / Intertek / TUV inspection</li>
+                </ul>
+              </div>
+              <div className="lg:col-span-7">
+                <div className="rounded-xl overflow-hidden border border-white/10 shadow-lg">
+                  <YouTubeEmbed
+                    videoId="CyLI0Iascvo"
+                    title="In-house architectural glass quality inspection and testing at Sincere Glass Wuhan"
+                    aspectRatio="16/9"
+                  />
+                  <VideoSchema
+                    videoId="CyLI0Iascvo"
+                    name="In-House Architectural Glass Quality Inspection and Testing - Sincere Glass Wuhan"
+                    description="Inside our 20,000 m2 Wuhan, China factory: high-intensity flashlight surface and edge-defect screening, tempering furnace monitoring, vernier caliper thickness checks, and CMA-accredited lab test reports."
+                    uploadDate="2026-12-16"
+                    duration="PT27S"
+                  />
+                </div>
+                <p className="mt-2.5 text-xs text-[#8B95A5]">
+                  Real 27-second floor walk-through of surface defect screening, furnace QC, CMA reports, and caliper checks in Wuhan, China.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
         <FactoryEntityDossier />
         <GlobalShippingTrustStrip />
         <AboutCTA />
