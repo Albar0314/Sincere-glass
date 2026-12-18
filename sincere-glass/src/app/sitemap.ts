@@ -61,6 +61,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "enameled-glass",
     "low-e-glass",
     "curved-tempered-glass",
+    "low-iron-glass", // SG-TERMS-AND-SITEMAP-V1
   ];
 
   const entries: MetadataRoute.Sitemap = [];
@@ -101,6 +102,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // SG-PRIVACY-LINKS-V1: EN-only legal page (move to staticPaths once /es/privacy is synced)
   entries.push({
     url: SITE + "/privacy",
+    lastModified: now,
+    changeFrequency: "yearly",
+    priority: 0.3,
+  });
+
+
+  // SG-TERMS-AND-SITEMAP-V1: EN-only legal page (move to staticPaths once /es/terms is synced)
+  entries.push({
+    url: SITE + "/terms",
     lastModified: now,
     changeFrequency: "yearly",
     priority: 0.3,

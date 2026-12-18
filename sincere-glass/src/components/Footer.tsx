@@ -102,6 +102,11 @@ export default function Footer() {
           <NextLink href="/privacy" className="hover:text-white transition-colors">
             Privacy Policy
           </NextLink>
+          {/* SG-TERMS-AND-SITEMAP-V1 */}
+          <span className="hidden sm:inline text-white/20" aria-hidden="true">&middot;</span>
+          <NextLink href="/terms" className="hover:text-white transition-colors">
+            Terms of Sale
+          </NextLink>
         </div>
       </div>
     </footer>
