@@ -97,5 +97,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }
 
 
+
+  // SG-PRIVACY-LINKS-V1: EN-only legal page (move to staticPaths once /es/privacy is synced)
+  entries.push({
+    url: SITE + "/privacy",
+    lastModified: now,
+    changeFrequency: "yearly",
+    priority: 0.3,
+  });
+
   return entries;
 }

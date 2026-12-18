@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "@/components/LocalizedLink";
+import NextLink from "next/link";
 import Image from "next/image";
 import { useT } from "@/lib/useT";
 
@@ -94,8 +95,13 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-white/10 mt-12 pt-6 text-sm text-center text-white/40">
-          &copy; {new Date().getFullYear()} Sincere Glass. {t("footer.allRightsReserved")}
+        {/* SG-PRIVACY-LINKS-V1 */}
+        <div className="border-t border-white/10 mt-12 pt-6 text-sm text-center text-white/40 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4">
+          <span>&copy; {new Date().getFullYear()} Sincere Glass. {t("footer.allRightsReserved")}</span>
+          <span className="hidden sm:inline text-white/20" aria-hidden="true">&middot;</span>
+          <NextLink href="/privacy" className="hover:text-white transition-colors">
+            Privacy Policy
+          </NextLink>
         </div>
       </div>
     </footer>
