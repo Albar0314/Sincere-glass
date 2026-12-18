@@ -381,6 +381,15 @@ export default function Page() {
           <strong className="text-slate-900">Related Guide: </strong>
           Considering cylindrical or bent elevations instead of segmented flat panels? Explore minimum bend radii, optical tolerances, and cost trade-offs in our <Link href="/blog/curved-glass-vs-flat-glass" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">curved glass vs. flat glass design and cost comparison</Link>.
         </div>
+        {/* SG-ART43-RECIP-V1 */}
+        <div className="my-6 rounded-xl border border-[#3A4250]/50 bg-[#1C1F26] p-4 text-sm text-[#CBD5E1]">
+          <strong className="text-[#DAA745]">Related Low-E Coating Guide: </strong>
+          Specifying energy-efficient coated glass for hot-climate facades or monolithic retrofits? Compare coating chemistry in our{" "}
+          <Link href="/blog/hard-coat-vs-soft-coat-low-e-glass" className="text-[#DAA745] underline hover:text-[#F2F0ED]">
+            pyrolytic hard-coat vs. sputtered soft-coat Low-E glass guide
+          </Link>.
+        </div>
+
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={['tempered-glass', 'laminated-glass', 'insulated-glass', 'low-e-glass', 'enameled-glass']} />

@@ -366,6 +366,15 @@ export default function Page() {
             </div>
           </div>
 
+          {/* SG-ART43-RECIP-V1 */}
+          <div className="my-6 rounded-xl border border-[#3A4250]/50 bg-[#1C1F26] p-4 text-sm text-[#CBD5E1]">
+            <strong className="text-[#DAA745]">Related Low-E Coating Guide: </strong>
+            Choosing between pyrolytic tin-oxide and sputtered silver coatings to hit your target SHGC and U-value? See our{" "}
+            <Link href="/blog/hard-coat-vs-soft-coat-low-e-glass" className="text-[#DAA745] underline hover:text-[#F2F0ED]">
+              hard-coat vs. soft-coat Low-E glass comparison (solar control, edge deletion & FOB pricing)
+            </Link>.
+          </div>
+
           <FAQ items={faqItems} />
         </section>
 

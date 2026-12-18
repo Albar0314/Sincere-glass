@@ -499,6 +499,15 @@ export default function Page() {
             </div>
           </div>
 
+          {/* SG-ART43-RECIP-V1 */}
+          <div className="my-6 rounded-xl border border-[#3A4250]/50 bg-[#1C1F26] p-4 text-sm text-[#CBD5E1]">
+            <strong className="text-[#DAA745]">Related Low-E Coating Guide: </strong>
+            Before upgrading cavity count, verify whether Double-Silver or Triple-Silver coatings on Surface #2 solve your solar load in our{" "}
+            <Link href="/blog/hard-coat-vs-soft-coat-low-e-glass" className="text-[#DAA745] underline hover:text-[#F2F0ED]">
+              hard-coat vs. soft-coat Low-E coating selector and climate comparison
+            </Link>.
+          </div>
+
           <FAQ items={faqItems} />
         </section>
       </BlogArticleLayout>

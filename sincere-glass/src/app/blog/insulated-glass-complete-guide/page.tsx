@@ -341,6 +341,15 @@ export default function Page() {
           </div>
         </div>
 
+        {/* SG-ART43-RECIP-V1 */}
+        <div className="my-6 rounded-xl border border-[#3A4250]/50 bg-[#1C1F26] p-4 text-sm text-[#CBD5E1]">
+          <strong className="text-[#DAA745]">Related Low-E Coating Guide: </strong>
+          Need to select Single-Silver, Double-Silver, or Triple-Silver coatings inside your IGU cavity? Review our{" "}
+          <Link href="/blog/hard-coat-vs-soft-coat-low-e-glass" className="text-[#DAA745] underline hover:text-[#F2F0ED]">
+            hard-coat vs. soft-coat Low-E glass specification and edge-deletion guide
+          </Link>.
+        </div>
+
         <FAQ items={faqItems} title="Frequently Asked Questions" />
 
         <RelatedProductsCards slugs={["insulated-glass", "low-e-glass", "laminated-glass"]} heading="Products commonly specified as or with IGU construction" />
