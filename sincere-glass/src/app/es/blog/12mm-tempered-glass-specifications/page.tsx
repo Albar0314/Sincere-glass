@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
@@ -181,7 +182,7 @@ export default function Page() {
         <p>
           El vidrio templado monolítico de 12 mm tiene esencialmente el mismo comportamiento térmico y acústico que el vidrio recocido de 12 mm. El templado modifica el comportamiento estructural del vidrio, no sus propiedades de transferencia de calor ni de transmisión sonora. El valor U del vidrio monolítico de 12 mm es aproximadamente 5,6 W/m²·K (según EN 673), y el STC (Clase de Transmisión Sonora) de una hoja simple es de alrededor de 34 (según ensayo de laboratorio ASTM E90). Estas cifras solo mejoran de forma significativa cuando el vidrio de 12 mm se utiliza como componente en una{' '}
           <a href="/products/insulated-glass" className="text-[#DAA745] hover:underline">
-            unidad de vidrio aislante (UVA (Unidad de Vidrio Aislante))
+            unidad de vidrio insulado (DVH)
           </a>{' '}
           con un recubrimiento de vidrio de baja emisividad (Low-E) y relleno de argón, o cuando se lamina con una lámina intermedia de PVB (polivinil butiral) o PVB acústico en un{' '}
           <a href="/products/laminated-glass" className="text-[#DAA745] hover:underline">
@@ -190,7 +191,7 @@ export default function Page() {
           conjunto.
         </p>
         <p>
-          En proyectos donde el aislamiento térmico es determinante, el vidrio templado de 12 mm se especifica habitualmente como la hoja exterior o interior de una UVA (Unidad de Vidrio Aislante) en lugar de utilizarse en forma monolítica. Una UVA 12 + 12A + 6 con vidrio de baja emisividad (Low-E) en la superficie 2 puede llevar el valor U por debajo de 1,6 W/m²·K. Para aplicaciones de exigencia acústica, el vidrio templado de 10 mm laminado con 1,52 mm de PVB (polivinil butiral) acústico sobre vidrio templado de 12 mm alcanza un STC (Clase de Transmisión Sonora) de 42 a 45, que es el techo práctico sin recurrir al triple acristalamiento.
+          En proyectos donde el aislamiento térmico es relevante, el vidrio templado de 12mm suele especificarse como hoja exterior o interior de un DVH (Vidrio Insulado), en lugar de monolítico. Un DVH (Vidrio Insulado) 12 + 12A + 6 con Low-E en la cara 2 puede reducir el valor U por debajo de 1.6 W/m^2.K. Para aplicaciones de alta exigencia acústica, el vidrio templado laminado de 10mm con PVB (polivinil butiral) acústico de 1.52 mm sobre vidrio templado de 12mm alcanza un STC (Clase de Transmisión Sonora) de 42 a 45, que es el límite práctico sin recurrir a triple acristalamiento.
         </p>
 
         <h2 id="applications">Dónde se especifica el 12 mm</h2>
@@ -209,7 +210,7 @@ export default function Page() {
           <li><strong>Puertas de mampara de ducha y mamparas de baño de más de 2 m de altura</strong> — superando la especificación habitual de 10 mm para mamparas de ducha cuando la altura o la anchura exigen mayor rigidez.</li>
           <li><strong>Aletas de vidrio y acristalamiento estructural</strong> — como componente en configuraciones de aletas de vidrio laminado, donde laminados 12 + 12 o 12 + 15 soportan cargas de viento en aletas de muro cortina.</li>
           <li><strong>Paredes de exposición de hoja única de gran formato</strong> — nuestro formato de 3 x 15 m a 12 mm cubre tiendas insignia de lujo, salas de exposición de automóviles y vitrinas de museo en una sola hoja.</li>
-          <li><strong>Hoja exterior o interior de UVA (Unidad de Vidrio Aislante)</strong> — para proyectos en los que la hoja exterior soporta la carga de viento y la hoja interior es más delgada o laminada.</li>
+          <li><strong>Hoja exterior o interior del DVH (Vidrio Insulado)</strong> — para proyectos en los que la hoja exterior soporta la carga de viento y la hoja interior es más delgada o laminada.</li>
         </ul>
 
         <h2 id="processing">Cantos, taladros y recortes</h2>
@@ -317,6 +318,20 @@ export default function Page() {
         <p className="text-sm text-[#8B95A5] mt-6">
           Para una visión global de cómo esta decisión a nivel de producto encaja en una especificación completa de vidrio arquitectónico, consulte nuestra <a href="/blog/architectural-glass-specification-guide" className="text-[#DAA745] hover:underline">guía de especificación de vidrio arquitectónico</a>.
         </p>
+
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Herramienta de ingeniería interactiva</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Verifique el tamaño máximo de panel de vidrio templado de 12mm y la viabilidad de vidrio jumbo</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Compruebe el ancho, la altura, la condición de apoyo y la carga de viento exactos de su panel frente al área útil del horno de Wuhan de 3.3m x 15m antes de cerrar los planos de taller.</p>
+            </div>
+            <Link href="/tools/glass-max-panel-size-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Abrir calculadora de tamaño máximo de panel →
+            </Link>
+          </div>
+        </div>
 
         <FAQ items={faqItems} />
 

@@ -1,4 +1,5 @@
 import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
+import Link from "next/link";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
@@ -183,12 +184,8 @@ export default function Page() {
         </ul>
 
         <p>
-          Nuestro autoclave es una unidad de 3m × 15m con control de ciclo programable calibrado para
-          cada tipo de lámina intermedia (PVB (polivinil butiral), SGP (SentryGlas Plus), PVB acústico) y configuración de vidrio. Para la producción combinada de
-          vidrio laminado-UVA (Unidad de Vidrio Aislante), la hoja exterior de vidrio laminado sale de este autoclave y
-          se incorpora directamente a nuestra{' '}
-          <a href="/products/insulated-glass">línea de vidrio aislante</a> para su ensamblaje en
-          la UVA (Unidad de Vidrio Aislante) final.
+          Nuestro autoclave es una unidad de 3m × 15m con control de ciclo programable, calibrado para cada tipo de lámina intermedia (PVB (polivinil butiral), SGP (SentryGlas Plus), PVB (polivinil butiral) acústico) y para cada composición de vidrio. En la producción combinada de vidrio laminado y DVH (Vidrio Insulado), la hoja exterior de vidrio laminado sale de este autoclave y alimenta directamente nuestra{' '}
+          <a href="/products/insulated-glass">línea de vidrio insulado</a> para su ensamblaje en el DVH (Vidrio Insulado) final.
         </p>
 
         <h2 id="can-be-cut">Por Qué el Vidrio Laminado SÍ Puede Cortarse (A Diferencia del Templado)</h2>
@@ -250,7 +247,7 @@ export default function Page() {
           </li>
           <li>
             <strong>Aplicaciones con requisitos acústicos críticos (residencial frente a calle, hospitales, hoteles):</strong>{' '}
-            PVB (polivinil butiral) acústico de 0,76 mm. Incrementa el STC (Clase de Transmisión Sonora) en 2-3 puntos respecto al PVB estándar. Combínelo con una UVA (Unidad de Vidrio Aislante) para un rendimiento acústico máximo.
+            PVB (polivinil butiral) acústico de 0.76mm. Aumenta el STC (Clase de Transmisión Sonora) en 2-3 puntos respecto al PVB (polivinil butiral) estándar. Combínelo con DVH (Vidrio Insulado) para lograr el máximo rendimiento acústico.
           </li>
           <li>
             <strong>Inclusiones decorativas (tela, malla, flores secas):</strong>{' '}
@@ -268,7 +265,7 @@ export default function Page() {
           Consulte nuestra{' '}
           <a href="/products/laminated-glass">página de producto de vidrio laminado</a> para
           estructuras estándar y ficha técnica, o nuestra{' '}
-          <a href="/blog/insulated-glass-vs-laminated-glass">guía de selección entre vidrio aislante y vidrio laminado</a> para la decisión más amplia de "¿necesito realmente el laminado?".
+          <a href="/blog/insulated-glass-vs-laminated-glass">guía de selección: vidrio insulado vs. vidrio laminado</a> para la decisión más amplia de "¿necesito realmente el laminado?".
         </p>
 
         {/* Pillar back-link */}
@@ -280,6 +277,19 @@ export default function Page() {
             <a href="/blog/architectural-glass-types-guide">guía completa para compradores sobre tipos de vidrio arquitectónico</a>.
           </p>
         </TechNote>
+        {/* SG-ART38-RECIP-V1 */}
+        <div className="my-6 rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-sm text-slate-800">
+          <strong>Guía acústica relacionada:</strong> ¿Especifica acristalamiento para control de ruido? Descubra cómo se someten a autoclave las películas viscoelásticas de tres capas en nuestra 
+          <Link href="/blog/acoustic-laminated-glass-guide" className="font-semibold text-amber-900 underline hover:text-amber-700">
+            guía de STC (Clase de Transmisión Sonora) y OITC del vidrio laminado acústico
+          </Link>.
+        </div>
+
+
+        {/* SG-ART39-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/35 bg-[#3A4250]/15 p-5 text-sm text-[#F2F0ED]">
+          <strong>¿Listo para convertir las especificaciones de laminado en autoclave en un cuadro de acristalamiento del proyecto?</strong> Ingrese las dimensiones de sus paneles en nuestra <Link href="/blog/laminated-glass-thickness" className="font-semibold text-[#DAA745] underline">tabla de espesores de vidrio laminado y calculadora PVB (polivinil butiral) vs. EVA (etileno vinil acetato)</Link>.
+        </div>
 
         <FAQ items={buyerFaqItems} />
 
@@ -288,9 +298,9 @@ export default function Page() {
           <p>
             Consulte el tercer proceso de fabricación de nuestra serie de Guías Técnicas:{' '}
             <a href="/blog/how-is-insulated-glass-made">
-              cómo se fabrican las unidades de vidrio aislante (UVA)
+              cómo se fabrican las unidades de vidrio insulado (DVH)
             </a>{' '}
-            — muchos de nuestros clientes especifican unidades combinadas de vidrio laminado y UVA, que pasan tanto por el autoclave de laminado como por la línea de ensamblaje de UVA de forma secuencial.
+            — muchos de nuestros clientes especifican unidades combinadas de vidrio laminado y DVH (Vidrio Insulado), que pasan en secuencia tanto por el autoclave de laminado como por la línea de ensamblaje de DVH (Vidrio Insulado).
           </p>
         </TechNote>
 

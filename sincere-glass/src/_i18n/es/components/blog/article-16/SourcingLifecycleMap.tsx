@@ -32,7 +32,7 @@ const PHASES: Phase[] = [{
   shortLabel: "Shortlist",
   owner: "You (buyer)",
   timeWeeks: "1–3 weeks",
-  summary: "Elabore una lista corta de 4–8 fábricas chinas que fabriquen la línea de productos específica que necesita (no todas las fábricas de vidrio arquitectónico producen UVA (Unidad de Vidrio Aislante) de gran formato; no todas laminan con SGP (SentryGlas Plus)). Fuentes: Alibaba, Made-in-China, LinkedIn, ferias comerciales, referencias de clientes. El objetivo es una lista de candidatos plausibles; la verificación es la siguiente fase.",
+  summary: "Elabore una lista corta de 4–8 fábricas chinas que produzcan la línea de producto específica que necesita (no todas las fábricas de vidrio arquitectónico fabrican DVH (Vidrio Insulado) jumbo; no todas laminan con SGP (SentryGlas Plus)). Fuentes: Alibaba, Made-in-China, LinkedIn, ferias comerciales, referencias de clientes. El objetivo es una lista de candidatos plausibles; su evaluación es la siguiente fase.",
   keyRisks: ["Trading company presenting as factory (common on Alibaba)", "Factory capability mismatch — they take the order and sub-contract it", "English-only marketing site with no verifiable Chinese registration"],
   deepDiveSlug: null,
   deepDiveLabel: null

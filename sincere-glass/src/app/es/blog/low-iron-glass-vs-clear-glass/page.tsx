@@ -81,12 +81,12 @@ export default function Page() {
       __html: JSON.stringify(s)
     }} />)}
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["El vidrio flotado transparente no es realmente incoloro. El vidrio sodo-cálcico estándar contiene aproximadamente un 0,10% de óxido de hierro (Fe2O3), que absorbe las longitudes de onda rojas y produce el característico canto verdoso visible en cualquier hoja de mayor espesor.", "El vidrio extraclaro reduce el Fe2O3 a menos del 0,015%. El resultado es un sustrato casi incoloro con un 91% de VLT (Transmitancia de Luz Visible) (frente al 83-89% del vidrio transparente estándar) y un IRC (Índice de Reproducción Cromática) cercano a 99 (frente a 95-97 del estándar).", "La prima de precio se sitúa entre el 15 y el 40% a nivel de sustrato bruto y crece en términos absolutos con el espesor y la cantidad. Para vidrio templado de 10mm en paneles de tamaño medio y 50 unidades, suele estar en el rango de 8 a 15 USD por m².", "El vidrio extraclaro es la especificación correcta para vitrinas de exposición, acuarios, marcos para obra de arte, comercio de alto nivel, expositores de joyería y cualquier composición de vidrio laminado o UVA (Unidad de Vidrio Aislante) con un espesor total superior a aproximadamente 15mm.", "Para la mayoría de las aplicaciones de muro cortina, vidrio spandrel con pintura posterior, tabiques interiores y usos sin requisitos de seguridad, donde el vidrio se ve de frente y no por el canto, el vidrio flotado transparente estándar es la elección más adecuada."]} />
+        <TLDRBox takeaways={["El vidrio flotado transparente no es realmente incoloro. El vidrio sodo-cálcico estándar contiene aproximadamente un 0,10% de óxido de hierro (Fe2O3), que absorbe las longitudes de onda rojas y produce el característico canto verdoso visible en cualquier hoja de mayor espesor.", "El vidrio extraclaro reduce el Fe2O3 a menos del 0,015%. El resultado es un sustrato casi incoloro con un 91% de VLT (Transmitancia de Luz Visible) (frente al 83-89% del vidrio transparente estándar) y un IRC (Índice de Reproducción Cromática) cercano a 99 (frente a 95-97 del estándar).", "La prima de precio se sitúa entre el 15 y el 40% a nivel de sustrato bruto y crece en términos absolutos con el espesor y la cantidad. Para vidrio templado de 10mm en paneles de tamaño medio y 50 unidades, suele estar en el rango de 8 a 15 USD por m².", "El vidrio extraclaro es la especificación correcta para vitrinas de showroom, acuarios, marcos de arte, comercio minorista de alta gama, joyerías y cualquier composición de vidrio laminado o DVH (Vidrio Insulado) de más de aproximadamente 15 mm de espesor.", "Para la mayoría de las aplicaciones de muro cortina, vidrio spandrel con pintura posterior, tabiques interiores y usos sin requisitos de seguridad, donde el vidrio se ve de frente y no por el canto, el vidrio flotado transparente estándar es la elección más adecuada."]} />
 
         <h2 id="verdict">El Veredicto en 15 Segundos</h2>
         <p>
           <strong>Si el canto del vidrio queda a la vista, o si la fidelidad cromática a través del vidrio es importante, especifique vidrio extraclaro.</strong>
-          En caso contrario, el vidrio flotado transparente es la elección correcta. La diferencia de precio oscila entre el 15 y el 40 %, impulsada casi en su totalidad por el coste de la materia prima. Los procesos adicionales (templado, laminado, ensamblaje de UVA (Unidad de Vidrio Aislante)) son idénticos para ambos.
+          De lo contrario, el vidrio transparente es la opción más sensata. El sobrecosto oscila entre el 15 y el 40%, determinado casi por completo por el costo del sustrato en bruto. Los costos adicionales de procesamiento (templado, laminado, ensamblaje de DVH (Vidrio Insulado)) son los mismos en ambos casos.
         </p>
         <p>
           El vidrio extraclaro importa principalmente en dos situaciones: cuando el observador ve el canto (vitrinas, barandillas de vidrio, acuarios, vidrio de suelo), y cuando el espesor del vidrio es suficiente para que el mayor recorrido de la luz lo tiña de un verde apreciable (cualquier hoja monolítica por encima de aproximadamente 10 mm, o cualquier composición laminada por encima de 12 mm).
@@ -119,10 +119,10 @@ export default function Page() {
 
         <h2 id="transmittance">Transmisión Luminosa: La Diferencia Entre el 91% y el 83%</h2>
         <p>
-          La transmitancia de luz visible (VLT (Transmitancia de Luz Visible)) es la especificación más citada en la comercialización del vidrio extraclaro. A 6 mm, el vidrio flotado transparente estándar ronda el 89 % y el vidrio extraclaro el 91 %. Esa diferencia de 2 puntos parece pequeña hasta que se añade espesor o una lámina intermedia. En una hoja monolítica de 10 mm, la diferencia se amplía a aproximadamente 4 puntos. En una composición laminada 6-1,52-6 con PVB (polivinil butiral) (12,5 mm en total), es de 5 puntos. En una UVA (Unidad de Vidrio Aislante) con vidrio de baja emisividad (Low-E) de capa blanda en la superficie 2, el recubrimiento Low-E domina y la diferencia se reduce de nuevo a unos 4 puntos.
+          La Transmitancia de Luz Visible (VLT) es la especificación más citada en el marketing del vidrio extraclaro. A 6 mm, el vidrio flotado transparente estándar ronda el 89% y el vidrio extraclaro el 91%. Esa diferencia de 2 puntos parece pequeña hasta que se suma espesor o una lámina intermedia. En una hoja monolítica de 10 mm, la diferencia aumenta a aproximadamente 4 puntos. En una composición laminada con PVB (polivinil butiral) 6-1.52-6 (12.5 mm en total) es de 5 puntos. En un DVH (Vidrio Insulado) con capa blanda Low-E en la cara 2, domina el recubrimiento Low-E y la diferencia vuelve a reducirse a unos 4 puntos.
         </p>
         <p>
-          El comparador a continuación recorre tres composiciones representativas. Observe cómo el IRC (Índice de Reproducción Cromática) sigue el mismo patrón: el vidrio extraclaro mantiene un IRC cercano a 99 en todas las composiciones, razón por la cual los comercios de alto nivel y los museos lo especifican. En UVA (Unidad de Vidrio Aislante) de muro cortina con vidrio de baja emisividad (Low-E), la diferencia de IRC se reduce, pero sigue siendo perceptible para los diseñadores de iluminación interior que trabajan con colores críticos.
+          El comparador siguiente analiza tres construcciones representativas. Observe cómo el Índice de Reproducción Cromática (IRC) sigue el mismo patrón: el vidrio extraclaro mantiene un IRC cercano a 99 en todas las construcciones, razón por la cual los comercios de alta gama y los museos lo especifican. En DVH (Vidrio Insulado) con Low-E de grado muro cortina, la diferencia de IRC se reduce, pero sigue siendo perceptible para los diseñadores de iluminación de interiores con exigencias cromáticas.
         </p>
 
         <LightTransmittanceComparator />
@@ -134,7 +134,7 @@ export default function Page() {
             <strong>Vidrio con canto visible.</strong> Vitrinas, expositores, marcos para museos, mostradores de joyería, vidrio spandrel pintado por detrás utilizado con el canto al frente, vidrio de suelo, paneles de observación para acuarios. Cualquier aplicación donde el espectador ve el espesor del vidrio, no solo su cara.
           </li>
           <li>
-            <strong>Composiciones gruesas de vidrio laminado o UVA (Unidad de Vidrio Aislante).</strong> Cualquier laminado con espesor total superior a 15 mm, cualquier UVA (Unidad de Vidrio Aislante) con espesor total superior a 32 mm. El espesor compuesto de dos o tres hojas más las láminas intermedias amplifica el sesgo verdoso del vidrio transparente estándar.
+            <strong>Composiciones gruesas de vidrio laminado o DVH (Vidrio Insulado).</strong> Cualquier vidrio laminado de más de 15 mm en total y cualquier DVH (Vidrio Insulado) de más de 32 mm en total. El espesor acumulado a través de dos o tres hojas más las láminas intermedias amplifica la tonalidad verdosa del vidrio transparente.
           </li>
           <li>
             <strong>Expositores con requisitos críticos de color.</strong> Comercio minorista de lujo (bolsos, cosmética, relojería), galerías de arte, salas de exposición de automóviles de alta gama, alimentación premium (panaderías, pastelerías, carnicerías). Un IRC (Índice de Reproducción Cromática) inferior a 97 altera la percepción del color de los productos.
@@ -155,7 +155,7 @@ export default function Page() {
             <strong>Vidrio spandrel con recubrimiento posterior opaco.</strong> El espectador nunca ve a través del vidrio. El vidrio extraclaro es dinero malgastado.
           </li>
           <li>
-            <strong>Muro cortina comercial estándar con UVA (Unidad de Vidrio Aislante) de vidrio de baja emisividad (Low-E).</strong> En hojas de 6 u 8 mm con recubrimiento de baja emisividad (Low-E), el recubrimiento domina el comportamiento óptico y la diferencia debida al contenido en hierro apenas es perceptible desde la acera.
+            <strong>Muro cortina comercial estándar con DVH (Vidrio Insulado) y Low-E.</strong> En hojas de 6 u 8 mm con recubrimiento de baja emisividad (Low-E), el recubrimiento domina el comportamiento óptico y la diferencia debida al contenido en hierro apenas es perceptible desde la acera.
           </li>
           <li>
             <strong>Vidrio lacado por detrás para salpicaderos de cocina o baño.</strong> La pintura se lee a través de la cara del vidrio; el color del canto asociado al hierro no es visible salvo que el instalador biselee el canto expuesto.
@@ -170,7 +170,7 @@ export default function Page() {
 
         <h2 id="cost">El Coste Diferencial Real: No Solo el Material</h2>
         <p>
-          La prima del vidrio extraclaro en el substrato bruto es de aproximadamente un 30 a un 50 % para un espesor dado. En un panel terminado, esa prima se reduce porque los costes de procesado (templado, laminado, ensamblaje de UVA (Unidad de Vidrio Aislante), pulido de bordes, perforado y entallas) son iguales para ambos substratos. Una forma rápida de entenderlo: cuanto mayor sea el espesor del vidrio y más sencillo el procesado, más se acercará la prima del panel terminado a la del substrato bruto. Cuanto menor sea el espesor y más intensivo el procesado, más se diluirá la prima por los costes de proceso compartidos.
+          El sobrecosto del vidrio extraclaro en el sustrato en bruto es de aproximadamente 30 a 50% para un espesor dado. En un panel terminado, el sobrecosto se reduce porque los costos adicionales de procesamiento (templado, laminado, ensamblaje de DVH (Vidrio Insulado), pulido de bordes, perforados y muescas) son iguales para ambos sustratos. Una forma rápida de verlo: cuanto más grueso es el vidrio y más simple el procesamiento, más se mantiene el sobrecosto del panel terminado cerca del sobrecosto del sustrato en bruto. Cuanto más delgado es el vidrio y más intenso el procesamiento, más se diluye el sobrecosto por los costos de proceso compartidos.
         </p>
         <p>
           Utilice la calculadora a continuación con el tamaño real de su panel, la cantidad, el espesor y el procesado para ver la diferencia en su proyecto. Las cifras son referencias FOB Wuhan para pedidos de Sincere Glass a finales de 2026; variarán con otros proveedores y otras condiciones de envío, pero las proporciones son estructurales.
@@ -180,7 +180,7 @@ export default function Page() {
 
         <CostDisclaimer variant="default" />
 
-        <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="Comparación global de códigos de construcción para vidrio arquitectónico" description="Descargue nuestra guía de referencia de 11 páginas con los requisitos normativos de IBC/ASTM (EE. UU.), EN (UE), GB (China) y AS (Australia) para aplicaciones de vidrio templado, vidrio laminado, vidrio aislante y vidrio de baja emisividad (Low-E)." />
+        <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="Comparación global de códigos de construcción para vidrio arquitectónico" description="Descargue nuestra guía de referencia de 11 páginas sobre los requisitos de los códigos IBC (Código Internacional de Construcción)/ASTM de EE. UU., EN de la UE, GB de China y AS de Australia para aplicaciones de vidrio templado, vidrio laminado, vidrio insulado y vidrio de baja emisividad (Low-E)." />
 
         <h2 id="procurement">Realidad de la Compra: MOQ, Plazo de Entrega y Niveles de Marca</h2>
         <p>

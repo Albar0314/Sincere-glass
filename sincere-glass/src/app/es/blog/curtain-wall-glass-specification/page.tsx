@@ -71,7 +71,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["El vidrio de muro cortina debe satisfacer 4 objetivos simultáneos: seguridad, rendimiento térmico, capacidad ante cargas de viento y, cada vez más, rendimiento acústico.", "La especificación base actual es una UVA (Unidad de Vidrio Aislante) de vidrio templado con baja emisividad (Low-E) (6+12A+6 Low-E) a ~55-68 USD/m². Las fachadas premium utilizan UVA laminadas a ~95-120 USD/m²; las zonas de huracanes emplean laminado con SGP (SentryGlas Plus) a ~140-180 USD/m².", "Las normativas de las cuatro grandes regiones (IBC (Código Internacional de Construcción), EN, GB, AS) convergen en las mismas categorías de requisitos — vidrio de seguridad en todas las posiciones, vidrio laminado en posición cenital, vidrio de baja emisividad (Low-E) en climas fríos y cálidos — aunque los umbrales específicos varían.", "Para edificios en altura (10+ plantas), el vidrio templado sometido a HST (ensayo Heat Soak) debe ser obligatorio en su especificación. El coste adicional de ~8-12 USD/m² mitiga el mayor riesgo de responsabilidad en el muro cortina de vidrio templado (rotura espontánea por sulfuro de níquel (NiS)).", "Error frecuente en adquisiciones: contratar con proveedores que subcontratan la producción. En el caso del vidrio laminado en UVA especialmente, exija producción de fuente única — la manipulación entre fábricas introduce riesgos de daño y disputas de calidad."]} />
+        <TLDRBox takeaways={["El vidrio de muro cortina debe satisfacer 4 objetivos simultáneos: seguridad, rendimiento térmico, capacidad ante cargas de viento y, cada vez más, rendimiento acústico.", "La especificación base actual es un DVH (Vidrio Insulado) templado con Low-E (6+12A+6 Low-E) a ~$55-68/m². Las fachadas premium utilizan DVH (Vidrio Insulado) laminado a ~$95-120/m²; las zonas de huracanes utilizan vidrio laminado con SGP (SentryGlas Plus) a ~$140-180/m².", "Las normativas de las cuatro grandes regiones (IBC (Código Internacional de Construcción), EN, GB, AS) convergen en las mismas categorías de requisitos — vidrio de seguridad en todas las posiciones, vidrio laminado en posición cenital, vidrio de baja emisividad (Low-E) en climas fríos y cálidos — aunque los umbrales específicos varían.", "Para edificios en altura (10+ plantas), el vidrio templado sometido a HST (ensayo Heat Soak) debe ser obligatorio en su especificación. El coste adicional de ~8-12 USD/m² mitiga el mayor riesgo de responsabilidad en el muro cortina de vidrio templado (rotura espontánea por sulfuro de níquel (NiS)).", "Error común de compras: pedir a proveedores que subcontratan la producción. Especialmente para DVH (Vidrio Insulado) laminado, exija producción en una sola fuente: la manipulación entre fábricas conlleva riesgo de daños y disputas de calidad."]} />
 
         <p>
           El muro cortina es el mayor consumidor individual de vidrio arquitectónico. En la mayoría de los proyectos comerciales de mediana y gran altura, la fachada de muro cortina concentra entre el 60-80% del presupuesto de vidrio del proyecto, y es donde la especificación de vidrio tiene las consecuencias más duraderas: una especificación incorrecta queda incorporada al edificio durante décadas.
@@ -80,7 +80,7 @@ export default function Page() {
         <p>
           Esta guía cubre qué califica como vidrio para muro cortina, los cuatro objetivos de diseño que toda especificación debe satisfacer, configuraciones típicas según el tipo de edificio, requisitos normativos regionales y los errores de adquisición que generan problemas costosos más adelante. Está redactada desde el lado de la producción — fabricamos vidrio para muro cortina en nuestra fábrica de Wuhan mediante los tres procesos principales (<a href="/blog/how-is-tempered-glass-made">tempering</a>,{' '}
           <a href="/blog/how-is-laminated-glass-made">lamination</a>, y{' '}
-          <a href="/blog/how-is-insulated-glass-made">ensamblaje de UVA (Unidad de Vidrio Aislante)</a>) — por lo que el contenido se centra en lo que realmente importa para el producto físico, más que en la teoría arquitectónica.
+          <a href="/blog/how-is-insulated-glass-made">Ensamblaje de DVH (Vidrio Insulado)</a>) — por lo que el contenido se centra en lo que realmente importa para el producto físico, más que en la teoría arquitectónica.
         </p>
 
         <h2 id="what-qualifies">¿Qué se entiende por "vidrio para muro cortina"?</h2>
@@ -117,13 +117,13 @@ export default function Page() {
             <strong>Safety</strong> — Resistencia al impacto humano (interior y exterior) más retención de fragmentos en caso de rotura. En muro cortina esto casi siempre implica vidrio templado como mínimo; vidrio laminado para posiciones en altura y en zonas críticas de contención de caídas. De cumplimiento obligatorio en todas las jurisdicciones principales.
           </li>
           <li>
-            <strong>Rendimiento térmico (valor U)</strong> — Resistencia a la transferencia de calor a través del vidrio. Determinada por los costes de climatización y los requisitos de los códigos de eficiencia energética. Base: UVA (Unidad de Vidrio Aislante) con recubrimiento de vidrio de baja emisividad (Low-E). Premium: UVA laminada con relleno de argón y perfil separador de borde cálido.
+            <strong>Rendimiento térmico (valor U)</strong> — Resistencia a la transferencia de calor a través del vidrio. Determinada por el costo de climatización (HVAC) y los requisitos de los códigos de eficiencia energética. Base: DVH (Vidrio Insulado) con recubrimiento Low-E. Premium: DVH (Vidrio Insulado) laminado con relleno de argón y perfil separador de borde cálido.
           </li>
           <li>
             <strong>Capacidad de carga eólica</strong> — Resistencia a la fuerza lateral producida por la presión del viento. Determinada por la altura del edificio, la categoría de exposición y el código eólico local. Define el espesor del vidrio y si se requiere construcción laminada para garantizar un comportamiento a prueba de fallos.
           </li>
           <li>
-            <strong>Acústica (clasificación STC)</strong> — Resistencia a la transmisión de sonido aéreo. Cada vez más relevante en edificios residenciales urbanos, hoteles y hospitales. La lámina intermedia de PVB (polivinil butiral) es la mejora acústica individual más significativa disponible; una UVA laminada con PVB (polivinil butiral) acústico puede alcanzar STC 38+.
+            <strong>Acústica (clasificación STC)</strong> — Resistencia a la transmisión de sonido aéreo. Cada vez más importante en vivienda urbana, hoteles y hospitales. La lámina intermedia de PVB (polivinil butiral) es la mayor mejora acústica individual disponible; un DVH (Vidrio Insulado) laminado con PVB (polivinil butiral) acústico puede alcanzar un STC (Clase de Transmisión Sonora) 38+.
           </li>
         </ul>
 
@@ -150,19 +150,19 @@ export default function Page() {
         <ul>
           <li>
             <strong>Comercial de baja altura (1-3 plantas, clima templado):</strong>{' '}
-            UVA de vidrio templado 6+12A+6 transparente o con vidrio de baja emisividad (Low-E). Cumplimiento normativo mínimo, menor coste por m², producción más rápida. Típico: oficinas, comercio minorista y centros educativos en zonas de clima templado.
+            DVH (Vidrio Insulado) templado 6+12A+6 transparente o con Low-E. Cumplimiento normativo mínimo, menor costo por m², producción más rápida. Típico: oficinas, comercios y escuelas en zonas templadas.
           </li>
           <li>
             <strong>Comercial de altura media (4-10 pisos, estándar):</strong>{' '}
-            UVA (Unidad de Vidrio Aislante) de vidrio de baja emisividad (Low-E) templado con relleno de argón (6+12Ar+6 Low-E) + perfil separador de borde cálido. La referencia estándar del mercado comercial moderno. Cubre la mayoría de proyectos ordinarios de torres de oficinas y uso mixto.
+            DVH (Vidrio Insulado) templado con Low-E y relleno de argón (6+12Ar+6 Low-E) + perfil separador de borde cálido. La referencia comercial actual. Cubre la mayoría de las torres de oficinas y proyectos de uso mixto convencionales.
           </li>
           <li>
             <strong>Altura media premium (acústico o de lujo):</strong>{' '}
-            UVA (Unidad de Vidrio Aislante) laminado con vidrio de baja emisividad (Low-E) (6+1.52+6 lami exterior / 12Ar / 6 Low-E templado interior). Residencial de lujo, hoteles, comercial de alta gama y fachadas urbanas con preocupaciones de ruido de calle.
+            DVH (Vidrio Insulado) laminado con Low-E (exterior laminado 6+1.52+6 / 12Ar / interior templado 6 Low-E). Residencial de lujo, hoteles, comercial de alta gama y fachadas urbanas con problemas de ruido de tráfico.
           </li>
           <li>
             <strong>Altura elevada o zonas propensas a huracanes (10+ pisos, costero):</strong>{' '}
-            UVA (Unidad de Vidrio Aislante) laminado con SGP (SentryGlas Plus) y ensayo de choque térmico (6+1.52 SGP+6 HS / 12Ar / 6 Low-E HS). Especificación de seguridad máxima. Estándar del sector para fachadas de 20+ pisos y aplicaciones de huracanes con certificación NOA de Miami-Dade.
+            DVH (Vidrio Insulado) laminado con SGP (SentryGlas Plus) y sometido a HST (ensayo Heat Soak) (6+1.52 SGP+6 HS / 12Ar / 6 Low-E HS). Especificación de máxima seguridad. Estándar de la industria para fachadas de más de 20 plantas y para aplicaciones contra huracanes con certificación Miami-Dade NOA.
           </li>
         </ul>
 
@@ -180,7 +180,7 @@ export default function Page() {
 
         <ul>
           <li>
-            <strong>La posición del recubrimiento de baja emisividad (Low-E) es determinante.</strong> En la superficie n.º 2 (cara interior de la hoja exterior) para climas cálidos, con el fin de reflejar el calor solar hacia el exterior. En la superficie n.º 3 (cara interior de la hoja interior) para climas fríos, con el fin de retener el calor en el interior. La mayoría de las UVA (Unidades de Vidrio Aislante) modernas especifican la superficie n.º 2.
+            <strong>La posición del recubrimiento de baja emisividad (Low-E) es determinante.</strong> En la cara #2 (cara interior de la hoja exterior) para climas cálidos, a fin de reflejar el calor solar hacia el exterior. En la cara #3 (cara interior de la hoja interior) para climas fríos, a fin de retener el calor en el interior. La mayoría de los DVH (Vidrio Insulado) modernos especifican la cara #2.
           </li>
           <li>
             <strong>El argón frente al aire modifica el valor U en un ~20%.</strong> Con un coste adicional de $2-3/m², esta es una de las mejores decisiones en términos de coste/rendimiento en todo el acristalamiento arquitectónico. Opte por el relleno de argón como opción predeterminada salvo que el presupuesto sea explícitamente limitado.
@@ -212,7 +212,7 @@ export default function Page() {
 
         <ul>
           <li>
-            <strong>Edificios de baja altura, exposición protegida:</strong> Hojas de 5-6mm como estándar; espesor total de UVA (Unidad de Vidrio Aislante) ~22-24mm.
+            <strong>Edificios de baja altura, exposición protegida:</strong> Hojas de 5-6mm estándar; espesor total del DVH (Vidrio Insulado) ~22-24mm.
           </li>
           <li>
             <strong>Edificios de altura media, exposición estándar:</strong> Hojas de 6-8mm; total ~24-30mm.
@@ -226,7 +226,7 @@ export default function Page() {
         </ul>
 
         <p>
-          Los límites de tamaño de panel derivan de cuatro restricciones: producción (capacidad de horno / autoclave / línea de UVA (Unidad de Vidrio Aislante)), manipulación (grúa e izado), transporte (dimensiones del contenedor) e instalación (acceso de grúa en obra). Nuestra capacidad de producción máxima es de 3m × 15m en los tres procesos; la mayoría de los proyectos están limitados por el transporte (interior útil de contenedor estándar de 40 pies: 2,35m × 12m) y la manipulación en instalación, más que por la producción.
+          Los límites de tamaño de panel provienen de cuatro restricciones: producción (capacidad del horno / autoclave / línea de DVH (Vidrio Insulado)), manipulación (grúa e izado), transporte (dimensiones del contenedor) e instalación (acceso de grúa en obra). Nuestro límite de producción es de 3m × 15m en los tres procesos; la mayoría de los proyectos están limitados por el transporte (contenedor estándar de 40ft con 2.35m × 12m internos útiles) y por la manipulación en la instalación, más que por la producción.
         </p>
 
         <h2 id="procurement">Errores de compra que debe evitar</h2>
@@ -237,11 +237,11 @@ export default function Page() {
 
         <ul>
           <li>
-            <strong>Especificación sin referencia normativa.</strong> "UVA (Unidad de Vidrio Aislante) templado con vidrio de baja emisividad (Low-E)" no es una especificación — es una orientación. Incluya las normas de ensayo GB/EN/ASTM/AS, los objetivos de valor U y FS (Factor Solar), la calificación acústica si aplica, y el espesor/configuración del conjunto.
+            <strong>Especificación sin referencia normativa.</strong> «DVH (Vidrio Insulado) templado con Low-E» no es una especificación, es una orientación. Incluya las normas de ensayo GB/EN/ASTM/AS, los objetivos de valor U y FS (Factor Solar), la clasificación acústica si corresponde, y el espesor y la configuración de la composición.
           </li>
           <li>
             <strong>Combinar proveedores de fuente única y múltiple en un mismo proyecto.</strong>{' '}
-            Los productos combinados (vidrio laminado UVA (Unidad de Vidrio Aislante)) deben provenir de una sola fábrica que opere las tres líneas de producción. La manipulación entre fábricas genera riesgo de daños, problemas de tiempos y disputas de calidad. Consulte nuestra{' '}
+            Los productos combinados, como el DVH (Vidrio Insulado) laminado, deben provenir de una sola fábrica que opere las tres líneas de producción. El traslado entre fábricas genera riesgo de daños, problemas de plazos y disputas de calidad. Consulte nuestra{' '}
             <a href="/blog/architectural-glass-manufacturing-guide">guía del proceso de fabricación</a> para la lista de verificación de auditoría de proveedores.
           </li>
           <li>
@@ -286,6 +286,35 @@ export default function Page() {
           <strong className="text-slate-900">Guía relacionada: </strong>
           ¿Evaluando muros cortina junto con otras zonas del edificio o elevaciones curvas? Consulte nuestra <Link href="/blog/architectural-glass-applications-guide" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">guía de aplicaciones de vidrio arquitectónico</Link> para las normas de código por zona, y compare los límites de radio y la economía unitaria en nuestra <Link href="/blog/curved-glass-vs-flat-glass" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">comparación de fachada: vidrio curvado frente a vidrio plano</Link>.
         </div>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Herramienta de ingeniería interactiva</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Verifique los límites de tamaño y relación de aspecto de las unidades de muro cortina</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Modele las dimensiones de los paneles de fachada, la composición del vidrio y la carga de viento para confirmar la viabilidad del templado jumbo y del autoclave.</p>
+            </div>
+            <Link href="/tools/glass-max-panel-size-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Verifique los límites de tamaño del muro cortina →
+            </Link>
+          </div>
+        </div>
+
+        {/* SG-ART41-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Guía relacionada de acristalamiento curvo
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">¿Va a incorporar acristalamiento curvado decorativo a un muro cortina?</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            Compare las rutas de vidrio templado curvado laminado, vidrio recocido curvado en caliente y SGP (SentryGlas Plus) curvado en frío, junto con los límites de arco de curvado-templado de Wuhan (hasta 3,000 mm) en nuestra 
+            <Link href="/blog/curved-laminated-glass-guide" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              Guía de ingeniería de vidrio laminado curvado
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ items={buyerFaqItems} />
 
         <RelatedProductsCards slugs={['insulated-glass', 'laminated-glass', 'tempered-glass', 'low-e-glass', 'enameled-glass']} />

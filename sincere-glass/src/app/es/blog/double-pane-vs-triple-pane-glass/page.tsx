@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
@@ -114,7 +115,7 @@ export default function Page() {
         <section id="definitions">
           <h2>Qué significan realmente "doble hoja" y "triple hoja"</h2>
           <p>
-            El número de hojas por sí solo no dice casi nada. Dos UVA (Unidad de Vidrio Aislante) con el mismo número de hojas pueden diferir hasta en un factor de dos en rendimiento térmico según el recubrimiento, el relleno de gas y el perfil separador. Esto es lo que contiene cada una:
+            El número de hojas por sí solo dice casi nada. Dos DVH (Vidrio Insulado) con el mismo número de hojas pueden diferir en un factor de dos en rendimiento térmico según el recubrimiento, el relleno de gas y el perfil separador. Esto es lo que contiene realmente cada uno:
           </p>
           <table>
             <thead>
@@ -168,7 +169,7 @@ export default function Page() {
         <section id="thermal">
           <h2>La brecha de rendimiento térmico</h2>
           <p>
-            Al colocar una hoja adicional en el interior de una UVA (Unidad de Vidrio Aislante) se genera una segunda cámara aislante. Esta segunda cámara aporta aproximadamente la misma resistencia térmica que la primera —en torno a R-2 adicional—, aunque con un coste marginal relativamente elevado, ya que requiere una segunda hoja con recubrimiento y un segundo conjunto de perfil separador.
+            Al colocar una hoja en el centro de un DVH (Vidrio Insulado), se añade una segunda cámara aislante. La segunda cámara aporta aproximadamente la misma resistencia térmica que la primera (alrededor de otro R-2), pero el costo marginal de añadirla es relativamente alto, porque se necesita una segunda hoja con recubrimiento y un segundo conjunto de perfil separador.
           </p>
           <p>
             El comparador siguiente permite alternar entre las cuatro métricas que realmente importan al elegir entre configuraciones. Seleccione una métrica y el panel resalta qué configuración resulta ganadora.
@@ -191,18 +192,18 @@ export default function Page() {
             <li>Segundo recubrimiento de baja emisividad (Low-E) — aproximadamente +15% (el vidrio de baja emisividad (Low-E) con recubrimiento por pulverización catódica es un insumo de precio elevado)</li>
             <li>Segundo perfil separador, desecante y juego de sellos — aproximadamente +10%</li>
             <li>Relleno de argón adicional y tiempo de control de calidad — aproximadamente +5%</li>
-            <li>Menor rendimiento en la línea de UVA (Unidad de Vidrio Aislante) (mayor tiempo de ciclo por unidad) — aproximadamente +10-15%</li>
+            <li>Menor productividad en la línea de DVH (Vidrio Insulado) (mayor tiempo de ciclo por unidad): aproximadamente +10-15%</li>
           </ul>
           <p>
-            La prima en instalación es menor porque el marco, la mano de obra y el envío por ventana escalan con el número de ventanas, no con la complejidad de la UVA (Unidad de Vidrio Aislante). En la fijación de precios para retrofit residencial se observa típicamente una prima del 35-50% por ventana para triple acristalamiento frente a doble acristalamiento.
+            El sobrecosto instalado es menor porque el marco, la mano de obra y el flete por ventana dependen del número de ventanas, no de la complejidad del DVH (Vidrio Insulado). En precios de reposición residencial, lo habitual es un sobrecosto del 35-50% por ventana en triple acristalamiento frente a doble acristalamiento (DVH).
           </p>
 
           <table>
             <thead>
               <tr>
                 <th>Tipo de proyecto</th>
-                <th>Doble hoja (USD/m² UVA)</th>
-                <th>Triple hoja (USD/m² UVA)</th>
+                <th>Doble acristalamiento (USD/m2 DVH (Vidrio Insulado))</th>
+                <th>Triple acristalamiento (USD/m2 DVH (Vidrio Insulado))</th>
                 <th>Premium</th>
               </tr>
             </thead>
@@ -263,7 +264,7 @@ export default function Page() {
           </p>
         </section>
 
-        <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="Plantilla de ficha técnica: UVA (Unidad de Vidrio Aislante) de triple acristalamiento para proyectos internacionales" description="Una ficha de pedido rellenable que cubre composición, recubrimientos, relleno de gas, perfil separador, sistema de sellado, control de calidad y envío. Descarga gratuita." />
+        <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="Plantilla de ficha técnica: DVH (Vidrio Insulado) de triple acristalamiento para proyectos internacionales" description="Una ficha de pedido rellenable que cubre composición, recubrimientos, relleno de gas, perfil separador, sistema de sellado, control de calidad y envío. Descarga gratuita." />
 
         <section id="trade-offs">
           <h2>Los 7 compromisos ocultos que nadie menciona</h2>
@@ -284,10 +285,10 @@ export default function Page() {
               <strong>El peso carga la herraje.</strong> Un 50 % más de masa por metro cuadrado puede superar los límites de carga de bisagras, pivotes o mecanismos de apertura. Las ventanas practicables con hojas de gran tamaño son las más afectadas.
             </li>
             <li>
-              <strong>Deflexión de bordes y alabeo.</strong> Las UVA (Unidad de Vidrio Aislante) de triple acristalamiento tienen dos cámaras selladas. Los cambios de altitud, las variaciones de temperatura o los cambios de presión barométrica pueden deflectar las hojas hacia adentro o hacia afuera, aumentando el estrés del sello de borde y, en casos extremos, provocando el contacto entre la hoja central y las hojas exteriores. Los tubos capilares resuelven esto para el transporte; las UVA sin tubos capilares deben permanecer dentro de rangos de altitud estrechos.
+              <strong>Deflexión de bordes y alabeo.</strong> Los DVH (Vidrio Insulado) de triple acristalamiento tienen dos cámaras selladas. Los cambios de altitud, las variaciones de temperatura o de presión barométrica pueden flexionar las hojas hacia dentro o hacia fuera, aumentando la tensión en el sello de borde y, en casos extremos, provocando el contacto entre la hoja central y las exteriores. Los tubos capilares resuelven esto durante el transporte; los DVH (Vidrio Insulado) sin capilar deben mantenerse dentro de rangos de altitud estrechos.
             </li>
             <li>
-              <strong>El vidrio reemplazable en obra desaparece.</strong> Una UVA (Unidad de Vidrio Aislante) de triple acristalamiento rota es un pedido de fábrica, no un artículo en stock. El plazo de entrega para el reemplazo es de 4 a 8 semanas frente a las 2 a 3 semanas del doble acristalamiento estándar.
+              <strong>El vidrio reemplazable en obra desaparece.</strong> Un DVH (Vidrio Insulado) de triple acristalamiento roto es un pedido de fábrica, no un artículo de stock. El plazo de entrega de reposición es de 4-8 semanas, frente a 2-3 semanas para un doble acristalamiento (DVH) estándar.
             </li>
             <li>
               <strong>Más difícil de reciclar.</strong> Dos cámaras, dos sellos, dos lechos de desecante. La recuperación de materiales al final de la vida útil es menor por metro cuadrado.
@@ -304,8 +305,8 @@ export default function Page() {
             El peso importa más de lo que la mayoría de las especificaciones reconocen. Un bastidor de ventana de proyección típico de 0,8 × 1,5 m (1,2 m²) soporta:
           </p>
           <ul>
-            <li>UVA (Unidad de Vidrio Aislante) de doble acristalamiento: aproximadamente 24 kg de vidrio</li>
-            <li>UVA (Unidad de Vidrio Aislante) de triple acristalamiento: aproximadamente 36 kg de vidrio</li>
+            <li>Doble acristalamiento (DVH): aproximadamente 24 kg de vidrio</li>
+            <li>Triple acristalamiento (DVH): aproximadamente 36 kg de vidrio</li>
           </ul>
           <p>
             Multiplicado por una ventana de proyección comercial de 3 metros, se obtienen más de 90 kg de vidrio por bastidor. Los herrajes estándar de acción de leva y los cierres de fricción están homologados para 25 a 35 kg. Se requieren herrajes de alta resistencia o cambios en la geometría de las partes móviles.
@@ -333,7 +334,7 @@ export default function Page() {
           </ul>
           <h3>Condensation</h3>
           <p>
-            Aquí es donde el triple acristalamiento destaca en climas fríos. En las noches de invierno más frías, la hoja interior de una UVA (Unidad de Vidrio Aislante) de doble acristalamiento puede bajar a 3-5 °C, por debajo del punto de rocío en un interior húmedo. El resultado: agua deslizándose por las ventanas, moho alrededor del marco y una conversación con el arquitecto.
+            Aquí es donde el triple acristalamiento destaca en climas fríos. En las noches más frías de invierno, la hoja interior de un DVH (Vidrio Insulado) de doble acristalamiento puede descender a 3-5 C, por debajo del punto de rocío en un interior húmedo. El resultado: agua que escurre por las ventanas, moho alrededor del marco y una conversación con el arquitecto.
           </p>
           <p>
             El triple acristalamiento mantiene la hoja interior entre 3-5 °C más cálida. En la práctica, esto desplaza el cruce del punto de rocío de frecuente (doble acristalamiento en una vivienda húmeda en invierno) a muy infrecuente (triple acristalamiento en las mismas condiciones).
@@ -347,7 +348,7 @@ export default function Page() {
         <section id="spec">
           <h2>Cómo especificar triple acristalamiento en su orden de compra</h2>
           <p>
-            Una hoja de especificaciones que simplemente dice "UVA (Unidad de Vidrio Aislante) triple hoja" abarca una amplia gama de calidades. Esto es lo que la orden de compra debería indicar específicamente:
+            Una hoja de especificaciones que solo indica "DVH (Vidrio Insulado) de triple acristalamiento" admite una amplia variación de calidad. Esto es lo que la orden de compra debe especificar realmente:
           </p>
           <ol>
             <li>
@@ -389,10 +390,10 @@ export default function Page() {
         <aside className="my-8 rounded-2xl border border-amber-200 bg-amber-50 p-5">
           <div className="text-xs font-semibold uppercase tracking-wide text-amber-800">Análisis detallado relacionado</div>
           <p className="mt-2 text-sm text-slate-700">
-            ¿Está eligiendo entre argón y criptón para el relleno de su UVA (Unidad de Vidrio Aislante)? Nuestro análisis completo cubre la conductividad térmica, la física del espesor de la cámara, las tasas de fuga según EN 1279-3 y cuándo el costo adicional del criptón realmente se amortiza.
+            ¿Debe elegir entre argón y criptón como relleno de su DVH (Vidrio Insulado)? Nuestro análisis completo abarca la conductividad térmica, la física del ancho de cámara, las tasas de fuga según EN 1279-3 y cuándo el sobrecosto del criptón realmente se amortiza.
           </p>
           <a href="/blog/argon-vs-krypton-gas-fill-igu" className="mt-3 inline-block text-sm font-semibold text-amber-900 underline">
-            Leer: Relleno de Gas Argón vs. Criptón para UVA →
+            Leer: Relleno de argón vs. criptón para DVH (Vidrio Insulado) →
           </a>
         </aside>
 
@@ -419,6 +420,29 @@ export default function Page() {
         </p>
         <p className="text-sm text-slate-700 dark:text-slate-300">Antes de decidir si el triple acristalamiento resulta rentable en su región, consulte <a href="/blog/u-factor-and-shgc-explained" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">cómo varían los objetivos de factor U y FS según las zonas climáticas</a>.</p>
       </div>
+
+          {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+          <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Herramienta interactiva de ROI</div>
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div>
+                <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Ejecute la calculadora independiente de ROI y período de recuperación del triple acristalamiento</h3>
+                <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Calculadora compartible a nivel de proyecto, con guardado del estado en la URL y precarga instantánea de cotización según las zonas climáticas IECC y las tarifas eléctricas locales.</p>
+              </div>
+              <Link href="/tools/triple-pane-roi-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+                Abrir la calculadora de ROI del triple acristalamiento →
+              </Link>
+            </div>
+          </div>
+
+          {/* SG-ART43-RECIP-V1 */}
+          <div className="my-6 rounded-xl border border-[#3A4250]/50 bg-[#1C1F26] p-4 text-sm text-[#CBD5E1]">
+            <strong className="text-[#DAA745]">Guía relacionada sobre recubrimientos de baja emisividad (Low-E): </strong>
+            Antes de aumentar el número de cámaras, verifique si los recubrimientos de doble o triple plata en la superficie #2 resuelven su carga solar en nuestro{" "}
+            <Link href="/blog/hard-coat-vs-soft-coat-low-e-glass" className="text-[#DAA745] underline hover:text-[#F2F0ED]">
+              selector de recubrimiento Low-E de capa dura vs. capa blanda y comparativa climática
+            </Link>.
+          </div>
 
           <FAQ items={faqItems} />
         </section>

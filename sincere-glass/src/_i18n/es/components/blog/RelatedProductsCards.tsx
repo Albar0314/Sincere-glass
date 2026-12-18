@@ -20,7 +20,7 @@ const PRODUCT_MAP: Record<string, {
     image: '/images/products/laminated.jpg'
   },
   'insulated-glass': {
-    title: "Vidrio Aislante (UVA (Unidad de Vidrio Aislante))",
+    title: "Vidrio Insulado (DVH)",
     tagline: "Con recubrimiento de vidrio de baja emisividad (Low-E) y relleno de argón. Acristalamiento energéticamente eficiente.",
     image: '/images/products/insulated.jpg'
   },

@@ -75,14 +75,12 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["El vidrio extraclaro tiene idéntica resistencia estructural y peso (2,5 kg/m²/mm) que el vidrio flotado transparente estándar; el espesor se elige según el vano, la carga de viento o de uso y los límites del herraje, y se opta por el vidrio extraclaro para evitar la desviación verdosa.", "Los espesores de 4mm y 5mm son adecuados para salpicaderos, mobiliario y pequeñas UVA (Unidades de Vidrio Aislante) residenciales; el de 6mm es la base para el vidrio aislante comercial y el vidrio spandrel blanco; los de 10mm y 12mm dominan en mamparas de ducha sin marco, tabiques y escaparates; los de 15mm y 19mm se emplean en vestíbulos de gran formato y aletas estructurales.", "El beneficio óptico escala de forma exponencial con el espesor: el vidrio extraclaro gana solo +1,5% de VLT (Transmitancia de Luz Visible) a 4mm, sube a +4,4% a 10mm y alcanza +9,4% de VLT a 19mm.", "En nuestra fábrica de 20.000 m² en Wuhan, los espesores de 6mm, 8mm, 10mm y 12mm en vidrio extraclaro se mantienen en stock (MOQ (Pedido Mínimo) de 100 m², plazo de entrega de 15-20 días hábiles), mientras que los de 4mm, 5mm, 15mm y 19mm requieren programación por lotes con el laminador de vidrio flotado (MOQ de 200-500 m²).", "Para barandillas de vidrio y acristalamiento cenital bajo la norma IBC (Código Internacional de Construcción) 2024 Sec. 2407 o EN 12600, sustituya el vidrio monolítico de gran espesor por vidrio laminado extraclaro (por ejemplo, 8+1,52 SGP (SentryGlas Plus)+8mm en lugar de 15mm monolítico) para mantener la retención posterior a la rotura."]} />
+        <TLDRBox takeaways={["El vidrio extraclaro tiene idéntica resistencia estructural y peso (2,5 kg/m²/mm) que el vidrio flotado transparente estándar; el espesor se elige según el vano, la carga de viento o de uso y los límites del herraje, y se opta por el vidrio extraclaro para evitar la desviación verdosa.", "Los espesores de 4mm y 5mm son adecuados para salpicaderos, mobiliario y pequeños DVH (Vidrio Insulado) residenciales; 6mm es la referencia para DVH (Vidrio Insulado) comerciales y vidrio spandrel blanco; 10mm y 12mm predominan en mamparas de ducha sin marco, divisiones y escaparates; 15mm y 19mm se destinan a vestíbulos con vidrio jumbo y aletas estructurales.", "El beneficio óptico escala de forma exponencial con el espesor: el vidrio extraclaro gana solo +1,5% de VLT (Transmitancia de Luz Visible) a 4mm, sube a +4,4% a 10mm y alcanza +9,4% de VLT a 19mm.", "En nuestra fábrica de 20.000 m² en Wuhan, los espesores de 6mm, 8mm, 10mm y 12mm en vidrio extraclaro se mantienen en stock (MOQ (Pedido Mínimo) de 100 m², plazo de entrega de 15-20 días hábiles), mientras que los de 4mm, 5mm, 15mm y 19mm requieren programación por lotes con el laminador de vidrio flotado (MOQ de 200-500 m²).", "Para barandillas de vidrio y acristalamiento cenital bajo la norma IBC (Código Internacional de Construcción) 2024 Sec. 2407 o EN 12600, sustituya el vidrio monolítico de gran espesor por vidrio laminado extraclaro (por ejemplo, 8+1,52 SGP (SentryGlas Plus)+8mm en lugar de 15mm monolítico) para mantener la retención posterior a la rotura."]} />
 
         <div className="my-8 rounded-xl border-l-4 border-[#DAA745] bg-[#3A4250]/20 p-5">
           <p className="text-sm text-[#F2F0ED] leading-relaxed m-0">
             <strong>Regla Directa de Espesor:</strong> La selección del espesor del vidrio extraclaro sigue una
-            sencilla escala de cuatro niveles: especifique <strong>4mm-5mm</strong> para salpicaderos interiores y
-            UVA (Unidad de Vidrio Aislante) residenciales compactos, <strong>6mm-8mm</strong> para UVA (Unidad de Vidrio Aislante) de muro cortina comercial y
-            vidrios spandrel con frita cerámica blanca, <strong>10mm-12mm</strong> para mamparas de ducha sin marco,
+            sencilla escala de cuatro niveles: especifique <strong>4mm-5mm</strong> para salpicaderos interiores y DVH (Vidrio Insulado) residenciales compactos, <strong>6mm-8mm</strong> para DVH (Vidrio Insulado) de muro cortina comercial y vidrio spandrel blanco con frita cerámica, <strong>10mm-12mm</strong> para mamparas de ducha sin marco,
             particiones de oficina y escaparates comerciales, y <strong>15mm-19mm</strong> (o laminados SGP (SentryGlas Plus) multicapa) para paredes de vestíbulo jumbo y aletas estructurales de vidrio.
           </p>
         </div>
@@ -163,7 +161,7 @@ export default function Page() {
                 <td className="py-3 px-3 font-mono">3/16 in</td>
                 <td className="py-3 px-3 font-mono">12.5</td>
                 <td className="py-3 px-3 font-mono">91.3% vs 89.5% (+1.8%)</td>
-                <td className="py-3 px-3">UVA (Unidad de Vidrio Aislante) 5T+9A+5T / Laminado 5+5</td>
+                <td className="py-3 px-3">5T+9A+5T DVH (Vidrio Insulado) / 5+5 vidrio laminado</td>
                 <td className="py-3 pl-3">Ventanas residenciales, puertas de armario, estantes interiores pequeños</td>
               </tr>
               <tr>
@@ -171,7 +169,7 @@ export default function Page() {
                 <td className="py-3 px-3 font-mono">1/4 in</td>
                 <td className="py-3 px-3 font-mono">15.0</td>
                 <td className="py-3 px-3 font-mono">91.2% vs 89.0% (+2.2%)</td>
-                <td className="py-3 px-3">UVA (Unidad de Vidrio Aislante) 6T+12Ar+6T / Vidrio con frita cerámica blanca</td>
+                <td className="py-3 px-3">6T+12Ar+6T DVH (Vidrio Insulado) / Frita cerámica blanca</td>
                 <td className="py-3 pl-3">Fachadas comerciales, vidrios spandrel blancos, claraboyas laminadas 6+6</td>
               </tr>
               <tr>
@@ -179,8 +177,8 @@ export default function Page() {
                 <td className="py-3 px-3 font-mono">5/16 in</td>
                 <td className="py-3 px-3 font-mono">20.0</td>
                 <td className="py-3 px-3 font-mono">90.8% vs 87.5% (+3.3%)</td>
-                <td className="py-3 px-3">8T+12Ar+8T UVA (Unidad de Vidrio Aislante) / 8+1.52+8 Lami</td>
-                <td className="py-3 pl-3">UVA (Unidad de Vidrio Aislante) para vientos extremos, mamparas de ducha semisinenmarcar, laminados para barandillas de vidrio</td>
+                <td className="py-3 px-3">8T+12Ar+8T DVH (Vidrio Insulado) / 8+1.52+8 Lam.</td>
+                <td className="py-3 pl-3">DVH (Vidrio Insulado) para alta carga de viento, mamparas de ducha semisin marco, laminados para barandilla de vidrio</td>
               </tr>
               <tr>
                 <th scope="row" className="py-3 pr-3 text-left font-mono font-bold text-[#DAA745]">10 mm</th>
@@ -226,14 +224,14 @@ export default function Page() {
           </Link>{" "}
           y residencial{" "}
           <Link href="/products/insulated-glass" className="text-[#DAA745] underline">
-            unidades de vidrio aislante
+            unidades de vidrio insulado (DVH)
           </Link>{" "}
           inferior a 1,8 m². En nuestros hornos de templado de Wuhan, el vidrio extraclaro de 4mm requiere un control más preciso de la presión del aire de enfriamiento rápido para mantenerse dentro de los límites de alabeo establecidos por ASTM C1048-18 (alabeo máximo global de 0,3%), por lo que limitamos las dimensiones del panel de vidrio templado de 4mm a 2.400 x 3.300 mm.
         </p>
 
         <h3>Vidrio Extraclaro de 6mm y 8mm: Los Estándares de la Fachada Comercial</h3>
         <p>
-          El vidrio extraclaro de 6mm es el espesor de mayor volumen en stock en las fábricas flotadoras Tier-1 chinas (CSG, Xinyi, Taiwan Glass). Se utiliza como hoja por defecto en UVA (Unidad de Vidrio Aislante) de doble acristalamiento comercial (<code>6T + 12Ar + 6T</code>), vidrio spandrel exterior blanco, y laminados arquitectónicos de dos hojas (<code>6 + 1,52 PVB (polivinil butiral) + 6</code>{"). Pase de 6mm a 8mm cuando los paneles de muro cortina superen los 2.800 mm de altura, se encuentren en zonas costeras de alta carga de viento (>2,0 kPa), o requieran un mayor aislamiento acústico."}</p>
+          El vidrio extraclaro de 6mm es el espesor de vidrio extraclaro de mayor volumen en stock en las fábricas de vidrio flotado chinas de primer nivel (CSG, Xinyi, Taiwan Glass). Es el espesor de hoja predeterminado para los DVH (Vidrio Insulado) comerciales de doble acristalamiento (DVH) (<code>6T + 12Ar + 6T</code>), vidrio spandrel exterior blanco, y laminados arquitectónicos de dos hojas (<code>6 + 1,52 PVB (polivinil butiral) + 6</code>{"). Pase de 6mm a 8mm cuando los paneles de muro cortina superen los 2.800 mm de altura, se encuentren en zonas costeras de alta carga de viento (>2,0 kPa), o requieran un mayor aislamiento acústico."}</p>
 
         <h3>Vidrio Extraclaro de 10mm y 12mm: Estándares para la Arquitectura sin Marco</h3>
         <p>
@@ -272,7 +270,7 @@ export default function Page() {
         </h2>
 
         <p>
-          La disponibilidad de espesor incide directamente tanto en el MOQ (Pedido Mínimo) como en el plazo de entrega del proyecto. En nuestra instalación de 20.000 m² en Wuhan, operamos 4 líneas de corte inteligente, 4 líneas de rectificado de cantos, 2 hornos de templado (máx. 3,3m x 15m), 2 autoclaves de laminado de alta presión (máx. 3,3m x 15m) y 2 líneas de vidrio aislante. Mantener en nuestras estanterías de almacén vidrio flotado extraclaro de Nivel 1 chino en espesores de 6mm, 8mm, 10mm y 12mm nos permite aceptar pedidos desde 100 m² con plazos de entrega de 15 a 20 días hábiles. Las campañas de espesor más delgado (4mm/5mm) y de vidrio jumbo pesado (15mm/19mm) se aprovisionan directamente desde las plantas de vidrio flotado tras la confirmación del depósito.
+          La disponibilidad de espesores afecta directamente tanto al MOQ (Pedido Mínimo) como al plazo de entrega del proyecto. En nuestras instalaciones de 20,000 m2 en Wuhan operamos 4 líneas de corte inteligentes, 4 líneas de pulido de bordes, 2 hornos de templado (máx. 3.3m x 15m), 2 autoclaves de laminado de alta presión (máx. 3.3m x 15m) y 2 líneas de vidrio insulado. Mantener en nuestros estantes de almacén vidrio flotado extraclaro chino de primer nivel de 6mm, 8mm, 10mm y 12mm nos permite aceptar pedidos de 100 m2 con plazos de entrega de 15-20 días hábiles. Las producciones de menor espesor (4mm/5mm) y de vidrio jumbo grueso (15mm/19mm) se solicitan directamente a las fábricas de vidrio flotado una vez confirmado el depósito.
         </p>
 
         <p>
@@ -353,6 +351,20 @@ export default function Page() {
         <InlineQuoteCTA variant="dark" />
 
         <h2 id="faq">Preguntas Técnicas Frecuentes: Selección de Espesor en Vidrio Extraclaro</h2>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Herramienta de ingeniería interactiva</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Verifique la luz máxima para el espesor de vidrio extraclaro elegido</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Contraste el tamaño de su panel de vidrio extraclaro de 6mm a 19mm con los límites reales del horno de templado y las reglas de relación de aspecto.</p>
+            </div>
+            <Link href="/tools/glass-max-panel-size-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Ejecutar calculadora de tamaño máximo de panel →
+            </Link>
+          </div>
+        </div>
+
         <FAQ items={faqItems} title="" />
 
         <RelatedProductsCards slugs={["low-iron-glass", "tempered-glass", "laminated-glass", "insulated-glass"]} heading="Líneas arquitectónicas de Sincere Glass disponibles en vidrio extraclaro de 4 a 19mm" />

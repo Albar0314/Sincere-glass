@@ -268,9 +268,9 @@ export default function Page() {
           <p>
             Consulte el tercer proceso de fabricación de nuestra serie de Guías Técnicas:{' '}
             <a href="/blog/how-is-insulated-glass-made">
-              cómo se fabrican las unidades de vidrio aislante (UVA)
+              cómo se fabrican las unidades de vidrio insulado (DVH)
             </a>{' '}
-            — el sistema sellado de 5 componentes, la mecánica del relleno de argón, y la química de doble sello que determina si una UVA (Unidad de Vidrio Aislante) dura 10 o 30 años.
+            — el sistema sellado de 5 componentes, la mecánica del relleno de argón y la química del doble sello que determina si un DVH (Vidrio Insulado) dura 10 o 30 años.
           </p>
         </TechNote>
 

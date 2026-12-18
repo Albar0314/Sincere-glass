@@ -82,7 +82,7 @@ export default function GasConductivityComparator() {
           Conductividad térmica: los datos en bruto
         </h3>
         <p className="mt-1 text-sm text-slate-600">
-          Menor es mejor. Haga clic en una barra para ver el valor U que aporta cada gas en una UVA (Unidad de Vidrio Aislante) estándar 4-12-4 con vidrio de baja emisividad (Low-E).
+          Cuanto menor, mejor. Haga clic en una barra para ver el valor U que ofrece ese gas en un DVH (Vidrio Insulado) Low-E estándar 4-12-4.
         </p>
       </div>
 
@@ -120,7 +120,7 @@ export default function GasConductivityComparator() {
               <span className="text-sm text-slate-400">Valor U central de hoja en W/m²·K</span>
             </div>
             <div className="mt-1 text-xs text-slate-400">
-              Para una UVA (Unidad de Vidrio Aislante) de vidrio de baja emisividad (Low-E) 4mm-12mm-4mm, con una capa blanda a e = 0,04
+              Para un DVH (Vidrio Insulado) Low-E de 4mm-12mm-4mm, con un recubrimiento de capa blanda con e = 0.04
             </div>
           </div>
           <div className="text-right">

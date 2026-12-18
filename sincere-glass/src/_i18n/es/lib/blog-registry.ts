@@ -90,7 +90,7 @@ export const DEFAULT_AUTHOR = {
   name: 'Li Cheng',
   url: 'https://sincereglass.com/about',
   title: "CEO en Sincere Glass",
-  bio: "CEO en Sincere Glass (欣城玻璃) con más de 10 años en vidrio arquitectónico. Supervisa la producción y la calidad en nuestra instalación de 20,000 m² en Wuhan.",
+  bio: "CEO en Sincere Glass (欣城玻璃) con más de 10 años en vidrio arquitectónico. Supervisa la producción y la calidad en nuestra instalación de 20,000 m² en Wuhan."
 };
 
 /**
@@ -156,17 +156,17 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'insulated-glass-vs-laminated-glass',
-  title: "Vidrio Aislante vs. Vidrio Laminado: Valor U, STC e UVA (Unidad de Vidrio Aislante) Híbridas",
-  excerpt: "Vidrio aislante frente a vidrio laminado comparados por valor U, índice acústico STC, seguridad ante impactos y coste; además de cuándo especificar una unidad híbrida de UVA (Unidad de Vidrio Aislante) laminada.",
+  title: "Vidrio insulado vs. vidrio laminado: valor U, STC y DVH híbridos",
+  excerpt: "Comparativa de vidrio insulado y vidrio laminado según valor U, clasificación acústica STC (Clase de Transmisión Sonora), seguridad ante impactos y costo, y cuándo especificar una unidad híbrida de DVH laminado.",
   targetKeyword: 'insulated glass vs laminated glass',
   secondaryKeywords: ['IGU vs laminated glass', 'laminated vs insulated', 'double glazing vs laminated', 'IG vs PVB glass'],
   searchKeywords: ['insulated vs laminated', 'laminated vs insulated', 'IGU vs laminated', 'IG vs laminated', 'double glazing vs laminated', 'thermal vs acoustic glass', 'IGU', 'PVB', 'SGP', 'U-value', 'STC', 'Low-E', 'argon fill', '中空玻璃 夹胶玻璃', '中空 夹胶 对比', '隔音 隔热 玻璃', '玻璃选型 中空 夹胶'],
   publishDate: '2026-10-07',
   updatedDate: "2026-11-24" /* SG-GSC-OPT-202611-V1:insulated-glass-vs-laminated-glass */,
   category: 'Buyer Guide' as const,
-  tags: ["vidrio aislante", "vidrio laminado", 'IGU', 'PVB', "vidrio acústico", "rendimiento térmico"],
+  tags: ["vidrio insulado", "vidrio laminado", 'IGU', 'PVB', "vidrio acústico", "rendimiento térmico"],
   heroImage: '/images/blog/insulated-vs-laminated-hero.webp',
-  heroImageAlt: "Comparación de sección transversal: unidad de vidrio aislante con cámara de argón frente a vidrio laminado con lámina intermedia de PVB (polivinil butiral)",
+  heroImageAlt: "Comparación en sección transversal: unidad de vidrio insulado (DVH) con cámara de argón vs. vidrio laminado con lámina intermedia de PVB (polivinil butiral)",
   heroImagePrompt: 'Studio product photography, two architectural glass samples side by side on polished dark concrete surface. Left: insulated glass unit cross-section showing two glass panes separated by a visible aluminum spacer with argon-gap, Low-E coating gives subtle gold tint to inner surface. Right: laminated glass cross-section showing two glass panes bonded by thin translucent PVB interlayer with one small spider-web crack held in place by the interlayer. 45-degree camera angle, soft daylight from above-left, shallow depth of field. Neutral grey and warm amber accent lighting. No text, no humans, 4K photorealistic, museum-exhibit quality.',
   author: DEFAULT_AUTHOR,
   readingTime: 11,
@@ -302,17 +302,17 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'how-is-insulated-glass-made',
-  title: "Cómo se Fabrica el Vidrio Insulado (DVH): Proceso 25 Años",
-  excerpt: "Proceso real en fábrica de Wuhan para fabricar vidrio insulado (DVH): 5 componentes, relleno de argón 90%, doble sello PIB+silicona y control de punto de rocío.",
+  title: "¿Cómo se fabrica el vidrio insulado? El sistema sellado de 25 años que reduce la pérdida de calor en un 70%",
+  excerpt: "Un DVH (Vidrio Insulado) no es solo dos hojas con una cámara. Cinco componentes, 8 estaciones de ensamblaje, química de doble sello, mecánica del relleno de argón y los ensayos de control de calidad que distinguen una unidad de 30 años de una falla a los 10. Recorrido por la fábrica en Wuhan.",
   targetKeyword: 'how is insulated glass made',
   secondaryKeywords: ['insulated glass manufacturing', 'IGU production process', 'how insulated glass is made', 'double glazing production', 'insulated glass assembly'],
   searchKeywords: ['how is insulated glass made', 'insulated glass manufacturing', 'IGU production', 'double glazing production', 'IGU assembly', 'insulated glass unit production', 'how to make IGU', 'argon fill IGU', 'warm edge spacer', 'IGU dual seal', 'IGU', 'DGU', 'spacer bar', 'desiccant', 'PIB', 'silicone secondary seal', '中空玻璃生产', '中空玻璃工艺', '中空玻璃组装', '氩气填充'],
   publishDate: '2026-10-07',
   updatedDate: '2026-10-07',
   category: 'Technical Guide' as const,
-  tags: ["vidrio aislante", 'IGU', 'manufacturing', "relleno de argón", "perfil separador de borde cálido", "proceso de producción"],
+  tags: ["vidrio insulado", 'IGU', 'manufacturing', "relleno de argón", "perfil separador de borde cálido", "proceso de producción"],
   heroImage: '/images/blog/how-insulated-glass-made-hero.webp',
-  heroImageAlt: "Línea de ensamblaje industrial de unidades de vidrio aislante mostrando una UVA de gran formato siendo sellada con inyección de gas argón y aplicación de doble sello",
+  heroImageAlt: "Línea industrial de ensamblaje de unidades de vidrio insulado (DVH) que muestra un DVH de gran tamaño siendo sellado con inyección de gas argón y aplicación de doble sello",
   heroImagePrompt: 'Industrial photography of a modern automated insulated glass unit (IGU) production line. Center frame: a large architectural glass panel (approximately 2m x 3m) with visible aluminum spacer bar being assembled into a sealed IGU. Fine jets of argon gas filling the cavity between two glass lites, with black butyl primary seal visible along the edges and silicone secondary seal being applied by robotic arm. Background: continuous production line with multiple IGU panels at various stations. Industrial lighting from overhead with warm amber accent lighting on the glass creating subtle reflections. 25-degree camera angle from the operator viewing position, shallow depth of field focused on the central panel. Clean modern factory environment, visible safety barriers, pressure gauges, and gas supply lines. No humans in frame. 4K photorealistic, documentary-style, no text or watermarks.',
   author: DEFAULT_AUTHOR,
   readingTime: 16,
@@ -332,7 +332,7 @@ export const blogArticles: BlogArticle[] = [
 }, {
   slug: 'architectural-glass-manufacturing-guide',
   title: "Fabricación de Vidrio Arquitectónico: Guía Completa del Proceso de Compra",
-  excerpt: "Tres procesos de fabricación — templado, laminado y ensamblaje de UVA (Unidad de Vidrio Aislante) — transforman el vidrio recocido en bruto en cada producto arquitectónico. Una guía para el comprador sobre qué proceso produce qué, qué capacidades del proveedor son relevantes y cómo auditar una fábrica correctamente.",
+  excerpt: "Tres procesos de fabricación (templado, laminado y ensamblaje de DVH) convierten el vidrio recocido en bruto en todos los productos de vidrio arquitectónico. Un mapa para el comprador: qué proceso genera cada producto, qué capacidades del proveedor son relevantes y cómo auditar una fábrica correctamente.",
   targetKeyword: 'architectural glass manufacturing process',
   secondaryKeywords: ['glass manufacturing process', 'how is architectural glass made', 'glass fabrication process', 'glass production processes', 'architectural glass fabrication'],
   searchKeywords: ['architectural glass manufacturing', 'glass manufacturing process', 'glass fabrication', 'glass production processes', 'how is glass made', 'tempering lamination IGU', 'glass processing', 'glass factory process', 'tempering', 'lamination', 'IGU assembly', 'autoclave', 'glass furnace', 'glass pillar guide', 'glass manufacturing hub', '建筑玻璃生产', '建筑玻璃工艺', '玻璃深加工', '玻璃制造流程'],
@@ -341,7 +341,7 @@ export const blogArticles: BlogArticle[] = [
   category: 'Technical Guide' as const,
   tags: ["vidrio arquitectónico", 'manufacturing', 'tempering', 'lamination', 'IGU', "página pilar", "auditoría de proveedores"],
   heroImage: '/images/blog/architectural-glass-manufacturing-hero.webp',
-  heroImageAlt: "Interior de una fábrica moderna de vidrio arquitectónico con tres líneas de producción paralelas: horno de templado, autoclave de laminado y línea de ensamblaje de UVA, con grandes paneles de vidrio en distintas etapas de producción",
+  heroImageAlt: "Interior de una fábrica moderna de vidrio arquitectónico con tres líneas de producción paralelas: horno de templado, autoclave de laminado y línea de ensamblaje de DVH, con grandes paneles de vidrio en distintas etapas de producción",
   heroImagePrompt: 'Wide-angle industrial photography of a modern architectural glass factory interior. Three distinct production lines visible in parallel: left side a horizontal tempering furnace with a glowing orange glass panel inside visible through the operator window, center a large cylindrical lamination autoclave (door open, racked laminated panels inside with visible translucent PVB interlayer), right side an IGU assembly station with a technician robot arm applying silicone secondary seal to an insulated glass unit. High ceiling with industrial lighting, polished concrete floor, visible safety barriers and overhead crane rails. Warm amber accent lighting from the tempering furnace glow pooling on nearby surfaces. 20-degree camera angle from a mezzanine viewing position, deep depth of field showing all three lines in focus. Clean modern factory environment, no humans in frame. 4K photorealistic, documentary-style, no text or watermarks.',
   author: DEFAULT_AUTHOR,
   readingTime: 17,
@@ -482,7 +482,7 @@ export const blogArticles: BlogArticle[] = [
   articleType: 'buyer-guide' as const,
   cluster: 'application' as const,
   relatedProductSlugs: ['tempered-glass', 'laminated-glass', 'insulated-glass', 'low-e-glass', 'enameled-glass'],
-  tldr: ["Especifique el vidrio por zona de aplicación, no por producto. Cada una de las seis zonas (fachada / interior / barandilla de vidrio / mampara de ducha / claraboya / suelo) tiene su propia normativa, cargas y configuración estándar.", "Un programa de acristalamiento condensa toda una especificación en una sola línea de notación. Interpretarlo correctamente —especialmente el número de superficie (#2 vs #3) y el tipo de lámina intermedia (PVB (polivinil butiral) vs SGP (SentryGlas Plus))— es donde se concentra la mayoría de los errores de especificación.", "El flujo de decisión sigue una única dirección: aplicación → cargas → modo de fallo requerido → configuración → certificación. Partir de un producto y trabajar en sentido inverso produce fachadas sobrespecificadas y barandillas de vidrio infraespecificadas.", "El vidrio templado monolítico está restringido o prohibido en la mayoría de las aplicaciones de seguridad vital (barandilla de vidrio, claraboya, suelo) porque no ofrece retención alguna tras la rotura. La mampara de ducha es la única zona donde predomina.", "La UVA (Unidad de Vidrio Aislante) y la UVA (Unidad de Vidrio Aislante) con vidrio de baja emisividad (Low-E) dominan las zonas de fachada y cenitales, pero resultan explícitamente inadecuadas para aplicaciones de barandilla de vidrio, mampara de ducha y suelo. Cualquier \"UVA (Unidad de Vidrio Aislante)\" fuera de fachada o zona cenital es probablemente un error de especificación.", "Un proyecto típico contempla entre 3 y 5 referencias de vidrio diferenciadas. Un \"vidrio único de proyecto\" es casi siempre incorrecto: o sobrespecifica las particiones o infraespecifica las zonas críticas de seguridad."],
+  tldr: ["Especifique el vidrio por zona de aplicación, no por producto. Cada una de las seis zonas (fachada / interior / barandilla de vidrio / mampara de ducha / claraboya / suelo) tiene su propia normativa, cargas y configuración estándar.", "Un programa de acristalamiento condensa toda una especificación en una sola línea de notación. Interpretarlo correctamente —especialmente el número de superficie (#2 vs #3) y el tipo de lámina intermedia (PVB (polivinil butiral) vs SGP (SentryGlas Plus))— es donde se concentra la mayoría de los errores de especificación.", "El flujo de decisión sigue una única dirección: aplicación → cargas → modo de fallo requerido → configuración → certificación. Partir de un producto y trabajar en sentido inverso produce fachadas sobrespecificadas y barandillas de vidrio infraespecificadas.", "El vidrio templado monolítico está restringido o prohibido en la mayoría de las aplicaciones de seguridad vital (barandilla de vidrio, claraboya, suelo) porque no ofrece retención alguna tras la rotura. La mampara de ducha es la única zona donde predomina.", "El DVH (Vidrio Insulado) y el DVH de baja emisividad (Low-E) predominan en zonas de fachada y de cubierta, pero son explícitamente inadecuados para barandillas de vidrio, mamparas de ducha y aplicaciones de piso. Cualquier \"DVH\" fuera de fachada o cubierta es probablemente un error de especificación.", "Un proyecto típico contempla entre 3 y 5 referencias de vidrio diferenciadas. Un \"vidrio único de proyecto\" es casi siempre incorrecto: o sobrespecifica las particiones o infraespecifica las zonas críticas de seguridad."],
   buyerFaq: [{
     q: 'Can one factory supply all glass marks on a project, or do I need multiple vendors?',
     a: 'We can supply all five families (tempered, laminated, IGU, Low-E IGU, enameled) from the Wuhan plant for any project where the dimensions and quantities meet MOQ. The advantage of single-source is consistent certification paperwork, matched glass tint across marks (small colour differences between batches become visible when panels are adjacent), and consolidated shipping. For projects below 300 m² total, single-source is almost always more economical than multi-vendor.'
@@ -640,8 +640,8 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: '12mm-tempered-glass-specifications',
-  title: "Especificaciones del vidrio templado de 12 mm: peso, tamaño máximo y guía normativa",
-  excerpt: "Especificaciones completas del vidrio templado de 12 mm: peso de 30 kg/m², resistencia según ASTM C1048 y EN 12150, tamaño jumbo máximo (3,3 x 15 m) y límites de carga para barandillas de vidrio y puertas.",
+  title: "Vidrio templado de 12mm: peso, tamaño máximo, especificaciones y precio",
+  excerpt: "Especificaciones del vidrio templado de 12mm: peso de 30 kg/m2, tamaño jumbo máximo de 3.3x15m, límites de carga para barandilla de vidrio y escaparate, más precios FOB Wuhan 2026 y plazo de entrega de 10-15 días.",
   targetKeyword: '12mm tempered glass',
   secondaryKeywords: ['12mm toughened glass', '12mm tempered glass specifications', '12mm tempered glass max size', '12mm tempered glass price', '12mm safety glass'],
   searchKeywords: ['12mm tempered', '12mm tempered glass', '12mm toughened glass', '1/2 inch tempered glass', '12mm safety glass', '12 mm tempered', 'half inch tempered', 'tempered glass thickness', 'tempered glass panel size', 'tempered balustrade glass', 'GB 15763.2', 'ASTM C1048', 'EN 12150', 'ANSI Z97.1', '12\u6beb\u7c73\u94a2\u5316\u73bb\u7483', '12mm\u94a2\u5316\u73bb\u7483', '12\u539a\u94a2\u5316', '\u680f\u6746\u94a2\u5316\u73bb\u7483', '\u94a2\u5316\u539a\u5ea6'],
@@ -691,7 +691,7 @@ export const blogArticles: BlogArticle[] = [
   articleType: 'buyer-guide' as const,
   cluster: 'product',
   relatedProductSlugs: ['laminated-glass', 'tempered-glass', 'insulated-glass'],
-  tldr: ["En un laminado transparente 6-0,76-6, el PVB (polivinil butiral) representa aproximadamente el 15 por ciento del costo FOB. Al cambiar a SGP (SentryGlas Plus) de 1,52 mm, la lámina intermedia sube al 35-40 por ciento del laminado terminado.", "SGP aporta tres ventajas que el PVB (polivinil butiral) no puede ofrecer a ningún espesor: 100 veces el módulo cortante (acción compuesta), horas de retención tras la rotura y durabilidad en bordes expuestos en climas húmedos.", "SGP (SentryGlas Plus) no es una mejora acústica. El PVB (polivinil butiral) estándar supera al SGP en STC (Clase de Transmisión Sonora) con la misma composición; el PVB acústico supera a ambos.", "Combine PVB (polivinil butiral) y SGP (SentryGlas Plus) en el mismo proyecto. UVA (Unidad de Vidrio Aislante) de fachada y particiones interiores: PVB. Barandillas de vidrio, elementos en voladizo y detalles de borde expuesto: SGP.", "El sellado de bordes, la corrección de delaminaciones y la ventaja en herrajes que ofrecen las composiciones más delgadas con SGP (SentryGlas Plus) son líneas de coste ocultas que alteran silenciosamente el cálculo del ciclo de vida.", "Criterio de decisión: si la aplicación es estructural o crítica para la seguridad, si el borde queda expuesto o si la garantía es de 10 años o más, SGP (SentryGlas Plus) gana en coste de ciclo de vida aunque el PVB (polivinil butiral) gane en el día 0."],
+  tldr: ["En un laminado transparente 6-0,76-6, el PVB (polivinil butiral) representa aproximadamente el 15 por ciento del costo FOB. Al cambiar a SGP (SentryGlas Plus) de 1,52 mm, la lámina intermedia sube al 35-40 por ciento del laminado terminado.", "SGP aporta tres ventajas que el PVB (polivinil butiral) no puede ofrecer a ningún espesor: 100 veces el módulo cortante (acción compuesta), horas de retención tras la rotura y durabilidad en bordes expuestos en climas húmedos.", "SGP (SentryGlas Plus) no es una mejora acústica. El PVB (polivinil butiral) estándar supera al SGP en STC (Clase de Transmisión Sonora) con la misma composición; el PVB acústico supera a ambos.", "Combine PVB (polivinil butiral) y SGP (SentryGlas Plus) en el mismo proyecto. DVH de fachada y particiones interiores: PVB. Barandilla de vidrio, cubiertas y detalles de borde abierto: SGP.", "El sellado de bordes, la corrección de delaminaciones y la ventaja en herrajes que ofrecen las composiciones más delgadas con SGP (SentryGlas Plus) son líneas de coste ocultas que alteran silenciosamente el cálculo del ciclo de vida.", "Criterio de decisión: si la aplicación es estructural o crítica para la seguridad, si el borde queda expuesto o si la garantía es de 10 años o más, SGP (SentryGlas Plus) gana en coste de ciclo de vida aunque el PVB (polivinil butiral) gane en el día 0."],
   buyerFaq: [{
     q: "What is the MOQ for SGP vs PVB laminated glass export orders?",
     a: "Standard PVB laminated runs at 100 m2 MOQ. SGP is 200 m2 because the material is often stock-limited and the autoclave cycle is longer. Below those thresholds the per-m2 price steps up for both."
@@ -716,14 +716,14 @@ export const blogArticles: BlogArticle[] = [
 }, {
   slug: 'jumbo-architectural-glass-panels',
   title: "Paneles de Vidrio Arquitectónico Jumbo: Capacidad, Especificaciones y Aprovisionamiento para Construcciones de 3 m x 15 m",
-  excerpt: "El vidrio jumbo comienza donde la mayoría de las fábricas ya no pueden producir. Una guía técnica sobre los límites físicos de los paneles sobredimensionados de vidrio templado, vidrio laminado y vidrio aislante; los cuatro requisitos críticos que filtran el conjunto global de proveedores; la realidad del transporte desde el puerto hasta la grúa; y la solicitud de cotización de 10 campos que evita que una fachada emblemática se desvíe del presupuesto. Redactada desde una línea en Wuhan que opera diariamente con templado y laminado en seco a 3 m x 15 m.",
+  excerpt: "El vidrio jumbo comienza donde la mayoría de las fábricas no pueden producir. Una guía basada en capacidades sobre los límites físicos de los paneles grandes de vidrio templado, laminado e insulado, las cuatro barreras críticas que filtran el conjunto global de proveedores, la realidad del transporte desde el puerto hasta la grúa y la solicitud de cotización de 10 campos que evita que una fachada emblemática se desvíe del presupuesto. Escrito desde una línea en Wuhan que opera a diario con templado y laminado en seco de 3 m x 15 m.",
   targetKeyword: 'jumbo architectural glass panels',
   secondaryKeywords: ['oversized tempered glass', 'large format glass panels', 'jumbo tempered glass size', 'maximum glass panel size', '3.3.3m x 15m glass', 'oversized architectural glass'],
   searchKeywords: ['jumbo glass', 'jumbo architectural glass', 'oversized glass panels', 'oversized tempered glass', 'large format glass', 'maximum tempered glass size', 'jumbo laminated glass', 'jumbo IGU', 'oversized IG unit', 'jumbo furnace', 'large architectural glass panels', '3.3.3m x 15m glass', '3000 x 15000 mm glass', 'ultra-jumbo glass', '\u8d85\u5927\u73bb\u7483', '\u8d85\u5927\u5c3a\u5bf8\u94a2\u5316\u73bb\u7483', '\u5de8\u578b\u73bb\u7483\u5e55\u5899', '\u5f02\u578b\u8d85\u5927\u5939\u80f6\u73bb\u7483'],
   publishDate: '2026-10-22',
   updatedDate: '2026-10-22',
   category: 'Product Knowledge' as const,
-  tags: ["vidrio templado", "vidrio laminado", "vidrio aislante", "vidrio jumbo", "vidrio sobredimensionado", 'procurement', "análisis técnico de producto"],
+  tags: ["vidrio templado", "vidrio laminado", "vidrio insulado", "vidrio jumbo", "vidrio sobredimensionado", 'procurement', "análisis técnico de producto"],
   heroImage: '/images/blog/jumbo-architectural-glass-panels-hero.webp',
   heroImageAlt: "Fotografía industrial de un panel de vidrio arquitectónico jumbo templado de 3 m por 15 m siendo izado verticalmente por un equipo de grúa de techo desde un horno de templado jumbo en una fábrica moderna",
   heroImagePrompt: "Wide-angle industrial photography inside a modern jumbo glass tempering plant. Centerpiece: a single 3 m x 15 m ultra-large tempered architectural glass panel suspended vertically by an overhead gantry crane with specialized vacuum-cup lifting rig gripping the top edge. Panel appears pristine with a subtle warm reflection catching rim-light from the still-visible furnace glow in the background. Scale is emphasized by a human-less environment with proportional industrial elements: the panel visibly reaches from near the polished concrete floor to several meters below the high factory ceiling. Behind the panel, the open end of a horizontal roller-hearth jumbo tempering furnace is visible, interior still radiating warm orange glow from heating elements. Overhead ceiling-mounted crane rail runs the full length of the frame. Industrial lighting with warm amber accent from the furnace creating subtle highlights across the glass surface and polished concrete floor. 25-degree camera angle from mezzanine viewing position, deep depth of field keeping both the panel and the furnace in focus. Clean modern factory environment, no humans in frame, no visible text or watermarks. 4K photorealistic, documentary industrial photography style, museum-exhibit quality lighting.",
@@ -737,7 +737,7 @@ export const blogArticles: BlogArticle[] = [
   articleType: 'buyer-guide' as const,
   cluster: 'product',
   relatedProductSlugs: ['tempered-glass', 'laminated-glass', 'insulated-glass'],
-  tldr: ["Jumbo no es un único umbral. El monolítico templado pasa a jumbo a partir de 2,6 x 5 m; el vidrio laminado, a partir de 2,5 x 6 m; y la UVA (Unidad de Vidrio Aislante) sellada, a partir de 2,5 x 4 m. Mezclarlos en la solicitud de cotización equivale a recibir tres respuestas negativas distintas.", "Cuatro requisitos críticos filtran la capacidad jumbo a nivel global: el horno de templado, el autoclave de laminado, la línea de ensamblaje de vidrio aislante y el transporte. Si falla cualquiera de ellos, el panel queda bloqueado.", "La capacidad de Sincere Glass en Wuhan es: templado a 3 x 15 m, autoclave de laminado en seco a 3 x 15 m y vidrio aislante sellado a 3 x 6 m. Por encima de 3 x 15 m, el número de proveedores a nivel global se reduce a pocas centenas.", "El transporte raramente representa un cuello de botella para el vidrio jumbo. El contenedor high-cube de 40 pies admite hasta 11,8 m en el lado más largo; el flat rack cubre 12 m; el transporte a granel gestiona el resto. Los proyectos se bloquean primero por la manipulación en puerto y el acceso de la grúa en obra.", "Tres modos de fallo se vuelven críticos a escala jumbo: rotura térmica por enfriamiento rápido desigual, distorsión por onda de rodillo y fluencia de bordes en el laminado. Los sistemas de calidad del proveedor que detectan estos problemas son los que superan el período de garantía.", "En una RFQ, las cinco preguntas de confirmación explícita que una fábrica con capacidad jumbo debe responder en su primera respuesta constituyen el filtro de preselección. Un proveedor que esquiva la primera pregunta no está preparado para vidrio jumbo."],
+  tldr: ["Jumbo no es un solo umbral. El vidrio templado monolítico pasa a jumbo por encima de 2.6 x 5 m, el laminado por encima de 2.5 x 6 m, y la unidad de vidrio insulado (DVH) sellada por encima de 2.5 x 4 m. Mézclelos en una cotización y obtendrá tres respuestas negativas distintas.", "Cuatro filtros críticos determinan la capacidad jumbo a nivel global: la envolvente del horno de templado, el autoclave de laminado, la línea de ensamblaje de DVH y el transporte. Si falla uno solo, el panel queda bloqueado.", "La envolvente de Sincere Wuhan es de 3 x 15 m para templado, 3 x 15 m para el autoclave de laminado en seco y 3 x 6 m para DVH sellado. Más allá de 3 x 15 m, el número de proveedores a nivel global se reduce a unos pocos cientos.", "El transporte raramente representa un cuello de botella para el vidrio jumbo. El contenedor high-cube de 40 pies admite hasta 11,8 m en el lado más largo; el flat rack cubre 12 m; el transporte a granel gestiona el resto. Los proyectos se bloquean primero por la manipulación en puerto y el acceso de la grúa en obra.", "Tres modos de fallo se vuelven críticos a escala jumbo: rotura térmica por enfriamiento rápido desigual, distorsión por onda de rodillo y fluencia de bordes en el laminado. Los sistemas de calidad del proveedor que detectan estos problemas son los que superan el período de garantía.", "En una RFQ, las cinco preguntas de confirmación explícita que una fábrica con capacidad jumbo debe responder en su primera respuesta constituyen el filtro de preselección. Un proveedor que esquiva la primera pregunta no está preparado para vidrio jumbo."],
   buyerFaq: [{
     q: "What is the MOQ for jumbo architectural glass export orders?",
     a: "Standard jumbo tempered monolithic MOQ is 50 m2 at our Wuhan plant. Jumbo laminated runs 100 m2 MOQ. Jumbo sealed IGU is 150 m2. Below those thresholds the per-m2 price steps up because jumbo-line setup and furnace-fill-factor costs cannot be amortized across the order."
@@ -761,8 +761,8 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: "architectural-glass-specification-guide",
-  title: "Especificaciones de Vidrio Arquitectónico: Guía de Especificación en 6 Pasos",
-  excerpt: "Redacte especificaciones de vidrio arquitectónico a prueba de errores. Compare tolerancias según ASTM C1048 y EN 12150, límites de espesor de hasta 3,3×15 m y formatos de programas de acristalamiento.",
+  title: "Especificación de Vidrio Arquitectónico: Especificaciones, Dimensiones y Guía de Cotización",
+  excerpt: "Especifique vidrio arquitectónico sin errores: tolerancias ASTM/EN, límites de espesor de 4-19mm hasta 3.3x15m, formato de cuadro de acristalamiento y consejos de cotización de la fábrica de Wuhan.",
   targetKeyword: "architectural glass specification",
   secondaryKeywords: ["how to specify architectural glass", "architectural glass spec sheet", "glass specification guide", "architectural glass specifications", "custom architectural glass specification"],
   searchKeywords: ["architectural glass specification", "architectural glass spec", "how to specify glass", "glass spec sheet", "glass specification template", "architectural glass RFQ", "glass code", "glass makeup code", "glass stackup", "specification pillar", "6T+12A+6T Low-E", "SGP PVB IGU specification", "architectural glass tolerance", "glass surface position", "Low-E#2 Low-E#3", "GB 15763 EN 12150 ASTM E1300", "glass specification jurisdiction", "glass specification capability envelope", "custom architectural glass", "architectural glass procurement", "jumbo panel specification", "glass specification pitfalls", "glass specification checklist", "glass takeoff schedule", "glazing schedule", "\u5efa\u7b51\u73bb\u7483 \u89c4\u683c\u4e66", "\u73bb\u7483 \u89c4\u683c \u6307\u5357", "\u73bb\u7483 \u89c4\u683c \u6a21\u677f", "\u73bb\u7483 \u914d\u7f6e \u7f16\u7801", "\u73bb\u7483 \u89c4\u683c \u8bbe\u8ba1"],
@@ -874,8 +874,8 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: "spandrel-glass-guide",
-  title: "Guía de Vidrio Spandrel: Frita Cerámica, ASTM C1048 y Especificaciones",
-  excerpt: "Prevenga la rotura térmica y el desajuste de color en el vidrio spandrel de fachada. Compare frita cerámica frente a película opacificante, especificaciones de vidrio semitemplado y requisitos de retención ante caída.",
+  title: "Vidrio Spandrel: Frita Cerámica, Estrés Térmico y Especificaciones de Fachada",
+  excerpt: "Evite la rotura térmica y el desajuste de color en el vidrio spandrel de fachada. Comparamos frita cerámica frente a película opacificante, especificaciones de vidrio termofortalecido frente a vidrio templado, y cajas de sombra.",
   targetKeyword: "spandrel glass",
   secondaryKeywords: ["spandrel glass thickness", "spandrel vs vision glass", "shadow box vs spandrel", "ceramic frit spandrel", "spandrel panel construction"],
   searchKeywords: ["spandrel glass", "spandrel glass thickness", "spandrel vs vision glass", "shadow box vs spandrel", "ceramic frit spandrel", "opacifier spandrel glass", "spandrel glass heat soak", "spandrel panel construction", "spandrel color matching", "spandrel facade", "幕墙非视觉区玻璃", "彩釉背衬玻璃", "层间玻璃"],
@@ -927,7 +927,7 @@ export const blogArticles: BlogArticle[] = [
     name: "Albar",
     title: "Responsable Técnico"
   },
-  tldr: ["El vidrio extraclaro reduce el contenido de óxido de hierro del 0,10–0,15 % a menos del 0,01 %, lo que elimina el tinte verdoso y eleva la transmisión luminosa de aproximadamente el 83 al 91 %.", "La regla de decisión es sencilla: un espesor superior a 10 mm, cantos expuestos sin marco o la necesidad de fidelidad cromática detrás del vidrio justifican el uso de vidrio extraclaro. El vidrio de visión de fachada delgado visto desde lejos generalmente no lo justifica.", "Prevea una prima de precio del 30 al 100 % sobre el vidrio flotado transparente estándar, que se amplía en espesores menores y se reduce en tamaños vidrio jumbo. Un pedido de 500 m² de fachada en vidrio templado supone un incremento del coste total de aproximadamente el 40 al 60 %.", "El vidrio extraclaro se comercializa bajo marcas como Starphire, Optiwhite, UltraClear y Diamant, pero el producto genérico de fabricantes reconocidos ofrece un rendimiento óptico esencialmente idéntico a menor coste.", "Nuestra fábrica de 20.000 m² en Wuhan procesa substrato de vidrio extraclaro en las mismas líneas de templado, laminado y ensamblaje de UVA que el vidrio flotado transparente estándar, incluidos paneles vidrio jumbo de hasta 3,3 × 15 metros."],
+  tldr: ["El vidrio extraclaro reduce el contenido de óxido de hierro del 0,10–0,15 % a menos del 0,01 %, lo que elimina el tinte verdoso y eleva la transmisión luminosa de aproximadamente el 83 al 91 %.", "La regla de decisión es sencilla: un espesor superior a 10 mm, cantos expuestos sin marco o la necesidad de fidelidad cromática detrás del vidrio justifican el uso de vidrio extraclaro. El vidrio de visión de fachada delgado visto desde lejos generalmente no lo justifica.", "Prevea una prima de precio del 30 al 100 % sobre el vidrio flotado transparente estándar, que se amplía en espesores menores y se reduce en tamaños vidrio jumbo. Un pedido de 500 m² de fachada en vidrio templado supone un incremento del coste total de aproximadamente el 40 al 60 %.", "El vidrio extraclaro se comercializa bajo marcas como Starphire, Optiwhite, UltraClear y Diamant, pero el producto genérico de fabricantes reconocidos ofrece un rendimiento óptico esencialmente idéntico a menor coste.", "Nuestra fábrica de 20,000 m2 en Wuhan procesa sustrato de vidrio extraclaro en las mismas líneas de templado, laminado y DVH (Vidrio Insulado) que el vidrio transparente estándar, incluidos paneles de vidrio jumbo de hasta 3.3 por 15 metros."],
   buyerFaq: [{
     q: "What is the typical MOQ for low iron glass from a Chinese manufacturer?",
     a: "Export MOQ for low iron glass is usually higher than standard clear because of smaller production batches. Expect 100 m2 minimum for stock thicknesses and 200 to 500 m2 for non-stock thicknesses or jumbo sizes. Our Wuhan facility can run low iron on standard tempering lines, so MOQ is 100 m2 for processed low iron tempered or laminated."
@@ -966,7 +966,7 @@ export const blogArticles: BlogArticle[] = [
     name: "Li Cheng",
     url: "https://sincereglass.com/about",
     title: "CEO en Sincere Glass",
-    bio: "Director General de Sincere Glass con más de 10 años en vidrio arquitectónico. Supervisa la producción y la calidad en nuestra instalación de 20,000 m² en Wuhan.",
+    bio: "Director General de Sincere Glass con más de 10 años en vidrio arquitectónico. Supervisa la producción y la calidad en nuestra instalación de 20,000 m² en Wuhan."
   },
   readingTime: 13,
   featured: false,
@@ -984,17 +984,17 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'insulated-glass-complete-guide',
-  title: "Vidrio Insulado y Doble Acristalamiento (DVH): Guía Técnica",
-  excerpt: "Guía de fábrica sobre vidrio insulado (DVH/IGU): control solar (SHGC), argón 90%, doble sello, formatos hasta 3.3x15m y calidad 3C desde Wuhan, China.",
+  title: "Guía de Vidrio Insulado (DVH): FS, Especificaciones y 25 Años de Vida Útil",
+  excerpt: "Guía completa de especificaciones de vidrio insulado (DVH) de nuestra fábrica de Wuhan: configuraciones doble vs. triple, control solar con FS bajo, relleno de argón, límites de 3.3x15m y control de calidad 3C.",
   targetKeyword: 'insulated glass complete guide',
-  secondaryKeywords: ['insulated glass unit guide', 'igu specification', 'double glazing complete guide', 'insulated glass performance'],
+  secondaryKeywords: ["insulated glazing", 'insulated glass unit guide', 'igu specification', 'double glazing complete guide', 'insulated glass performance'],
   searchKeywords: ['insulated glass', 'insulated glass unit', 'IGU', 'double glazed unit', 'DGU', 'insulated glazing guide', 'igu specification guide', 'double pane glass guide', 'triple pane igu', 'argon filled igu', 'low-e igu', 'igu u-value', 'igu shgc', 'warm edge spacer', 'dual seal igu', 'IGU', 'DGU', 'U-value', 'SHGC', 'STC', '中空玻璃', '中空玻璃规格', '中空玻璃完整指南'],
   publishDate: '2026-11-04',
   updatedDate: '2026-11-04',
   category: 'Product Knowledge' as const,
-  tags: ["vidrio aislante", 'IGU', 'specifications', 'performance', "guía completa", "análisis técnico de producto"],
+  tags: ["vidrio insulado", 'IGU', 'specifications', 'performance', "guía completa", "análisis técnico de producto"],
   heroImage: '/images/blog/insulated-glass-complete-guide-hero.webp',
-  heroImageAlt: "Vista en sección transversal de una unidad de vidrio aislante de doble sellado con perfil separador de borde cálido y recubrimiento de baja emisividad visible en la superficie interior de la hoja exterior",
+  heroImageAlt: "Vista en corte de una unidad de vidrio insulado (DVH) con doble sello, perfil separador de borde cálido y recubrimiento Low-E visible en la superficie interior de la hoja exterior",
   heroImagePrompt: "Macro architectural photography of a vertical cross-section sample of a dual-sealed insulated glass unit mounted on a dark polished concrete plinth. Build-up visible edge-on: 6mm clear tempered outer lite, 12mm argon-filled cavity with grey warm-edge spacer bar, 6mm tempered inner lite with faint bluish Low-E coating sheen on surface 3. Dual seal clearly visible: inner PIB primary seal (thin black band) and outer silicone secondary seal (wider grey band). Soft overhead studio lighting with warm amber #DAA745 rim light raking across the top edge revealing the coating sheen. Dark #1C1F26 background, shallow depth of field focused on the seal zone. 16:9 cinematic composition, 20-degree slight-above camera angle. No humans, no text, no logos. 4K photorealistic, museum-exhibit quality, documentary industrial style.",
   author: DEFAULT_AUTHOR,
   readingTime: 18,
@@ -1009,20 +1009,20 @@ export const blogArticles: BlogArticle[] = [
   translations: {},
   changelog: [{
     date: '2026-11-04',
-    note: "Publicación inicial — guía completa de Vidrio Aislante en el clúster de Análisis en Profundidad de Productos"
+    note: "Publicación inicial — guía completa de Vidrio Insulado en el clúster de Análisis Profundo de Productos"
   }]
 }, {
   slug: 'double-pane-vs-triple-pane-glass',
   title: "Vidrio de Doble Hoja vs Triple Hoja: ¿Realmente Vale la Pena el Cambio?",
-  excerpt: "Factor U 50% menor, costo 65% mayor, peso 50% superior. Cuándo el triple acristalamiento resulta rentable, cuándo no, y los 7 compromisos que nadie incluye en los catálogos. Matriz de decisión por zona climática desde una línea de producción de UVA (Unidad de Vidrio Aislante) en Wuhan.",
+  excerpt: "Factor U un 50% más bajo, costo un 65% más alto, peso un 50% mayor. Cuándo el triple acristalamiento se amortiza, cuándo no, y las 7 contrapartidas que ningún folleto menciona. Matriz de decisión por zona climática desde una línea de DVH en Wuhan.",
   targetKeyword: 'triple pane windows',
   secondaryKeywords: ['double pane vs triple pane', 'triple pane glass', 'triple glazing vs double glazing', 'triple glazed windows', 'is triple pane worth it'],
   searchKeywords: ['double pane vs triple pane', 'triple pane windows', 'triple glazing', 'triple pane glass', 'triple glazed windows', 'triple pane IGU', 'is triple pane worth it', 'triple pane cost', 'IGU', 'U-factor', 'argon fill', 'Low-E coating', 'warm-edge spacer', 'Passive House windows', 'IECC climate zone', '\u4e09\u5c42\u4e2d\u7a7a\u73bb\u7483', '\u4e09\u5c42\u73bb\u7483 \u53cc\u5c42\u73bb\u7483', '\u4e09\u5c42\u4e2d\u7a7a \u53cc\u5c42\u4e2d\u7a7a'],
   publishDate: '2026-11-09',
   category: 'Buyer Guide' as const,
-  tags: ["vidrio aislante", 'IGU', "triple hoja", "doble hoja", 'U-factor', "comparación de vidrio", "Casa pasiva"],
+  tags: ["vidrio insulado", 'IGU', "triple hoja", "doble hoja", 'U-factor', "comparación de vidrio", "Casa pasiva"],
   heroImage: '/images/blog/double-pane-vs-triple-pane-hero.webp',
-  heroImageAlt: "Comparación en sección transversal de una UVA (Unidad de Vidrio Aislante) de doble hoja y una de triple hoja sobre hormigón oscuro pulido, con perfiles separadores, recubrimientos de baja emisividad (Low-E) y cavidades rellenas de argón",
+  heroImageAlt: "Comparación en corte transversal de una DVH de doble hoja y una de triple hoja sobre concreto pulido oscuro, mostrando perfiles separadores, recubrimientos Low-E y cavidades rellenas de argón",
   heroImagePrompt: "Studio product photography: two architectural glass IGU cross-sections side by side on polished dark concrete. Left: double pane IGU (two 4mm clear glass lites separated by one 12mm aluminum spacer bar with visible desiccant, argon-filled cavity, subtle gold Low-E coating on surface 3). Right: triple pane IGU (three 4mm clear glass lites separated by two 12mm aluminum spacer bars, two argon cavities, subtle Low-E coatings on surfaces 2 and 5 giving double gold-tinted sheen). Both samples lit from above-left with warm amber accent lighting raking across the glass edges highlighting the spacer bars. 25-degree slightly-elevated camera angle. Shallow depth of field focused on both cross-sections simultaneously. Clean dark grey background, no humans, no text, no brand logos. 16:9 cinematic composition. 4K photorealistic, museum-exhibit quality, documentary industrial photography style.",
   author: DEFAULT_AUTHOR,
   readingTime: 13,
@@ -1038,20 +1038,20 @@ export const blogArticles: BlogArticle[] = [
   translations: {},
   changelog: [{
     date: '2026-11-09',
-    note: "Publicación inicial - artículo satélite del clúster de vidrio aislante bajo el Pilar #26"
+    note: "Publicación inicial - artículo del clúster de Vidrio Insulado bajo el Pilar #26"
   }]
 }, {
   slug: 'argon-vs-krypton-gas-fill-igu',
-  title: "Relleno de argón vs. relleno de criptón en UVA (Unidad de Vidrio Aislante): cuándo el sobreprecio se recupera y cuándo no",
-  excerpt: "El argón gana el 95 % de las decisiones de relleno gaseoso en UVA. El criptón justifica su sobreprecio 10x solo cuando la cavidad debe mantenerse por debajo de 10 mm. Un análisis de fábrica sobre conductividad térmica, física del ancho de cavidad, tasas de fuga y el cálculo del retorno de inversión a 25 años.",
+  title: "Relleno de Gas Argón vs. Criptón para DVH: Cuándo se Amortiza el Costo Adicional y Cuándo No",
+  excerpt: "El argón gana el 95% de las decisiones de relleno de gas en DVH. El criptón justifica su sobreprecio de 10x solo cuando la cavidad debe mantenerse por debajo de 10mm. Un desglose de fábrica sobre conductividad térmica, física del ancho de cavidad, tasas de fuga y el cálculo de ROI a 25 años.",
   targetKeyword: 'argon gas windows',
   secondaryKeywords: ['krypton gas windows', 'argon vs krypton', 'igu gas fill', 'gas filled windows', 'argon filled double glazing'],
   searchKeywords: ['argon gas windows', 'krypton gas windows', 'argon vs krypton', 'IGU gas fill', 'gas filled IGU', 'argon filled double glazing', 'krypton gas fill', 'IGU argon fill rate', 'noble gas fill IGU', 'IGU', 'U-factor', 'EN 1279-3', 'EN 673', 'Low-E', 'warm edge spacer', 'Passive House windows', 'thermal conductivity gas fill', '\u6c29\u6c14\u4e2d\u7a7a\u73bb\u7483', '\u6c2a\u6c14\u4e2d\u7a7a\u73bb\u7483', '\u60f0\u6027\u6c14\u4f53 \u4e2d\u7a7a'],
   publishDate: '2026-11-11',
   category: 'Technical Guide' as const,
-  tags: ["vidrio aislante", 'IGU', 'argon', 'krypton', "relleno de gas", 'U-factor', 'EN 1279'],
+  tags: ["vidrio insulado", 'IGU', 'argon', 'krypton', "relleno de gas", 'U-factor', 'EN 1279'],
   heroImage: '/images/blog/argon-vs-krypton-gas-fill-hero.webp',
-  heroImageAlt: "Vista en corte de dos secciones transversales de UVA (Unidad de Vidrio Aislante) en paralelo sobre hormigón oscuro pulido, una etiquetada con un resplandor ámbar de relleno de argón y la otra con un resplandor esmeralda de relleno de criptón, mostrando perfiles separadores de aluminio y recubrimientos de baja emisividad (Low-E) en las superficies interiores",
+  heroImageAlt: "Vista en corte de dos secciones transversales de DVH lado a lado sobre concreto pulido oscuro, una etiquetada con el resplandor ámbar del relleno de argón y la otra con el resplandor verde esmeralda del relleno de criptón, mostrando perfiles separadores de aluminio y recubrimientos Low-E en las superficies internas",
   heroImagePrompt: "Studio product photography: two architectural IGU cross-sections side by side on polished dark concrete. Left sample: a 4mm-12mm-4mm insulated glass unit with argon fill rendered as subtle amber glow inside the cavity, visible aluminum spacer bar with desiccant beads, dual seal black PIB primary and translucent silicone secondary, subtle gold Low-E coating on inner surface. Right sample: a 4mm-8mm-4mm insulated glass unit with krypton fill rendered as subtle emerald glow inside the cavity, narrower cavity width clearly visible, same spacer and seal construction, subtle gold Low-E coating. Both samples lit from above-left with warm amber accent lighting raking across the glass edges highlighting the spacer bars and desiccant beads. 25-degree slightly-elevated camera angle. Shallow depth of field focused precisely on both cross-sections simultaneously. Clean dark #1C1F26 background, no humans, no text, no brand logos. 16:9 cinematic composition. 4K photorealistic, museum-exhibit quality, documentary industrial photography style.",
   author: DEFAULT_AUTHOR,
   readingTime: 13,
@@ -1066,9 +1066,9 @@ export const blogArticles: BlogArticle[] = [
   translations: {},
   changelog: [{
     date: '2026-11-11',
-    note: "Publicación inicial - artículo satélite W2-#7 del clúster de vidrio aislante"
+    note: "Publicación inicial - clúster W2-#7 sobre Vidrio Insulado (artículo satélite)"
   }],
-  tldr: ["El relleno de argón es la opción correcta para el 95% de los pedidos de UVA (Unidad de Vidrio Aislante). Especifique un mínimo del 90% con una anchura de cámara de 12-16mm.", "El relleno de criptón solo justifica la prima de 10x cuando la cámara debe mantenerse por debajo de 10mm — como en una rehabilitación Passive House o un muro cortina de perfil delgado.", "El criptón se optimiza a 8-10mm; el argón se optimiza a 14-16mm. A 20mm ambos ofrecen el mismo valor U.", "Toda UVA (Unidad de Vidrio Aislante) tiene pérdidas. El doble sello con PIB primario y silicona secundaria alcanza una pérdida de argón de 0,3-0,7% anual conforme a EN 1279-3.", "El xenón es térmicamente superior y comercialmente irrelevante — su coste se justifica mejor frente a un recubrimiento de baja emisividad (Low-E) mejorado o una hoja adicional."],
+  tldr: ["El argón es el relleno adecuado para el 95% de los pedidos de DVH (Vidrio Insulado). Especifique un mínimo del 90% con una cámara de 12-16mm de ancho.", "El relleno de criptón solo justifica la prima de 10x cuando la cámara debe mantenerse por debajo de 10mm — como en una rehabilitación Passive House o un muro cortina de perfil delgado.", "El criptón se optimiza a 8-10mm; el argón se optimiza a 14-16mm. A 20mm ambos ofrecen el mismo valor U.", "Todo DVH (Vidrio Insulado) presenta fugas. Un doble sello con sello primario de PIB y sello secundario de silicona logra una pérdida de argón de 0.3-0.7% anual según EN 1279-3.", "El xenón es térmicamente superior y comercialmente irrelevante — su coste se justifica mejor frente a un recubrimiento de baja emisividad (Low-E) mejorado o una hoja adicional."],
   buyerFaq: [{
     q: 'What is your MOQ for krypton-filled IGU?',
     a: 'Minimum 50 m2 per spec per order for krypton fill, due to batch economics of noble gas handling. Argon has no krypton-related MOQ - it runs on our standard IGU line.'
@@ -1090,7 +1090,7 @@ export const blogArticles: BlogArticle[] = [
   updatedDate: "2026-11-24",
   // SG-GSC-OPT-202611-V1:u-factor-and-shgc-explained
   category: 'Technical Guide' as const,
-  tags: ["vidrio aislante", 'U-factor', 'SHGC', 'Low-E', "rendimiento de la ventana", "código de eficiencia energética"],
+  tags: ["vidrio insulado", 'U-factor', 'SHGC', 'Low-E', "rendimiento de la ventana", "código de eficiencia energética"],
   heroImage: '/images/blog/u-factor-and-shgc-explained-hero.webp',
   heroImageAlt: "Una hoja de vidrio arquitectónico sobre hormigón pulido oscuro, la mitad izquierda bañada por un sol cálido y bajo que sugiere ganancia de calor solar, la mitad derecha fría con un leve brillo dorado de vidrio de baja emisividad (Low-E) que sugiere retención de calor",
   heroImagePrompt: "Studio product photography: a single large architectural insulated glass pane standing upright on polished dark concrete, lit so that the left half is raked by warm amber low-angle sunlight suggesting solar heat gain through the glass, while the right half sits in cool blue shadow with a faint breath of condensation fog near the base suggesting heat held inside. A subtle gold Low-E coating sheen runs across the whole pane. Visible slim aluminum spacer bar and dual seal at the bottom edge showing it is an insulated glass unit. 25-degree slightly elevated camera angle, shallow depth of field on the glass surface, dramatic split warm and cool lighting. Clean dark #1C1F26 background, no humans, no text, no brand logos, no label graphics. 16:9 cinematic composition. 4K photorealistic, museum-exhibit quality, documentary industrial photography style.",
@@ -1107,20 +1107,20 @@ export const blogArticles: BlogArticle[] = [
   translations: {},
   changelog: [{
     date: '2026-11-12',
-    note: "Publicación inicial - Artículo técnico del clúster de vidrio aislante (W2-8): factor U + FS (Factor Solar)"
+    note: "Publicación inicial - artículo técnico satélite del clúster de vidrio insulado (W2-8): factor U + FS"
   }]
 }, {
   slug: 'insulated-glass-spacer-warm-edge-vs-aluminum',
-  title: "Perfil Separador en Vidrio Aislante: Borde Cálido vs Aluminio, y Cuándo Vale la Pena la Mejora",
+  title: "Perfil Separador de Vidrio Insulado: Borde Cálido vs. Aluminio, y Cuándo Conviene la Mejora",
   excerpt: "El perfil separador determina qué tan frío se pone el borde del vidrio. El borde cálido eleva el borde unos pocos grados Celsius, reduciendo la condensación y mejorando el valor U de la ventana completa. Una guía de fábrica sobre valores psi, las cuatro familias de borde cálido y cuál especificar según el clima.",
   targetKeyword: 'insulated glass spacer',
   secondaryKeywords: ['warm edge spacer', 'aluminum spacer bar', 'warm edge vs aluminum', 'igu spacer bar', 'spacer bar conductivity'],
   searchKeywords: ['insulated glass spacer', 'warm edge spacer', 'aluminum spacer bar', 'warm edge vs aluminum', 'igu spacer', 'spacer bar', 'TGI spacer', 'TPS spacer', 'foam spacer', 'stainless steel spacer', 'psi value spacer', 'edge of glass temperature', 'warm edge condensation', '\u4e2d\u7a7a\u73bb\u7483\u95f4\u9694\u6761', '\u6696\u8fb9\u95f4\u9694\u6761', '\u94dd\u95f4\u9694\u6761'],
   publishDate: '2026-11-14',
   category: 'Technical Guide' as const,
-  tags: ["vidrio aislante", 'IGU', 'spacer', "borde cálido", 'condensation', "puente térmico"],
+  tags: ["vidrio insulado", 'IGU', 'spacer', "borde cálido", 'condensation', "puente térmico"],
   heroImage: '/images/blog/insulated-glass-spacer-warm-edge-vs-aluminum-hero.webp',
-  heroImageAlt: "Macrocorte transversal del borde de una unidad de vidrio aislante que muestra el perfil separador, el desecante y el doble sello entre dos hojas de vidrio sobre fondo oscuro",
+  heroImageAlt: "Macrofotografía de corte transversal del borde de una unidad de vidrio insulado (DVH), mostrando el perfil separador, el desecante y el doble sello entre dos hojas de vidrio sobre fondo oscuro",
   author: DEFAULT_AUTHOR,
   cluster: 'technical' as const,
   articleType: 'technical' as const,
@@ -1316,6 +1316,193 @@ export const blogArticles: BlogArticle[] = [
     date: "2026-11-25",
     note: "Publicación inicial - W4-#17 Guía de Espesores de Vidrio Extraclaro (SOP v3.0, Clúster Vidrio Extraclaro 8/8 completo)"
   }]
+}, {
+  slug: "fritted-glass-complete-guide",
+  title: "Guía de Vidrio con Frita Cerámica (Fritado): Cobertura, Control Solar y Especificaciones",
+  excerpt: "Cómo la frita cerámica se funde de forma permanente en el vidrio arquitectónico a 650-680 °C. Comparación entre serigrafía e impresión digital, modelado de VLT/FS según el % de cobertura, y definición de especificaciones de color en superficies #2/#3 y vidrio extraclaro.",
+  targetKeyword: "fritted glass",
+  secondaryKeywords: ["ceramic frit glass", "silk screen glass", "ceramic frit coverage", "bird safe fritted glass"],
+  searchKeywords: ["fritted glass", "ceramic frit glass", "silk screen glass", "enameled glass", "ceramic frit pattern", "bird safe glass", "VLT", "SHGC", "RAL", "ASTM C1048", "EN 12150", "\u5f69\u91c9\u73bb\u7483", "\u4e1d\u5370\u73bb\u7483"],
+  publishDate: "2026-12-02",
+  updatedDate: "2026-12-02",
+  category: "Product Knowledge" as const,
+  tags: ["el vidrio con frita cerámica", "frita cerámica", "serigrafía", "control solar", "seguro para aves", "muro cortina"],
+  heroImage: "/images/blog/fritted-glass-complete-guide-hero.webp",
+  heroImageAlt: "Muro cortina arquitectónico con vidrio con frita cerámica serigrafiada en patrón de puntos bajo la luz solar",
+  heroImagePrompt: "Architectural photography of a modern commercial glass curtain wall facade with crisp white silk-screen ceramic frit dot matrix pattern graduating across ultra-clear glass panels, warm golden hour sunlight casting subtle geometric dot shadows across a minimalist concrete atrium interior, sharp architectural detail, realistic photography, no text, no watermark",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  relatedProductSlugs: ["enameled-glass", "low-iron-glass", "tempered-glass"],
+  articleType: "technical" as const,
+  cluster: "product" as const,
+  readingTime: 11,
+  featured: true
+}, {
+  slug: "acoustic-laminated-glass-guide",
+  title: "Vidrio Laminado Acústico: STC, OITC, Láminas Intermedias y Guía de Especificación para Fachadas",
+  excerpt: "Cómo el vidrio laminado acústico elimina la caída de coincidencia entre 1,000-2,500 Hz. Comparación entre STC, OITC y Rw, PVB acústico vs. SGP, DVH acústicos asimétricos y tolerancias de autoclave en Wuhan.",
+  targetKeyword: "acoustic laminated glass",
+  secondaryKeywords: ["acoustic glass STC rating", "acoustic PVB interlayer", "acoustic laminated IGU", "sound reduction laminated glass", "OITC vs STC glass"],
+  searchKeywords: ["acoustic laminated glass", "soundproof glass", "noise reduction glass", "acoustic PVB glass", "soundproof laminated IGU", "STC", "OITC", "Rw", "PVB", "SGP", "IGU", "ASTM E90", "\u9694\u97f3\u5939\u80f6\u73bb\u7483", "\u58f0\u5b66\u5939\u5c42\u73bb\u7483"],
+  publishDate: "2026-12-06",
+  updatedDate: "2026-12-06",
+  category: "Product Knowledge" as const,
+  tags: ["vidrio laminado", "vidrio acústico", "STC", "OITC", "PVB", "IGU"],
+  heroImage: "/images/blog/acoustic-laminated-glass-guide-hero.webp",
+  heroImageAlt: "Muestra en corte transversal de vidrio laminado acústico insulado, mostrando la lámina intermedia de PVB acústico translúcida, la cavidad del perfil separador de borde cálido y la hoja interior asimétrica sobre pizarra oscura",
+  heroImagePrompt: "Macro architectural engineering studio photograph of a cross-section sample of acoustic laminated insulated glass standing upright on a dark matte charcoal slate workbench, clearly showing two outer glass panes bonded with a translucent acoustic PVB interlayer, a black warm-edge spacer cavity, and a thicker asymmetric inner glass pane, crisp polished edges illuminated by warm amber rim lighting and cool blue-slate architectural highlights against a dark navy-charcoal industrial workshop background, shallow depth of field, 85mm macro lens, clean documentary catalog aesthetic, 16:9, no text, no numbers, no labels, no watermarks, no logos, no hands.",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  articleType: "technical" as const,
+  cluster: "product" as const,
+  relatedProductSlugs: ["laminated-glass", "insulated-glass", "tempered-glass"],
+  readingTime: 13,
+  changelog: [{
+    date: "2026-12-06",
+    note: "Publicación inicial con estimador STC/OITC, curva SVG de caída por coincidencia y diagnóstico ASTC de campo."
+  }]
+}, {
+  slug: "laminated-glass-thickness",
+  title: "Guía de Espesores de Vidrio Laminado (6.38mm-21.52mm+): PVB vs EVA y Dimensionamiento Estructural",
+  excerpt: "Cómo especificar el espesor de vidrio laminado de seguridad de 6.38mm a 33.04mm. Compare las configuraciones estándar, las láminas intermedias de PVB (polivinil butiral) vs. EVA (etileno vinil acetato) vs. SGP (SentryGlas Plus), el espesor efectivo según ASTM E1300 y los límites del autoclave de Wuhan de 3.3m x 15m.",
+  targetKeyword: "laminated glass thickness",
+  secondaryKeywords: ["pvb vs eva laminated glass", "6.38mm laminated glass", "10.76mm laminated glass", "13.52mm laminated glass", "17.52mm laminated glass", "21.52mm laminated glass", "laminated safety glass thickness chart"],
+  searchKeywords: ["laminated glass thickness", "pvb vs eva laminated glass", "6.38mm", "8.76mm", "10.76mm", "13.52mm", "17.52mm", "21.52mm", "PVB", "EVA", "SGP", "ASTM C1172", "ASTM E1300", "EN 14449", "\u5939\u80f6\u73bb\u7483\u539a\u5ea6", "\u5939\u5c42\u73bb\u7483\u89c4\u683c"],
+  publishDate: "2026-12-09",
+  updatedDate: "2026-12-09",
+  category: "Product Knowledge" as const,
+  tags: ["vidrio laminado", "thickness", "PVB", "EVA", "SGP", "specifications"],
+  heroImage: "/images/blog/laminated-glass-thickness-hero.webp",
+  heroImageAlt: "Cinco muestras de espesor de vidrio laminado de seguridad dispuestas en escalera ascendente, mostrando bordes multicapa pulidos y láminas intermedias transparentes sobre pizarra oscura",
+  heroImagePrompt: "Macro architectural studio photograph of five laminated safety glass thickness samples standing upright in an ascending diagonal staircase lineup from left to right on a dark matte charcoal slate workbench, progressing from thin double-pane laminated glass to thick structural multi-ply laminated glass, polished vertical edges clearly revealing two and three glass plies bonded by crystal-clear optical polymer interlayers catching warm amber-gold rim lighting against a dark navy-charcoal industrial workshop background, shallow depth of field, 85mm macro lens, crisp specular refractions, documentary engineering catalog aesthetic, 16:9, no text, no numbers, no rulers, no watermarks, no logos, no hands.",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  articleType: "technical" as const,
+  cluster: "product" as const,
+  relatedProductSlugs: ["laminated-glass", "tempered-glass", "low-iron-glass", "insulated-glass"],
+  readingTime: 14,
+  changelog: [{
+    date: "2026-12-09",
+    note: "Publicación inicial con calculadora de espesor laminado, matriz comparativa PVB vs EVA vs SGP y gráfico SVG de espesor efectivo según ASTM E1300."
+  }]
+}, {
+  slug: "laminated-glass-cost",
+  title: "Costo del Vidrio Laminado en 2026: Guía de Precios FOB Wuhan y Precio Desembarcado",
+  excerpt: "Costo de vidrio laminado 2026 directo de fábrica por m2 desde Wuhan, China (6.38mm-21.52mm, PVB vs. SGP). Estime el precio desembarcado hacia Jebel Ali, Dammam, Singapur (FORM E), Manila y Manzanillo.",
+  targetKeyword: "laminated glass cost",
+  secondaryKeywords: ["laminated glass price per square meter", "laminated safety glass cost", "6.38mm laminated glass price", "10.76mm laminated glass cost", "PVB vs SGP laminated glass price"],
+  searchKeywords: ["laminated glass cost", "laminated glass price", "laminated safety glass price per m2", "PVB laminated glass price", "SGP laminated glass cost", "laminated glass FOB China", "6.38mm laminated glass", "10.76mm laminated glass", "13.52mm laminated glass", "ASEAN FORM E glass", "Jebel Ali glass freight", "\u5939\u80f6\u73bb\u7483\u4ef7\u683c", "\u5939\u5c42\u73bb\u7483\u6210\u672c"],
+  publishDate: "2026-12-10",
+  updatedDate: "2026-12-10",
+  category: "Buyer Guide" as const,
+  tags: ["vidrio laminado", "cost", "pricing", "PVB", "SGP", "export"],
+  heroImage: "/images/blog/laminated-glass-cost-hero.webp",
+  heroImageAlt: "Tres muestras escalonadas de sección transversal de vidrio laminado de seguridad (PVB transparente, PVB bronce de control solar y SGP estructural) junto a un calibre de acero sobre pizarra gris oscuro",
+  heroImagePrompt: "Macro architectural engineering studio photograph of three stepped laminated safety glass cross-section samples standing upright on a dark matte charcoal slate workbench, showing clear architectural PVB interlayer, bronze solar-control PVB interlayer, and thicker structural ionoplast SGP laminated glass with crisp diamond-polished edges, a brushed steel vernier caliper resting beside the glass on the slate, warm amber rim lighting highlighting the multi-layer glass edges against a softly blurred dark navy-charcoal industrial glass factory and timber export crates in the background, shallow depth of field, 85mm macro lens, clean documentary catalog aesthetic, 16:9, no text, no numbers, no labels, no watermarks, no logos, no hands.",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  articleType: "buyer-guide" as const,
+  cluster: "buyer-guide" as const,
+  relatedProductSlugs: ["laminated-glass", "insulated-glass", "tempered-glass"],
+  readingTime: 12,
+  changelog: [{
+    date: "2026-12-10",
+    note: "Publicación inicial con estimador de costo FOB Wuhan 2026 y precio desembarcado para Medio Oriente/ASEAN/LATAM, cascada de costos en SVG y simulador de ingeniería de valor."
+  }]
+}, {
+  slug: "curved-laminated-glass-guide",
+  title: "Guía de Vidrio Laminado Curvado: Curvado en Frío vs. Curvado en Caliente, Radio Mínimo y Láminas Intermedias",
+  excerpt: "Guía técnica de vidrio laminado de seguridad curvado: procesos de curvado en frío vs. vidrio templado curvado, envolvente Rmin de 500mm en Wuhan, cálculo de radio exterior anidado, selección entre PVB vs. SGP vs. EVA, y especificaciones comerciales.",
+  targetKeyword: "curved laminated glass",
+  secondaryKeywords: ["bent glass vs curved glass", "bent laminated glass", "curved safety glass", "curved PVB laminated glass", "curved SGP laminated glass"],
+  searchKeywords: ["curved laminated glass", "bent laminated glass", "bent glass vs curved glass", "curved tempered laminated", "hot bent laminated glass", "cold bent laminated glass", "minimum bend radius", "nested radius", "curved PVB", "curved SGP", "curved balustrade glass", "curved facade glass", "\u5f2f\u5939\u80f6\u73bb\u7483", "\u5f2f\u94a2\u5939\u80f6", "\u70ed\u5f2f\u5939\u80f6"],
+  publishDate: "2026-12-14",
+  updatedDate: "2026-12-14",
+  category: "Product Knowledge" as const,
+  tags: ["vidrio curvado", "vidrio laminado", "PVB", "SGP", "vidrio curvado", "facade"],
+  heroImage: "/images/blog/curved-laminated-glass-guide-hero.webp",
+  heroImageAlt: "Muestra de vidrio laminado de seguridad curvado en posición vertical sobre pizarra oscura, mostrando dos hojas de vidrio curvado unidas con una lámina intermedia de PVB transparente",
+  heroImagePrompt: "Architectural studio macro photograph of a curved laminated safety glass panel standing upright on a dark matte charcoal slate surface, clearly showing two bent glass plies bonded by a translucent clear PVB interlayer along the smooth cylindrical curve, crisp polished edges catching warm golden amber rim lighting and cool steel-blue reflections against a dark navy-charcoal industrial workshop background, shallow depth of field, 85mm architectural lens, clean documentary catalog style, 16:9, no text, no labels, no numbers, no logos, no watermarks, no hands.",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  articleType: "technical" as const,
+  cluster: "product" as const,
+  relatedProductSlugs: ["curved-tempered-glass", "laminated-glass", "insulated-glass"],
+  readingTime: 12,
+  changelog: [{
+    date: "2026-12-14",
+    note: "Publicación inicial con calculadora de viabilidad de laminado curvado y radio anidado, anatomía SVG de 3 rutas, y comparador de especificaciones comerciales."
+  }]
+}, {
+  slug: "curved-glass-cost",
+  title: "Costo del Vidrio Curvado (2026): Precios FOB, Costos de Molde y Flete Marítimo",
+  excerpt: "Guía de precios de fábrica 2026 para el costo por m² de vidrio curvado: vidrio templado curvado monolítico, vidrio laminado curvado, DVH con vidrio de baja emisividad (Low-E), costos de moldes de curvado en caliente de acero, recargos por radio ajustado y tarifas de desembarque en contenedor de 20 pies hacia Medio Oriente, ASEAN y LATAM.",
+  targetKeyword: "curved glass cost",
+  secondaryKeywords: ["bent glass cost", "curved tempered glass price", "curved glass mold cost", "curved laminated glass cost", "bent glass price per square meter"],
+  searchKeywords: ["curved glass cost", "curved glass price", "bent glass cost", "curved tempered glass price", "curved laminated glass price", "curved glass mold fee", "hot bent glass cost", "curved glass container shipping", "FOB curved glass China", "\u5f2f\u94a2\u73bb\u7483\u4ef7\u683c", "\u5f2f\u66f2\u73bb\u7483\u6210\u672c", "\u70ed\u5f2f\u73bb\u7483\u6a21\u5177\u8d39"],
+  publishDate: "2026-12-16",
+  updatedDate: "2026-12-16",
+  category: "Buyer Guide" as const,
+  tags: ["vidrio curvado", "cost", "pricing", "costos de moldes", "FOB China", "export"],
+  heroImage: "/images/blog/curved-glass-cost-hero.webp",
+  heroImageAlt: "Tres paneles de vidrio de seguridad templado curvado de eje único anidados dentro de una caja de exportación de madera reforzada con almohadillas de corcho, en una fábrica de vidrio en Wuhan",
+  heroImagePrompt: "Editorial architectural factory documentary photograph of three large single-axis curved tempered safety glass panels neatly nested inside a reinforced wooden export crate with protective cork pads and timber curved supports inside a modern industrial glass workshop, warm golden amber rim lighting catching the crisp polished curved glass edges and cool steel-blue reflections against a softly blurred dark charcoal-navy factory floor with a steel bending furnace in the background, 50mm architectural lens, shallow depth of field, ultra-sharp glass edges, no text, no labels, no numbers, no logos, no watermarks, no people.",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  articleType: "buyer-guide" as const,
+  cluster: "buyer-guide" as const,
+  relatedProductSlugs: ["curved-tempered-glass", "laminated-glass", "tempered-glass"],
+  readingTime: 13,
+  changelog: [{
+    date: "2026-12-16",
+    note: "Publicación inicial con la matriz de precios FOB Wuhan 2026 para vidrio curvado, SVG de amortización de moldes, calculadora interactiva de costo de desembarque (Medio Oriente/ASEAN/LATAM) y lista de verificación de ingeniería de valor."
+  }]
+}, {
+  slug: "hard-coat-vs-soft-coat-low-e-glass",
+  title: "Vidrio de Baja Emisividad (Low-E) de Capa Dura vs. Capa Blanda: Control Solar, Eliminación de Borde y Guía de Especificación",
+  excerpt: "Comparación entre vidrio de baja emisividad (Low-E) de capa dura pirolítica y capa blanda por pulverización catódica (plata simple, doble y triple). Factor Solar (FS) para climas cálidos, eliminación de borde de 10-15 mm, precios FOB Wuhan y reglas de especificación.",
+  targetKeyword: "hard coat vs soft coat low-e glass",
+  secondaryKeywords: ["hard coat low e", "soft coat low e glass", "solar control low e glass", "hard coat vs soft coat", "pyrolytic vs sputtered low e glass", "low e coating edge deletion"],
+  searchKeywords: ["hard coat vs soft coat low e", "hard coat low e glass", "soft coat low e glass", "pyrolytic low e", "sputtered low e", "solar control low e glass", "single silver vs double silver low e", "triple silver low e glass", "edge deletion low e", "SHGC", "VLT", "LSG", "IGU", "\u786c\u9540Low-E", "\u8f6f\u9540Low-E", "\u79bb\u7ebfLow-E\u9664\u819c"],
+  publishDate: "2026-12-17",
+  updatedDate: "2026-12-17",
+  category: "Product Knowledge" as const,
+  tags: ["vidrio de baja emisividad (Low-E)", "control solar", "capa dura", "capa blanda", "eliminación de borde", "IGU", "SHGC"],
+  heroImage: "/images/blog/hard-coat-vs-soft-coat-low-e-glass-hero.webp",
+  heroImageAlt: "Comparación macro lado a lado de vidrio de baja emisividad (Low-E) monolítico de 6mm con capa dura pirolítica y DVH de control solar con capa blanda por pulverización catódica en doble acristalamiento (DVH), con perfil separador de borde cálido oscuro",
+  heroImagePrompt: "Macro architectural engineering studio photograph of two vertical glass cross-section samples standing side by side on a dark matte charcoal slate workbench: on the left, a single monolithic 6mm pyrolytic hard-coat Low-E glass panel; on the right, a double-glazed 6+12+6 sputtered soft-coat solar control Low-E IGU with dark grey warm-edge spacer and black dual-seal silicone perimeter. Raking warm amber rim light, 85mm macro lens, 16:9, no text, no logos.",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  tldr: ["El vidrio Low-E de capa dura pirolítica resiste la humedad al aire libre en acristalamiento monolítico (FS 0.56-0.72), mientras que la capa blanda Doble/Triple Plata alcanza un FS de 0.20-0.32 para fachadas en climas cálidos.", "Los recubrimientos de plata de capa blanda deben sellarse dentro de un DVH con doble sello y relleno de argón, con eliminación de borde perimetral CNC de 10-15 mm, para prevenir la oxidación por humedad tropical.", "Coloque el vidrio Low-E de capa blanda en la Superficie N.º 2 para proyectos de climatización dominados por enfriamiento en Medio Oriente, ASEAN y LATAM; el precio FOB Wuhan es de $48-$78/m2 para DVH de capa blanda frente a $28-$36/m2 para capa dura monolítico."],
+  relatedProductSlugs: ["low-e-glass", "insulated-glass", "tempered-glass"],
+  articleType: "comparison" as const,
+  cluster: "comparison" as const,
+  changelog: [{
+    date: "2026-12-17",
+    note: "Publicación inicial con precios FOB Wuhan del Q4 2026, selector de Low-E según clima, y auditoría de fallas por eliminación de borde."
+  }],
+  readingTime: 14
 }];
 
 // ---- Utility functions ----

@@ -298,7 +298,11 @@ export default function ContainerLoadTool() {
 
       <footer className="px-6 py-4 border-t border-[#3A4250]/40">
         <p className="text-[11px] text-[#8B95A5] leading-relaxed m-0">
-          Supuestos (valores estándar del sector, no constituyen una cotización): peso del vidrio por espesor a 2.500 kg/m³ de densidad de vidrio flotado (6/8/10/12 mm = 15/20/25/30 kg/m²; UVA (Unidad de Vidrio Aislante) 6+12A+6 ≈ 32; vidrio laminado 6+1,52+6 ≈ 36); cargas útiles por contenedor: 20′DC 28,2 t, 40′HQ 28,8 t, 40′OT 26,5 t; 0,3 m de holgura en puerta; participación del cajón en peso: 12–28% según estrategia. La capacidad real depende de las dimensiones exactas de los paneles, la construcción del cajón y los límites de tara y peso en carretera del transportista. Utilice el botón de cotización para que confirmemos los datos contra su lista de embalaje.
+          Supuestos (valores estándar de la industria, no una cotización): peso del vidrio según espesor con densidad de vidrio flotado de 2,500 kg/m³
+          (6/8/10/12 mm = 15/20/25/30 kg/m²; DVH 6+12A+6 ≈ 32; laminado 6+1.52+6 ≈ 36); capacidad de carga del contenedor
+          20′DC 28.2 t, 40′HQ 28.8 t, 40′OT 26.5 t; 0.3 m de espacio libre en la puerta; peso del embalaje entre 12–28% según la estrategia.
+          La capacidad real depende del tamaño exacto de sus paneles, la construcción del embalaje y los límites de tara y peso por carretera
+          del transportista. Use el botón de cotización para que confirmemos según su lista de embalaje.
         </p>
       </footer>
     </section>;

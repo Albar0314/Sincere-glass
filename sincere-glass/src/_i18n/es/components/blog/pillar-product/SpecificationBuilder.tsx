@@ -52,7 +52,7 @@ const PROCESSING: Record<ProcessingKey, {
   "heat-strengthened": {
     label: "Heat-strengthened",
     code: "HS",
-    note: "~2 veces la resistencia del vidrio recocido; no es vidrio de seguridad, pero con bajo riesgo de NiS; preferido para la hoja exterior de UVA (Unidad de Vidrio Aislante)."
+    note: "~2x vidrio recocido; no es vidrio de seguridad, pero con bajo riesgo de sulfuro de níquel (NiS); preferido para la hoja exterior del DVH (Vidrio Insulado)."
   },
   "laminated-pvb": {
     label: "Vidrio laminado (PVB (polivinil butiral))",
@@ -110,12 +110,12 @@ const ASSEMBLY: Record<AssemblyKey, {
     note: "Sin cámara. Coste base."
   },
   "igu-2": {
-    label: "UVA (Unidad de Vidrio Aislante) doble (dos hojas + cámara)",
+    label: "DVH (Vidrio Insulado) doble (dos hojas + cámara)",
     code: "+12A+",
     note: "Térmico estándar; valor U 1,1-1,6 con vidrio de baja emisividad (Low-E) y relleno de argón."
   },
   "igu-3": {
-    label: "UVA (Unidad de Vidrio Aislante) triple (tres hojas + dos cámaras)",
+    label: "DVH (Vidrio Insulado) triple (tres hojas + dos cámaras)",
     code: "+12A+6+12A+",
     note: "Nivel casa pasiva; valor U <0,8."
   }
@@ -133,7 +133,7 @@ const COATING: Record<CoatingKey, {
   "low-e-soft": {
     label: "Vidrio de baja emisividad (Low-E) (capa blanda, por pulverización catódica)",
     code: " Low-E#2",
-    note: "Máximo rendimiento térmico. Debe ubicarse en el interior de la UVA (Unidad de Vidrio Aislante); no puede quedar expuesto."
+    note: "Mejor desempeño térmico. Debe ir dentro del DVH (Vidrio Insulado); no puede exponerse."
   },
   "low-e-hard": {
     label: "Vidrio de baja emisividad (Low-E) (capa dura, pirolítica)",
@@ -188,7 +188,7 @@ const STEPS: Step[] = [{
 }, {
   key: "assembly",
   title: "Assembly",
-  question: "¿Monolítico o UVA (Unidad de Vidrio Aislante)?"
+  question: "¿Monolítico o DVH (Vidrio Insulado)?"
 }, {
   key: "coating",
   title: "Coating",

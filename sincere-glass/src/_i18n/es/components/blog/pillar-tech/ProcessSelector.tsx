@@ -61,11 +61,11 @@ const question: Question = {
       explanation: 'Your glass needs to insulate against heat loss. Two glass lites separated by a sealed cavity filled with argon, assembled with a desiccant-filled warm-edge spacer and dual-seal perimeter. 8-station assembly line, 25+ year sealed lifespan.',
       deepLink: {
         href: '/blog/how-is-insulated-glass-made',
-        label: "Cómo se fabrican las UVA (Unidad de Vidrio Aislante) →"
+        label: "Cómo se fabrican los DVH (Vidrio Insulado) →"
       },
       productLink: {
         href: '/products/insulated-glass',
-        label: "Vidrio Aislante"
+        label: "Vidrio insulado"
       }
     }
   }, {
@@ -76,11 +76,11 @@ const question: Question = {
       explanation: 'A laminated-IGU runs through all three of our production lines in sequence: both lites are tempered → outer lite goes through lamination autoclave → the laminated lite + a Low-E tempered inner lite are assembled into an IGU. Our 3.3 m × 15 m furnace, 3.3 m × 15 m autoclave, and automatic argon-fill IGU line make this possible in one facility.',
       deepLink: {
         href: '/blog/insulated-glass-vs-laminated-glass',
-        label: "Guía de selección de UVA laminada →"
+        label: "Guía de selección de DVH (Vidrio Insulado) laminado →"
       },
       productLink: {
         href: '/products/insulated-glass',
-        label: "UVA Laminada"
+        label: "DVH (Vidrio Insulado) laminado"
       }
     }
   }]

@@ -79,7 +79,7 @@ export default function SpandrelGlassGuidePage() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["El vidrio spandrel es un producto de revestimiento de fachada, no un subtipo de vidrio: el vidrio es vidrio templado estándar o vidrio semitemplado; lo que lo convierte en spandrel es el tratamiento de opacidad aplicado en la cara posterior.", "Predominan 4 métodos constructivos: vidrio con frita cerámica (opción estándar), opacificante de silicona (reducción del estrés térmico), pintura en la cara posterior (solución económica) y panel spandrel con vidrio aislante (exigido por normativa energética).", "La fractura térmica es el principal fallo en obra. La frita oscura + cavidad sellada + trasdosado aislante pueden llevar el Delta-T borde-centro por encima de 55 °C — se debe exigir el HST (ensayo Heat Soak) en colores oscuros.", "La igualación de color con el vidrio de visión es un problema de sistema, no de color de frita. El sustrato, la posición del recubrimiento y la coherencia entre partidas son los factores que determinan el Delta-E percibido.", "Especificación por zona de fachada: los cantos de forjado, los muros de cortante, los pilares perimetrales y las plantas de instalaciones tienen requisitos distintos en cuanto a comportamiento térmico, resistencia estructural y tolerancia cromática."]} />
+        <TLDRBox takeaways={["El vidrio spandrel es un producto de revestimiento de fachada, no un subtipo de vidrio: el vidrio es vidrio templado estándar o vidrio semitemplado; lo que lo convierte en spandrel es el tratamiento de opacidad aplicado en la cara posterior.", "Predominan 4 métodos constructivos: frita cerámica (predeterminado), opacificador de silicona (reducción de tensión térmica), reverso pintado (económico) y panel spandrel insulado (según normativa energética).", "La fractura térmica es el principal fallo en obra. La frita oscura + cavidad sellada + trasdosado aislante pueden llevar el Delta-T borde-centro por encima de 55 °C — se debe exigir el HST (ensayo Heat Soak) en colores oscuros.", "La igualación de color con el vidrio de visión es un problema de sistema, no de color de frita. El sustrato, la posición del recubrimiento y la coherencia entre partidas son los factores que determinan el Delta-E percibido.", "Especificación por zona de fachada: los cantos de forjado, los muros de cortante, los pilares perimetrales y las plantas de instalaciones tienen requisitos distintos en cuanto a comportamiento térmico, resistencia estructural y tolerancia cromática."]} />
 
         <h2 id="what-spandrel-does">Qué hace realmente el vidrio spandrel en una fachada</h2>
 
@@ -88,7 +88,7 @@ export default function SpandrelGlassGuidePage() {
         </p>
 
         <p>
-          El error conceptual más frecuente es considerar el spandrel como un producto de vidrio especial. No lo es. El spandrel es un método de construcción: una hoja de vidrio tratado térmicamente estándar con un tratamiento opaco aplicado en su cara posterior (la superficie número 4 en la nomenclatura de las unidades de vidrio aislante). El éxito o fracaso de una instalación spandrel casi nunca depende del vidrio en sí, sino de la selección del tratamiento de la cara posterior, el diseño térmico de la cámara trasera, la clase de tratamiento térmico del vidrio y la coordinación cromática con el vidrio de visión adyacente.
+          Un error común es creer que el spandrel es un producto de vidrio especial. No lo es. El spandrel es un método constructivo: una hoja de vidrio termotratado estándar con un tratamiento opaco aplicado en su cara posterior (la superficie n.º 4 en la nomenclatura de las unidades de vidrio insulado (DVH)). Lo que determina el éxito o el fracaso de una instalación spandrel casi nunca es el vidrio en sí, sino la selección del tratamiento de la cara posterior, la ingeniería térmica de la cavidad posterior, la clase de tratamiento térmico del vidrio y la coordinación de color con el vidrio de visión adyacente.
         </p>
 
         <p>
@@ -102,11 +102,11 @@ export default function SpandrelGlassGuidePage() {
         </p>
 
         <p>
-          <strong>Vidrio de visión</strong> es el acristalamiento transparente o translúcido situado frente a los espacios interiores ocupados. Se diseña para la iluminación natural, las vistas y el control de la ganancia solar. El vidrio de visión es casi siempre una unidad de vidrio aislante (UVA (Unidad de Vidrio Aislante)) con recubrimiento de vidrio de baja emisividad (Low-E); su espesor está determinado por la carga de viento y el rendimiento acústico.
+          <strong>Vidrio de visión</strong> es el acristalamiento transparente o translúcido sobre espacios interiores ocupados. Está diseñado para iluminación natural, vistas y ganancia de calor solar controlada. El vidrio de visión es casi siempre una unidad de vidrio insulado (DVH) con recubrimiento de baja emisividad (Low-E); su espesor depende de la carga de viento y del desempeño acústico.
         </p>
 
         <p>
-          <strong>Vidrio spandrel</strong> es el acristalamiento opaco situado frente a zonas estructurales o de instalaciones. Se diseña para mantener la continuidad de color con el vidrio de visión, ocultar los elementos de trasdós y garantizar la durabilidad frente al estrés térmico. Generalmente es monolítico (no UVA), salvo que la normativa energética exija un conjunto aislante.
+          <strong>Vidrio spandrel</strong> es el acristalamiento opaco sobre zonas estructurales o mecánicas. Está diseñado para mantener la continuidad de color con el vidrio de visión, ocultar los elementos de servicio y resistir el estrés térmico. Suele ser monolítico (no DVH), salvo que una normativa energética exija un conjunto insulado.
         </p>
 
         <p>
@@ -161,7 +161,7 @@ export default function SpandrelGlassGuidePage() {
         <h2 id="color-matching">Coordinación cromática entre vidrio spandrel y vidrio de visión</h2>
 
         <p>
-          Un vidrio spandrel que difiere ligeramente del vidrio de visión adyacente es un defecto de fachada más grave que un color de frita cerámica simplemente incorrecto. El ojo detecta incluso discontinuidades sutiles en la junta visión-spandrel, y el cliente interpreta "desajustado" como "mal ejecutado". La coordinación cromática es, por tanto, un problema de sistema que depende de al menos cuatro variables: el propio color de la frita cerámica, el sustrato de vidrio (vidrio flotado transparente frente a vidrio extraclaro), la posición del recubrimiento en la UVA (Unidad de Vidrio Aislante) de visión adyacente y la consistencia por lote del material de frita.
+          Un spandrel que luce ligeramente distinto del vidrio de visión adyacente es un defecto de fachada peor que un color de frita simplemente equivocado. El ojo detecta incluso discontinuidades sutiles en la junta entre visión y spandrel, y el cliente interpreta “desajustado” como “mal construido”. Por ello, la igualación de color es un problema de sistema que depende de al menos cuatro variables: el color de la frita en sí, el sustrato de vidrio (vidrio flotado transparente vs. vidrio extraclaro), la posición del recubrimiento en el DVH de visión adyacente y la consistencia de lote del material de la frita.
         </p>
 
         <p>
@@ -169,7 +169,7 @@ export default function SpandrelGlassGuidePage() {
         </p>
 
         <p>
-          La posición del recubrimiento es relevante porque un vidrio de baja emisividad (Low-E) en la superficie número 2 de la UVA (Unidad de Vidrio Aislante) de visión modifica su color reflejado y transmitido. El vidrio spandrel sin ese recubrimiento refleja de forma diferente. Las especificaciones que fijan un Delta-E menor o igual a 2,5 suelen exigir aplicar un recubrimiento equivalente en la cara posterior del vidrio spandrel antes de la frita cerámica, o especificar el color de la frita cerámica tomando como referencia el aspecto del vidrio de visión con recubrimiento, y no el del spandrel sin tratar.
+          La posición del recubrimiento es importante porque un recubrimiento de baja emisividad (Low-E) en la superficie n.º 2 del DVH de visión modifica su color reflejado y transmitido. El vidrio spandrel sin el recubrimiento refleja de forma distinta. Las especificaciones que apuntan a un Delta-E menor o igual a 2.5 suelen requerir aplicar un recubrimiento equivalente en la cara posterior del spandrel antes de la frita, o especificar el color de la frita según la apariencia del vidrio de visión recubierto, en lugar del spandrel sin tratar.
         </p>
 
         <p>
@@ -214,9 +214,20 @@ export default function SpandrelGlassGuidePage() {
 
         <CostDisclaimer />
 
+        {/* SG-ART37-FRITTED-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Guía relacionada de frita cerámica</div>
+          <p className="mt-1.5 text-sm text-[#C5CCD6] m-0">
+            ¿Especifica acristalamiento de visión con patrón junto con vidrios spandrel opacos? Lea nuestra{" "}
+            <Link href="/blog/fritted-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Guía de especificación de vidrio con frita cerámica
+            </Link>{" "}
+            para conocer el porcentaje de cobertura de puntos, el cálculo de sombreado VLT (Transmitancia de Luz Visible)/FS (Factor Solar), las reglas de superficie n.º 2 vs. n.º 3 y los patrones 2x4 seguros para aves.
+          </p>
+        </div>
         <FAQ items={faqItems} />
 
-        <LeadMagnetCTA variant="footer" articleSlug={SLUG} title="Descarga: Comparativa Global de Normativas de Vidrio Arquitectónico en Edificación" description="PDF de 11 páginas que compara los requisitos de los estándares IBC (Código Internacional de Construcción)/ASTM de EE. UU., EN de la UE, GB de China y AS de Australia para vidrio templado, vidrio laminado, vidrio aislante y vidrio de baja emisividad (Low-E), incluidas las cláusulas de fractura térmica aplicables al vidrio spandrel." />
+        <LeadMagnetCTA variant="footer" articleSlug={SLUG} title="Descarga: Comparativa Global de Normativas de Vidrio Arquitectónico en Edificación" description="PDF de 11 páginas que compara los requisitos de IBC (Código Internacional de Construcción)/ASTM (EE. UU.), EN (UE), GB (China) y AS (Australia) para vidrio templado, laminado, insulado y de baja emisividad (Low-E), incluidas las cláusulas de fractura térmica relevantes para spandrel." />
 
         <RelatedProductsCards slugs={["enameled-glass", "tempered-glass", "insulated-glass"]} />
       </BlogArticleLayout>

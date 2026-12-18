@@ -203,7 +203,7 @@ export default function Page() {
         </aside>
         {/* SG-LOW-IRON-PROD-LINK-V1 */}
         <div className="my-8 rounded-xl border border-[#DAA745]/35 bg-[#3A4250]/15 p-5 text-sm text-[#F2F0ED]">
-          <strong>¿Aprovisionando paneles de vidrio extraclaro templado para su proyecto?</strong> Explore nuestra <a href="/products/low-iron-glass" className="text-[#DAA745] underline">vidrio arquitectónico extraclaro directo de fábrica (templado, HST (ensayo Heat Soak), laminado y UVA (Unidad de Vidrio Aislante))</a> con procesamiento vidrio jumbo en planta de hasta 3,3 m x 15 m.
+          <strong>¿Aprovisionando paneles de vidrio extraclaro templado para su proyecto?</strong> Explore nuestra <a href="/products/low-iron-glass" className="text-[#DAA745] underline">vidrio arquitectónico extraclaro directo de fábrica (vidrio templado, HST (ensayo Heat Soak), vidrio laminado y DVH (Vidrio Insulado))</a> con procesamiento vidrio jumbo en planta de hasta 3,3 m x 15 m.
         </div>
 
         {/* SG-ART36-RECIP-V1 */}

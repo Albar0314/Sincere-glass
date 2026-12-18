@@ -38,7 +38,7 @@ const ASSEMBLIES: AssemblyConfig[] = [{
   standardRef: "ASTM C1172 / EN 14449"
 }, {
   id: "igu-outboard-only",
-  label: "UVA (Unidad de Vidrio Aislante) Híbrida (Solo Hoja Exterior de Vidrio Extraclaro)",
+  label: "DVH híbrida (solo cara exterior en vidrio extraclaro)",
   desc: "Doble acristalamiento de valor optimizado: hoja exterior de vidrio extraclaro + hoja interior de vidrio transparente reduce el sobrecosto ~45%.",
   leadDays: "18-22 working days",
   premiumRange: "+22% to +25% vs clear IGU",
@@ -46,7 +46,7 @@ const ASSEMBLIES: AssemblyConfig[] = [{
   standardRef: "ASTM E2190 / EN 1279 / GB/T 11944"
 }, {
   id: "igu-full-low-iron",
-  label: "UVA (Unidad de Vidrio Aislante) Vidrio Extraclaro Completo + Baja Emisividad (Low-E)",
+  label: "DVH (Vidrio Insulado) Extraclaro + Low-E completo",
   desc: "Ambas hojas de vidrio extraclaro con recubrimiento de capa blanda de baja emisividad (Low-E) y relleno de argón para máxima neutralidad de fachada.",
   leadDays: "20-25 working days",
   premiumRange: "+40% to +45% vs clear Low-E IGU",
@@ -87,7 +87,7 @@ export default function LowIronSpecConfigurator() {
           Configure su Composición de Vidrio Extraclaro y Estime el Peso
         </h3>
         <p className="mt-1 text-sm text-slate-600">
-          Nuestra planta de Wuhan de 20,000 m² procesa paneles de vidrio jumbo extraclaro de hasta 3.3m x 15m en líneas de templado, laminado y UVA (Unidad de Vidrio Aislante).
+          Nuestra planta de 20,000 m2 en Wuhan procesa paneles jumbo de vidrio extraclaro de hasta 3.3m x 15m en sus líneas de templado, laminado y DVH.
         </p>
       </div>
 

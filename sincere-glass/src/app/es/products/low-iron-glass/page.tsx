@@ -10,11 +10,11 @@ import LowIronSpecConfigurator from "@/_i18n/es/components/products/low-iron/Low
 import LowIronApplicationsMatrix from "@/_i18n/es/components/products/low-iron/LowIronApplicationsMatrix";
 export const metadata: Metadata = {
   title: "Fabricante de Vidrio Extraclaro (Vidrio Flotado Ultraclaro) | Vidrio Jumbo de 4–19 mm | Sincere Glass",
-  description: "Vidrio extraclaro de baja emisividad directo de fábrica (Fe2O3 < 0.01%, hasta 91.5% VLT (Transmitancia de Luz Visible)) fabricado en Wuhan, China. Vidrio templado, laminado, UVA (Unidad de Vidrio Aislante) y vidrio con frita cerámica hasta 3.3m x 15m.",
+  description: "Vidrio extraclaro de bajo contenido de hierro directo de fábrica (Fe2O3 < 0.01%, hasta 91.5% VLT (Transmitancia de Luz Visible)) fabricado en Wuhan, China. Vidrio templado, laminado, DVH (Vidrio Insulado) y con frita cerámica de hasta 3.3m x 15m.",
   alternates: makeAlternates("/products/low-iron-glass", "es"),
   openGraph: {
     title: "Fabricante de Vidrio Extraclaro (Baja Emisividad) | Sincere Glass",
-    description: "Vidrio extraclaro arquitectónico de baja emisividad (4-19mm) con <0.01% Fe2O3. Paneles jumbo templados, laminados y de vidrio aislante hasta 3.3m x 15m desde nuestra instalación de 20,000 m² en Wuhan.",
+    description: "Vidrio arquitectónico extraclaro con bajo contenido de hierro (4-19mm) con <0.01% de Fe2O3. Paneles jumbo de vidrio templado, laminado e insulado de hasta 3.3m x 15m, fabricados en nuestra planta de 20,000 m2 en Wuhan.",
     url: "https://sincereglass.com/products/low-iron-glass",
     type: "website",
     images: [{
@@ -51,7 +51,7 @@ const serviceSchema = {
   name: "Fabricación de Vidrio Extraclaro (Vidrio Arquitectónico Extraclaro)",
   serviceType: "Architectural Glass Manufacturing",
   category: "Vidrio arquitectónico",
-  description: "Fabricación a medida de vidrio arquitectónico extraclaro (Fe2O3 < 0.01%, 4-19mm), incluido templado jumbo, laminado con PVB (polivinil butiral)/SGP (SentryGlas Plus), unidades de vidrio aislante y vidrio con frita cerámica hasta 3.3m x 15m.",
+  description: "Fabricación a medida de vidrio arquitectónico extraclaro con bajo contenido de hierro (Fe2O3 < 0.01%, 4-19mm), que incluye templado jumbo, laminado con PVB (polivinil butiral)/SGP (SentryGlas Plus), unidades de vidrio insulado (DVH) y frita cerámica de hasta 3.3m x 15m.",
   provider: {
     "@type": "Organization",
     "@id": "https://sincereglass.com/#organization",
@@ -98,7 +98,7 @@ export default function LowIronGlassProductPage() {
               </span>
             </h1>
             <p className="mt-5 max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
-              El vidrio extraclaro (vidrio flotado ultraclaro) reduce el contenido de óxido de hierro por debajo del 0.01%, eliminando el tono verdoso de los bordes del vidrio transparente estándar y elevando la transmitancia de luz visible al 90%-91.5%. En nuestra instalación de 20,000 m² en Wuhan se fabrica en paneles monolíticos: vidrio templado, laminado con PVB (polivinil butiral)/SGP (SentryGlas Plus), vidrio aislante con baja emisividad (Low-E) y vidrio con frita cerámica blanca.
+              El vidrio extraclaro (vidrio flotado ultratransparente) reduce el contenido de óxido de hierro por debajo del 0.01%, eliminando el tinte verdoso en el borde del vidrio transparente estándar y elevando la transmitancia visible al 90%-91.5%. Se fabrica en nuestra planta de 20,000 m2 en Wuhan en paneles de vidrio templado monolítico, laminado con PVB (polivinil butiral)/SGP (SentryGlas Plus), insulado de baja emisividad (Low-E) y con frita cerámica blanca.
             </p>
 
             <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
@@ -156,7 +156,7 @@ export default function LowIronGlassProductPage() {
             Especificaciones Técnicas y Capacidades de la Fábrica de Wuhan
           </h2>
           <p className="mt-2 max-w-3xl text-sm text-slate-600">
-            Todo el vidrio extraclaro se procesa internamente en nuestras 4 líneas de corte inteligentes, 4 líneas de rectificado de bordes, 2 hornos de templado, 2 autoclaves de laminado y 2 líneas de vidrio aislante.
+            Todo el vidrio extraclaro se procesa internamente en nuestras 4 líneas de corte inteligentes, 4 líneas de pulido de bordes, 2 hornos de templado, 2 autoclaves de laminado y 2 líneas de vidrio insulado.
           </p>
 
           <div className="mt-8 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
@@ -194,7 +194,7 @@ export default function LowIronGlassProductPage() {
                 </tr>
                 <tr>
                   <th scope="row" className="px-5 py-3.5 font-semibold text-slate-900">Procesado Secundario</th>
-                  <td className="px-5 py-3.5">Vidrio templado, ensayo Heat Soak (HST), laminado con PVB (polivinil butiral)/SGP (SentryGlas Plus), UVA (Unidad de Vidrio Aislante), vidrio con frita cerámica, perforaciones/recortes CNC</td>
+                  <td className="px-5 py-3.5">Templado, con ensayo Heat Soak (HST), laminado con PVB/SGP, DVH (Vidrio Insulado), con frita cerámica, perforaciones/recortes CNC</td>
                   <td className="px-5 py-3.5">ASTM C1048, EN 12150, EN 14179, ASTM E2190</td>
                 </tr>
                 <tr>
@@ -220,7 +220,7 @@ export default function LowIronGlassProductPage() {
             Configurador de ensamblaje de fabricación y estimador de peso por contenedor
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-slate-600">
-            <strong>Cómo funciona el configurador de especificaciones:</strong> Seleccione un ensamblaje de fabricación (monolítico templado, laminado con PVB (polivinil butiral)/SGP (SentryGlas Plus), UVA (Unidad de Vidrio Aislante) híbrido solo en hoja exterior, UVA (Unidad de Vidrio Aislante) completa de vidrio extraclaro, o vidrio con frita cerámica blanca), el espesor nominal de hoja (5-19mm) y el área del proyecto. La herramienta calcula el peso unitario a 2,5 kg/m2/mm, el tonelaje métrico total, el número estimado de contenedores de 20 pies GP (limitado a 19,5 MT de carga útil) y el plazo de entrega de la fábrica de Wuhan, y rellena previamente su solicitud de cotización.
+            <strong>Cómo funciona el configurador de especificaciones:</strong> Seleccione un conjunto de fabricación (vidrio templado monolítico, vidrio laminado con PVB/SGP, DVH híbrido con extraclaro solo en la hoja exterior, DVH totalmente extraclaro o frita cerámica blanca), el espesor nominal de la hoja (5-19mm) y el área del proyecto. La herramienta calcula el peso unitario a 2.5 kg/m2/mm, el tonelaje métrico total, el número estimado de contenedores GP de 20 pies (con un límite de carga útil de 19.5 MT) y el plazo de entrega de la fábrica de Wuhan, y luego completa automáticamente su solicitud de cotización.
           </p>
         </div>
         <LowIronSpecConfigurator />
@@ -324,5 +324,29 @@ export default function LowIronGlassProductPage() {
             </div>)}
         </div>
       </section>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:product-hub */}
+        <section className="border-t border-slate-200 bg-slate-50 py-14">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
+            <h2 className="text-2xl font-bold text-slate-900 tracking-tight">Calculadoras de Ingeniería Interactivas</h2>
+            <p className="mt-2 text-sm text-slate-600 max-w-2xl">Valide las dimensiones de los paneles de vidrio extraclaro y exporte la carga del contenedor antes de solicitar una cotización de fábrica.</p>
+            <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <Link href="/tools/glass-max-panel-size-calculator" className="group rounded-xl border border-slate-200 bg-white p-5 hover:border-amber-500/70 hover:shadow-sm transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-amber-700">Calculator</div>
+              <h3 className="mt-1.5 text-base font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">Calculadora de tamaño máximo de panel</h3>
+              <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">Verifique los límites de paneles de vidrio extraclaro de 6mm a 19mm, de hasta 3.3m x 15m.</p>
+            </Link>
+            <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-slate-200 bg-white p-5 hover:border-amber-500/70 hover:shadow-sm transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-amber-700">Calculator</div>
+              <h3 className="mt-1.5 text-base font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">Calculadora de carga de contenedor</h3>
+              <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">Estime la disposición de caballetes en A y el peso del contenedor de 20ft / 40ft.</p>
+            </Link>
+            <Link href="/tools" className="group rounded-xl border border-slate-200 bg-white p-5 hover:border-amber-500/70 hover:shadow-sm transition-all">
+              <div className="text-xs font-semibold uppercase tracking-wider text-amber-700">Centro de Herramientas</div>
+              <h3 className="mt-1.5 text-base font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">Todas las Herramientas de Ingeniería del Vidrio</h3>
+              <p className="mt-1.5 text-xs text-slate-600 leading-relaxed">Explore las calculadoras de dimensionamiento de paneles, retorno de inversión térmico y logística.</p>
+            </Link>
+            </div>
+          </div>
+        </section>
     </main>;
 }

@@ -36,7 +36,7 @@ const ZONES: ZoneDef[] = [{
 }, {
   id: "podium-igu",
   name: "Muro Cortina Vision del Podio (Plantas 2-3)",
-  spec: "UVA (Unidad de Vidrio Aislante) 6T+12Ar+6T con Vidrio de Baja Emisividad (Low-E) #2",
+  spec: "DVH 6T+12Ar+6T Low-E#2",
   defaultArea: 240,
   stdRate: 52,
   hybridRate: 62,
@@ -46,7 +46,7 @@ const ZONES: ZoneDef[] = [{
 }, {
   id: "tower-igu",
   name: "Vision de Plantas Superiores de la Torre (Plantas 4+)",
-  spec: "UVA (Unidad de Vidrio Aislante) 6T+12Ar+6T con Vidrio de Baja Emisividad (Low-E) #2",
+  spec: "DVH 6T+12Ar+6T Low-E#2",
   defaultArea: 450,
   stdRate: 52,
   hybridRate: 62,

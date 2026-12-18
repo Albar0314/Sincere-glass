@@ -23,7 +23,7 @@ const scenarios: Scenario[] = [{
   reasoning: 'U-value is the dominant performance metric. A double-pane IGU with argon fill and Low-E coating cuts heat loss by 60-70% vs single pane. Laminated glass alone changes U-value negligibly.',
   productLink: {
     href: '/products/insulated-glass',
-    label: "Vidrio Aislante"
+    label: "Vidrio insulado"
   }
 }, {
   id: 'street-noise',
@@ -56,7 +56,7 @@ const scenarios: Scenario[] = [{
   reasoning: 'High-end facades combine both: a laminated outer lite (safety + sound) + air gap + Low-E tempered inner lite (thermal). This "laminated IGU" is standard for premium coastal projects and hurricane-prone regions.',
   productLink: {
     href: '/products/insulated-glass',
-    label: "UVA Laminada"
+    label: "DVH (Vidrio Insulado) laminado"
   }
 }, {
   id: 'retail-storefront',

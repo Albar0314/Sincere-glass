@@ -185,7 +185,7 @@ export default function LowIronSupplierAuditScorecard() {
           <select id="audit-assembly" aria-label="Configuración de Procesamiento" value={assembly} onChange={e => setAssembly(e.target.value)} className="mt-1.5 w-full rounded-lg border border-slate-600 bg-slate-900 px-3 py-2 text-sm text-white focus:border-[#DAA745] focus:outline-none">
             <option value="Tempered Monolithic">Monolítico Templado</option>
             <option value="PVB / SGP Laminated">Laminado PVB (polivinil butiral) / SGP (SentryGlas Plus)</option>
-            <option value="Double / Triple IGU">UVA (Unidad de Vidrio Aislante) Doble / Triple</option>
+            <option value="Double / Triple IGU">DVH Doble / Triple</option>
             <option value="Ceramic Frit Spandrel">Vidrio Spandrel con Frita Cerámica</option>
             <option value="Curved Tempered">Vidrio Templado Curvado</option>
           </select>

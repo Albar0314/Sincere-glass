@@ -94,11 +94,11 @@ const flow: Record<string, Question> = {
         rationale: 'A 6+12A+6 IGU with Low-E coating and argon fill cuts U-value from 5.6 to ~1.4 W/m²·K — a 70% reduction in heat transfer compared to single-pane glazing.',
         productLink: {
           href: '/products/insulated-glass',
-          label: "Vidrio Aislante"
+          label: "Vidrio insulado"
         },
         deepLink: {
           href: '/blog/insulated-glass-vs-laminated-glass',
-          label: "UVA (Unidad de Vidrio Aislante) vs. vidrio laminado en detalle →"
+          label: "DVH (Vidrio Insulado) vs. vidrio laminado: detalle →"
         }
       }
     }, {
@@ -109,7 +109,7 @@ const flow: Record<string, Question> = {
         rationale: 'A plain IGU (6+12A+6 clear) achieves U-value ~2.6-2.8 — significantly better than single pane without the added cost of Low-E coating.',
         productLink: {
           href: '/products/insulated-glass',
-          label: "Vidrio Aislante"
+          label: "Vidrio insulado"
         }
       }
     }, {
@@ -120,7 +120,7 @@ const flow: Record<string, Question> = {
         rationale: 'The premium facade spec: laminated outer lite (safety + acoustic) + argon cavity + Low-E tempered inner lite (thermal). Our 3.3 m × 15 m lines can produce both processes in sequence.',
         productLink: {
           href: '/products/insulated-glass',
-          label: "UVA Laminada"
+          label: "DVH (Vidrio Insulado) laminado"
         },
         deepLink: {
           href: '/blog/insulated-glass-vs-laminated-glass',

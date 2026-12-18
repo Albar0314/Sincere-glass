@@ -21,7 +21,7 @@ interface BuildUp {
 const buildUps: Record<Spec, BuildUp> = {
   basic: {
     key: 'basic',
-    label: "UVA (Unidad de Vidrio Aislante) Básica de Vidrio Templado",
+    label: "DVH (Vidrio Insulado) de vidrio templado básico",
     shortDesc: 'Entry-level commercial glazing, low-rise mild climates.',
     uValue: '2.6-2.8 W/m²·K',
     stc: 'STC 29',
@@ -51,7 +51,7 @@ const buildUps: Record<Spec, BuildUp> = {
   },
   lowe: {
     key: 'lowe',
-    label: "UVA (Unidad de Vidrio Aislante) de Vidrio Templado de Baja Emisividad (Low-E)",
+    label: "DVH (Vidrio Insulado) de vidrio templado de baja emisividad (Low-E)",
     shortDesc: 'The modern commercial baseline. Low-E coating + argon.',
     uValue: '1.4-1.8 W/m²·K',
     stc: 'STC 30',
@@ -80,7 +80,7 @@ const buildUps: Record<Spec, BuildUp> = {
   },
   'laminated-igu': {
     key: 'laminated-igu',
-    label: "UVA Laminada",
+    label: "DVH (Vidrio Insulado) laminado",
     shortDesc: 'Premium mid-rise facade. Safety + acoustic + thermal.',
     uValue: '1.4-1.6 W/m²·K',
     stc: 'STC 36',
@@ -122,7 +122,7 @@ const buildUps: Record<Spec, BuildUp> = {
   },
   premium: {
     key: 'premium',
-    label: "UVA (Unidad de Vidrio Aislante) laminada con SGP (SentryGlas Plus), con ensayo de choque térmico",
+    label: "DVH (Vidrio Insulado) con vidrio laminado SGP (SentryGlas Plus), sometido a ensayo de choque térmico",
     shortDesc: 'Hurricane / high-rise premium. SGP interlayer, heat-soak tested.',
     uValue: '1.4-1.6 W/m²·K',
     stc: 'STC 38',

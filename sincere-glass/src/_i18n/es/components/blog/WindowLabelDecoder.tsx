@@ -131,7 +131,8 @@ export default function WindowLabelDecoder() {
       color: "#6B717B",
       margin: "12px 0 0"
     }}>
-        Valores de muestra correspondientes a una UVA (Unidad de Vidrio Aislante) típica de doble acristalamiento con vidrio de baja emisividad (Low-E) y relleno de argón. El factor U y el FS (Factor Solar) son las dos clasificaciones que todo código energético verifica en primer lugar.
+        Valores de muestra para un DVH típico de doble hoja Low-E con argón. El factor U y el FS (Factor Solar) son las dos
+        calificaciones que todo código energético revisa primero.
       </p>
     </div>;
 }

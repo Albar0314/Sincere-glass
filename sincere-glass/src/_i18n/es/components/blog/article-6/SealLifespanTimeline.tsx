@@ -21,7 +21,7 @@ const systems: SealSystem[] = [{
   color: '#EF4444',
   curve: [[0, 100], [3, 95], [5, 85], [7, 65], [10, 40], [12, 20], [15, 5], [20, 0], [25, 0]],
   expectedLife: '5-10 years',
-  description: "Solo se utiliza en ventanas residenciales de bajo coste. Falla rápidamente por exposición a UV e infiltración de humedad. No es apto para acristalamiento comercial ni para ninguna aplicación de alto rendimiento. Sincere Glass no fabrica UVA (Unidad de Vidrio Aislante) de sello único."
+  description: "Solo se usa en ventanas residenciales de bajo costo. Falla rápidamente por exposición a UV e ingreso de humedad. No apto para acristalamiento comercial ni para ninguna aplicación de alto rendimiento. No fabricamos DVH de sello único."
 }, {
   key: 'dual-standard',
   name: "Doble sello — PIB + polisulfuro",
@@ -30,7 +30,7 @@ const systems: SealSystem[] = [{
   color: '#F59E0B',
   curve: [[0, 100], [5, 99], [10, 97], [15, 93], [20, 85], [25, 70], [30, 50]],
   expectedLife: '20-25 years',
-  description: "El sello estándar para UVA (Unidad de Vidrio Aislante) comercial. El PIB actúa como barrera frente al gas y la humedad; el polisulfuro aporta resistencia estructural. Rentable para la mayoría de aplicaciones comerciales. Estándar en muros cortina de gama media."
+  description: "El sello comercial estándar para DVH. El PIB aporta la barrera de gas y humedad; el polisulfuro aporta resistencia estructural. Rentable para la mayoría de aplicaciones comerciales. Estándar para muros cortina de gama media."
 }, {
   key: 'dual-premium',
   name: "Doble Sello — PIB + Silicona",
@@ -65,7 +65,7 @@ export default function SealLifespanTimeline() {
   const toY = (pct: number) => padT + plotH - pct / 100 * plotH;
   return <div className="my-10 bg-[#3A4250]/10 border border-[#3A4250]/20 rounded-xl p-6 md:p-8">
       <p className="text-xs uppercase tracking-wider text-[#DAA745] font-medium mb-5">
-        Vida Útil del Sistema de Sellado — % de UVA (Unidad de Vidrio Aislante) Aún Selladas con el Tiempo
+        Vida Útil del Sistema de Sello — % de DVH que Permanecen Sellados con el Tiempo
       </p>
 
       <div className="flex flex-wrap gap-2 mb-6">

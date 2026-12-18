@@ -33,7 +33,7 @@ export default function EquipmentGallerySection() {
             Seis líneas de producción, una sola planta
           </h2>
           <p className="mt-3 text-brand-muted max-w-3xl">
-            Cada pieza de vidrio que enviamos es cortada, canteada, templada y, cuando se requiere, laminada o sellada en UVA (Unidad de Vidrio Aislante) en nuestras propias instalaciones. Sin subcontratistas, sin traslados entre plantas.
+            Cada pieza de vidrio que enviamos se corta, se pule en bordes, se templa y, cuando es necesario, se lamina o se sella en DVH de forma interna. Sin subcontratistas, sin traspasos entre plantas.
           </p>
         </div>
 

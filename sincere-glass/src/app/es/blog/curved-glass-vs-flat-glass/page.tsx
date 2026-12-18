@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from 'next';
 import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
 import VideoSchema from "@/_i18n/es/components/VideoSchema";
@@ -148,7 +149,7 @@ export default function Page() {
           El vidrio plano no es solo más barato. Tiene ventajas estructurales, logísticas y de aprovisionamiento que se multiplican a escala, y comprenderlas es lo que convierte la decisión de optar por el curvado en algo honesto, más que aspiracional.
         </p>
         <p>
-          <strong>Coste por metro cuadrado.</strong> En la línea de exportación FOB-China, el vidrio templado plano de 10 mm ronda los $75-90/m² en cantidades de contenedor para el cuarto trimestre de 2026. El mismo espesor en vidrio templado curvado a un radio estándar de 1.500-3.000 mm ronda los $140-180/m². Esa diferencia es el precio de entrada; se mantiene en las variaciones de laminado y UVA (Unidad de Vidrio Aislante) en la misma proporción.
+          <strong>Coste por metro cuadrado.</strong> En la línea de exportación FOB China, el vidrio templado plano de 10 mm ronda los $75-90/m² en cantidades por contenedor para el cuarto trimestre de 2026. La misma especificación curvada con un radio estándar de 1,500-3,000 mm ronda los $140-180/m². Esa diferencia es el costo de entrada y se mantiene en la misma proporción en las variantes con laminado y DVH (Vidrio Insulado).
         </p>
         <p>
           <strong>Dimensiones máximas del panel.</strong> Nuestro horno de templado procesa paneles planos de hasta 3,3 m × 15 m — entre los más grandes de la provincia de Hubei. Un panel curvado con el mismo límite de horno enfrenta restricciones prácticas: en tamaños muy grandes, el combado durante el doblado en caliente se vuelve más difícil de controlar, por lo que el rango de trabajo para paneles curvados de gran formato es más reducido que para los planos de gran formato. Si el diseño exige paneles individuales de formato verdaderamente jumbo, el vidrio plano ofrece más margen de tamaño que el curvado.
@@ -412,13 +413,28 @@ export default function Page() {
         {/* SG-FACTORY-VIDEOS-202612 */}
         <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Imágenes de la Fábrica de Wuhan</p>
-          <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Imágenes de Fábrica: Sellado de Bordes de Vidrio Aislante Curvado</h3>
-          <p className="text-sm text-[#8B95A5] mb-4">Sellado de bordes con silicona estructural secundaria aplicado a unidades de vidrio aislante templado curvado en nuestra planta de Wuhan.</p>
+          <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Imágenes de fábrica: sellado de borde de vidrio insulado curvado</h3>
+          <p className="text-sm text-[#8B95A5] mb-4">Sellado de borde secundario con silicona estructural aplicado a unidades de vidrio insulado (DVH) con vidrio templado curvado en nuestra planta de Wuhan.</p>
           <div className="rounded-lg overflow-hidden">
-            <YouTubeEmbed videoId="_e_i5xgG_8g" title="Sellado de bordes con silicona secundaria en vidrio aislante curvado" aspectRatio="16/9" />
-            <VideoSchema videoId="_e_i5xgG_8g" name="Curved insulated glass secondary silicone edge sealing" description="Sellado de bordes con silicona estructural secundaria neumática en unidades de vidrio aislante templado curvado en la planta de producción de Sincere Glass en Wuhan." uploadDate="2026-12-01" duration="PT28S" />
+            <YouTubeEmbed videoId="_e_i5xgG_8g" title="Sellado de borde secundario con silicona en vidrio insulado curvado" aspectRatio="16/9" />
+            <VideoSchema videoId="_e_i5xgG_8g" name="Curved insulated glass secondary silicone edge sealing" description="Sellado de borde secundario neumático con silicona estructural en unidades de vidrio insulado (DVH) con vidrio templado curvado en la planta de producción de Sincere Glass en Wuhan." uploadDate="2026-12-01" duration="PT28S" />
           </div>
         </div>
+        {/* SG-ART42-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Guía de precios de vidrio curvo relacionada
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">¿Necesita precios exactos del vidrio curvo para 2026 y el cálculo del flete por contenedor?</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            Compare los costos de moldes del vidrio templado curvado monolítico, el vidrio laminado curvado y el curvado en caliente, junto con la pérdida real por llenado de un contenedor de 20 pies y las tarifas puestas en destino en nuestra 
+            <Link href="/blog/curved-glass-cost" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              Desglose de costos del vidrio curvo (FOB Wuhan y puesto en destino)
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={article.relatedProductSlugs || ['curved-tempered-glass', 'tempered-glass', 'laminated-glass']} />

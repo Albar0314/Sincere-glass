@@ -14,11 +14,11 @@ const article: BlogArticle = blogArticles.find(a => a.slug === SLUG)!;
 export const metadata = generateArticleMetadata(article);
 const toc: TOCItem[] = [{
   id: 'not-just-two-panes',
-  text: "Una UVA (Unidad de Vidrio Aislante) No Es Solo \"Dos Hojas Con una Cámara\"",
+  text: "Un DVH (Vidrio Insulado) no es simplemente «dos hojas con una cámara»",
   level: 2
 }, {
   id: 'anatomy',
-  text: "Los 5 Componentes de una UVA (Unidad de Vidrio Aislante)",
+  text: "Los 5 componentes de un DVH (Vidrio Insulado)",
   level: 2
 }, {
   id: 'production',
@@ -68,20 +68,14 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["Una UVA (Unidad de Vidrio Aislante) está compuesta por 2 o más hojas de vidrio separadas por una cámara sellada rellena de gas inerte, con un perfil separador relleno de desecante y un perímetro de doble sellado.", "El rendimiento térmico proviene del gas de relleno (el argón frente al aire reduce el valor U en ~20 %) y del recubrimiento de vidrio de baja emisividad (Low-E) (una reducción adicional del 40–50 %) — no del vidrio en sí.", "La vida útil depende del sistema de doble sellado: sello primario de butil (PIB) como barrera contra la humedad y el gas + sello secundario de silicona o polisulfuro para la resistencia estructural. Con sellado correcto: 25–30 años.", "Ciclo de producción: ~2 horas desde el ensamblaje hasta el curado del sello, pero requiere un control estricto de la humedad (por debajo del 30 % de HR) en todo momento — una UVA (Unidad de Vidrio Aislante) húmeda es una UVA inutilizable.", "Modo de fallo habitual: degradación del sello que provoca la saturación del desecante y condensación interior (vaho visible entre las hojas). No tiene reparación posible — la UVA (Unidad de Vidrio Aislante) debe reemplazarse."]} />
+        <TLDRBox takeaways={["Un DVH (Vidrio Insulado) —unidad de vidrio insulado (DVH)— está formado por 2 o más hojas de vidrio separadas por una cámara sellada rellena de gas inerte, con un perfil separador con desecante y un perímetro de doble sello.", "El rendimiento térmico proviene del gas de relleno (el argón frente al aire reduce el valor U en ~20 %) y del recubrimiento de vidrio de baja emisividad (Low-E) (una reducción adicional del 40–50 %) — no del vidrio en sí.", "La vida útil depende del sistema de doble sellado: sello primario de butil (PIB) como barrera contra la humedad y el gas + sello secundario de silicona o polisulfuro para la resistencia estructural. Con sellado correcto: 25–30 años.", "Ciclo de producción: ~2 horas desde el ensamblaje hasta el curado del sello, pero exige un estricto control de humedad (por debajo del 30% HR) durante todo el proceso: un DVH (Vidrio Insulado) húmedo es un DVH (Vidrio Insulado) perdido.", "Modo de fallo común: degradación del sello que provoca la saturación del desecante y condensación interna (empañamiento visible entre las hojas). No es reparable: el DVH (Vidrio Insulado) debe sustituirse."]} />
 
         <p>
-          De los tres principales procesos de fabricación de vidrio — templado, laminado y ensamblaje de UVA (Unidad de Vidrio Aislante)
-          — la producción de UVA es la más <strong>system-engineering</strong>orientada a la precisión de ensamblaje.
-          El templado es un proceso térmico; el laminado es una unión química; la producción de UVA es
-          una disciplina de ensamblaje en la que cinco componentes deben funcionar conjuntamente durante 25+ años en
-          un sistema sellado que nunca puede abrirse para mantenimiento.
+          De los tres grandes procesos de fabricación de vidrio —templado, laminado y ensamblaje de DVH (Vidrio Insulado)—, la producción de DVH (Vidrio Insulado) es la más <strong>system-engineering</strong>orientada a procesos. El templado es un evento térmico; el laminado es una unión química; la producción de DVH (Vidrio Insulado) es una disciplina de ensamblaje en la que cinco componentes deben funcionar conjuntamente durante más de 25 años en un sistema sellado que nunca puede abrirse para mantenimiento.
         </p>
 
         <p>
-          Este artículo describe lo que ocurre en una línea de producción de UVA — concretamente
-          la nuestra, que incluye una línea automática de gran formato con relleno de argón entre nuestras 2 líneas de UVA.
-          Es el artículo complementario a nuestro{' '}
+          Este artículo recorre lo que ocurre en una línea de producción de DVH (Vidrio Insulado), en concreto la nuestra, que incluye una línea automática de relleno de argón de gran formato entre nuestras 2 líneas de DVH (Vidrio Insulado). Es el complemento de nuestro{' '}
           <a href="/blog/how-is-tempered-glass-made">recorrido por la producción de vidrio templado</a>{' '}
           and{' '}
           <a href="/blog/how-is-laminated-glass-made">recorrido por la producción de vidrio laminado</a>, completando la trilogía sobre cómo se fabrica realmente el vidrio arquitectónico moderno. Para un marco más amplio sobre la selección de vidrio, consulte nuestra{' '}
@@ -89,15 +83,15 @@ export default function Page() {
           vidrio arquitectónico</a>.
         </p>
 
-        <h2 id="not-just-two-panes">Una UVA (Unidad de Vidrio Aislante) No Es Solo "Dos Hojas Con una Cámara"</h2>
+        <h2 id="not-just-two-panes">Un DVH (Vidrio Insulado) no es simplemente «dos hojas con una cámara»</h2>
 
         <p>
-          La intuición de que "el vidrio aislante son dos hojas con aire entre ellas" es como decir "el motor de un coche son pistones que suben y bajan." Técnicamente correcto, operativamente engañoso. El <strong>cavidad sellada</strong> es lo que hace funcionar el sistema —
+          La intuición de que «el vidrio insulado son dos hojas con aire entre ellas» es como decir que «el motor de un automóvil son pistones que suben y bajan». Técnicamente correcto, operativamente engañoso. El <strong>cavidad sellada</strong> es lo que hace funcionar el sistema —
           no el espacio en sí. Una vez que el aire puede circular libremente hacia dentro y hacia fuera, el aislamiento térmico colapsa y se forma condensación. Toda la disciplina de producción existe para crear y mantener ese sello.
         </p>
 
         <p>
-          Tres condiciones deben cumplirse para que una UVA (Unidad de Vidrio Aislante) funcione:
+          Para que un DVH (Vidrio Insulado) funcione, deben cumplirse tres condiciones:
         </p>
 
         <ul>
@@ -116,10 +110,10 @@ export default function Page() {
         </ul>
 
         <p>
-          Cada requisito corresponde a un componente específico de la UVA (Unidad de Vidrio Aislante), que analizaremos a continuación.
+          Cada requisito corresponde a un componente específico del DVH (Vidrio Insulado), que repasaremos a continuación.
         </p>
 
-        <h2 id="anatomy">Los 5 Componentes de una UVA (Unidad de Vidrio Aislante)</h2>
+        <h2 id="anatomy">Los 5 componentes de un DVH (Vidrio Insulado)</h2>
 
         <p>
           Haga clic en cualquier componente del diagrama a continuación para ver su función, las opciones disponibles y lo que especificamos como estándar:
@@ -138,7 +132,7 @@ export default function Page() {
         <h2 id="production">La Línea de Producción Completa</h2>
 
         <p>
-          A diferencia del templado (un horno continuo) o el laminado (un autoclave por lotes), el ensamblaje de la UVA (Unidad de Vidrio Aislante) es una <strong>línea de estaciones secuencial</strong>. Cada unidad pasa por 8 estaciones en secuencia, completándose normalmente en unas 2 horas por unidad (aunque la línea completa funciona de forma continua):
+          A diferencia del templado (un horno continuo) o del laminado (un autoclave por lotes), el ensamblaje de DVH (Vidrio Insulado) es un <strong>línea de estaciones secuencial</strong>. Cada unidad pasa por 8 estaciones en secuencia, completándose normalmente en unas 2 horas por unidad (aunque la línea completa funciona de forma continua):
         </p>
 
         <ol>
@@ -171,7 +165,7 @@ export default function Page() {
         <h2 id="spacer-decision">La Decisión del Perfil Separador: Aluminio vs Borde Cálido</h2>
 
         <p>
-          El perfil separador es el elemento de mayor puente térmico en una UVA (Unidad de Vidrio Aislante). En una UVA de vidrio de baja emisividad (Low-E) con valor U de 1,4 W/m²·K, el sello perimetral puede representar entre el 15 y el 25 % de la pérdida de calor total a través de la ventana. La elección del material del perfil separador es, por tanto, una decisión de rendimiento significativa:
+          El perfil separador es el mayor elemento de puente térmico de un DVH (Vidrio Insulado). En un DVH (Vidrio Insulado) con vidrio de baja emisividad (Low-E) de 1.4 W/m²·K, el sello de borde puede representar entre el 15-25% de la pérdida total de calor a través de la ventana. Por ello, la elección del material del perfil separador es una decisión de rendimiento significativa:
         </p>
 
         <ul>
@@ -187,7 +181,7 @@ export default function Page() {
         </ul>
 
         <p>
-          Para cualquier UVA (Unidad de Vidrio Aislante) con recubrimiento de baja emisividad (Low-E), se recomienda encarecidamente el perfil separador de borde cálido — el puente térmico de un perfil separador de aluminio anula gran parte del beneficio del vidrio de baja emisividad (Low-E) en el perímetro. Especificamos perfiles separadores de borde cálido compuestos como estándar para todos los pedidos de UVA con vidrio de baja emisividad (Low-E).
+          En cualquier DVH (Vidrio Insulado) con recubrimiento Low-E, se recomienda encarecidamente el perfil separador de borde cálido: el puente térmico de un perfil separador de aluminio anula gran parte del beneficio del Low-E en el perímetro. Especificamos perfiles separadores compuestos de borde cálido como estándar en todos los pedidos de DVH (Vidrio Insulado) con Low-E.
         </p>
 
         <h2 id="argon-fill">El Relleno de Argón: Por Qué Importa y Cómo Se Realiza</h2>
@@ -203,25 +197,25 @@ export default function Page() {
         </p>
 
         <p>
-          Nuestro proceso de relleno emplea un método de dos puertos: un puerto de inyección y un puerto de ventilación situados en esquinas diagonales del perfil separador. El argón entra a ~5-10 L/min mientras el aire desplazado sale por el venteo. El proceso dura típicamente entre 30 y 60 segundos por UVA (Unidad de Vidrio Aislante) y alcanza una concentración de argón del 90-95 %, verificada mediante sensor de oxígeno en el puerto de ventilación. Ambos puertos se sellan posteriormente con butil seguido de silicona secundaria.
+          Nuestro proceso de llenado utiliza un método de dos puertos: un puerto de inyección y un puerto de ventilación, ubicados en esquinas diagonales del perfil separador. El argón ingresa a ~5-10 L/min mientras el aire desplazado sale por el puerto de ventilación. El proceso dura normalmente entre 30-60 segundos por DVH (Vidrio Insulado) y alcanza una concentración de argón del 90-95 %, verificada mediante un sensor de oxígeno en el puerto de ventilación. Ambos puertos se sellan después con butilo y, a continuación, con silicona como sello secundario.
         </p>
 
-        <TechNote type="tip" title="UVA (Unidad de Vidrio Aislante) para grandes altitudes">
+        <TechNote type="tip" title="DVH (Vidrio Insulado) para gran altitud">
           <p>
-            Para proyectos en zonas de altura (Denver, Ciudad de México, Johannesburgo) o en cualquier caso donde la UVA (Unidad de Vidrio Aislante) vaya a enviarse por flete aéreo atravesando cambios de presión significativos, recomendamos especificar <strong>tubos capilares</strong> — pequeños tubos de ventilación embebidos en el perfil separador que permiten la ecualización de presión durante el transporte y se obturan después de la instalación. Sin ellos, el diferencial de presión puede comprometer el sello y provocar un fallo prematuro. No son necesarios para envíos por vía marítima ni para instalaciones por debajo de 1500m.
+            Para proyectos situados en altitud (Denver, Ciudad de México, Johannesburgo) o en cualquier caso en que el DVH (Vidrio Insulado) se transporte por vía aérea con cambios de presión significativos, recomendamos especificar <strong>tubos capilares</strong> — pequeños tubos de ventilación embebidos en el perfil separador que permiten la ecualización de presión durante el transporte y se obturan después de la instalación. Sin ellos, el diferencial de presión puede comprometer el sello y provocar un fallo prematuro. No son necesarios para envíos por vía marítima ni para instalaciones por debajo de 1500m.
           </p>
         </TechNote>
 
         <h2 id="dual-seal">Doble Sello: La Cuestión de la Vida Útil de 25 Años</h2>
 
         <p>
-          El sistema de sellado determina si una UVA (Unidad de Vidrio Aislante) dura 10 o 30 años. Consulte los sistemas a continuación para ver las proyecciones de vida útil:
+          El sistema de sellado es lo que determina que un DVH (Vidrio Insulado) dure 10 o 30 años. Active los sistemas a continuación para ver las proyecciones de vida útil:
         </p>
 
         <SealLifespanTimeline />
 
         <p>
-          Las UVA (Unidad de Vidrio Aislante) de sello único siguen presentes en el mercado residencial de bajo coste, pero no deben considerarse para ningún proyecto comercial. Dentro de los sistemas de doble sello, la elección entre sello secundario de polisulfuro y silicona depende de la aplicación:
+          Los DVH (Vidrio Insulado) de sello simple aún existen en el mercado de ventanas residenciales económicas, pero no deben considerarse para ningún proyecto comercial. Entre los sistemas de doble sello, la elección entre sello secundario de polisulfuro y de silicona depende de la aplicación:
         </p>
 
         <ul>
@@ -229,18 +223,18 @@ export default function Page() {
             <strong>Sello secundario de polisulfuro:</strong> Menor coste, vida útil esperada de 20-25 años. Adecuado para acristalamiento comercial estándar. No es estable a la radiación UV — debe quedar protegido de la luz solar directa mediante el marco.
           </li>
           <li>
-            <strong>Sello secundario de silicona:</strong> Mayor coste, vida útil esperada de 30+ años. Estable a la radiación UV, adecuado para acristalamiento estructural donde el sello puede quedar expuesto. Obligatorio para el acristalamiento estructural de silicona (SSG) en el que la UVA (Unidad de Vidrio Aislante) se adhiere al marco del muro cortina a través del propio sello secundario.
+            <strong>Sello secundario de silicona:</strong> Mayor costo, vida útil esperada de más de 30 años. Estable a los rayos UV, apto para acristalamiento estructural donde el sello puede quedar expuesto. Obligatorio en acristalamiento estructural con silicona (SSG), donde el DVH (Vidrio Insulado) se adhiere al marco del muro cortina mediante el propio sello secundario.
           </li>
         </ul>
 
         <p>
-          Nuestro estándar es sello primario de PIB + sello secundario de silicona. Para proyectos con alta sensibilidad al coste en los que la UVA (Unidad de Vidrio Aislante) vaya enmarcada en perfilería de aluminio estándar, podemos cotizar PIB + polisulfuro como alternativa.
+          Nuestro estándar es sello primario de PIB + sello secundario de silicona. En proyectos con alta sensibilidad al costo en los que el DVH (Vidrio Insulado) irá dentro de perfilería de aluminio estándar, podemos cotizar PIB + polisulfuro como alternativa.
         </p>
 
         <h2 id="qc">Control de Calidad: Punto de Rocío, Contenido de Gas, Integridad del Sello</h2>
 
         <p>
-          El control de calidad de las UVA (Unidad de Vidrio Aislante) es particular porque las características de rendimiento críticas son <strong>invisible</strong>. Una UVA (Unidad de Vidrio Aislante) terminada tiene exactamente el mismo aspecto que una no funcional a simple vista — ambas son dos hojas con una cámara intermedia. Se requieren ensayos:
+          El control de calidad de los DVH (Vidrio Insulado) es singular porque las características críticas de desempeño son <strong>invisible</strong>. A simple vista, un DVH (Vidrio Insulado) terminado es idéntico a un DVH (Vidrio Insulado) no funcional: ambos son dos hojas con una cámara. Es necesario realizar ensayos:
         </p>
 
         <ul>
@@ -262,8 +256,8 @@ export default function Page() {
         </ul>
 
         <p>
-          Nuestra página de producto para vidrio aislante cubre las opciones de composición estándar y la ficha técnica:{' '}
-          <a href="/products/insulated-glass">Detalles del producto Vidrio Aislante</a>. Para cotizaciones específicas de proyecto, utilice el botón Solicitar Cotización en el encabezado.
+          Nuestra página de producto de vidrio insulado presenta las opciones de composición estándar y la ficha técnica:{' '}
+          <a href="/products/insulated-glass">Detalles del producto de vidrio insulado</a>. Para cotizaciones específicas de proyecto, utilice el botón Solicitar Cotización en el encabezado.
         </p>
 
         {/* Pillar back-link */}
@@ -290,11 +284,11 @@ export default function Page() {
         {/* SG-FACTORY-VIDEOS-202612 */}
         <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Imágenes de la Fábrica de Wuhan</p>
-          <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Imágenes de Fábrica: Ventosa Elevadora Manipulando UVA Terminadas</h3>
-          <p className="text-sm text-[#8B95A5] mb-4">Ventosa elevadora cenital transfiriendo unidades de vidrio aislante terminadas a bastidores de transporte de acero tipo A.</p>
+          <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Imágenes de fábrica: manipulación de DVH (Vidrio Insulado) terminados con elevador de vacío</h3>
+          <p className="text-sm text-[#8B95A5] mb-4">Elevador de vacío aéreo que transfiere unidades de vidrio insulado (DVH) terminadas a caballetes de transporte de acero en forma de A.</p>
           <div className="rounded-lg overflow-hidden">
-            <YouTubeEmbed videoId="aKs0cPhugtk" title="Ventosa elevadora manipulando vidrio aislante sobre bastidor de transporte tipo A" aspectRatio="16/9" />
-            <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Ventosa elevadora cenital transfiriendo unidades de vidrio aislante de gran formato terminadas a bastidores de transporte de acero tipo A en Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
+            <YouTubeEmbed videoId="aKs0cPhugtk" title="Elevador de vacío que manipula vidrio insulado hacia caballete de transporte en forma de A" aspectRatio="16/9" />
+            <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Elevador de vacío aéreo que transfiere unidades de vidrio insulado (DVH) terminadas de gran formato a caballetes de transporte de acero en forma de A en Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
           </div>
         </div>
         <FAQ items={buyerFaqItems} />

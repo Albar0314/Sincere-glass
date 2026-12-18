@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
@@ -99,16 +100,16 @@ export default function Page() {
       __html: JSON.stringify(s)
     }} />)}
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["El relleno de argón es la opción correcta para el 95% de los pedidos de UVA (Unidad de Vidrio Aislante). Especifique un mínimo del 90% con una anchura de cámara de 12-16mm.", "El relleno de criptón solo justifica la prima de 10x cuando la cámara debe mantenerse por debajo de 10mm — como en una rehabilitación Passive House o un muro cortina de perfil delgado.", "El criptón se optimiza a 8-10mm; el argón se optimiza a 14-16mm. A 20mm ambos ofrecen el mismo valor U.", "Toda UVA (Unidad de Vidrio Aislante) tiene pérdidas. El doble sello con PIB primario y silicona secundaria alcanza una pérdida de argón de 0,3-0,7% anual conforme a EN 1279-3.", "El xenón es térmicamente superior y comercialmente irrelevante — su coste se justifica mejor frente a un recubrimiento de baja emisividad (Low-E) mejorado o una hoja adicional."]} />
+        <TLDRBox takeaways={["El argón es el relleno adecuado para el 95% de los pedidos de DVH (Vidrio Insulado). Especifique un mínimo del 90% con una cámara de 12-16mm de ancho.", "El relleno de criptón solo justifica la prima de 10x cuando la cámara debe mantenerse por debajo de 10mm — como en una rehabilitación Passive House o un muro cortina de perfil delgado.", "El criptón se optimiza a 8-10mm; el argón se optimiza a 14-16mm. A 20mm ambos ofrecen el mismo valor U.", "Todo DVH (Vidrio Insulado) presenta fugas. Un doble sello con sello primario de PIB y sello secundario de silicona logra una pérdida de argón de 0.3-0.7% anual según EN 1279-3.", "El xenón es térmicamente superior y comercialmente irrelevante — su coste se justifica mejor frente a un recubrimiento de baja emisividad (Low-E) mejorado o una hoja adicional."]} />
 
         <section id="verdict">
           <h2>El veredicto en 30 segundos</h2>
           <p>
             <strong>
-              Para el 95% de los pedidos de vidrio aislante, el argón es la respuesta correcta.
+              Para el 95% de los pedidos de vidrio insulado, el argón es la respuesta correcta.
             </strong>{" "}
-            Especifíquelo con un relleno mínimo del 90%, en una cámara de 12-16 mm con un recubrimiento de vidrio de baja emisividad (Low-E), y obtendrá casi toda la ventaja térmica con una prima que desaparece en el redondeo. El criptón gana en un único escenario: cuando el espesor total de la UVA (Unidad de Vidrio Aislante) debe mantenerse por debajo de 24-28 mm y aun así se necesitan valores U propios de la certificación Passive House. En cualquier otro caso, la prima del criptón rinde más invertida en un mejor recubrimiento de baja emisividad, un perfil separador de borde cálido, o —en edificios de clima frío— una{" "}
-            <a href="/blog/double-pane-vs-triple-pane-glass">UVA (Unidad de Vidrio Aislante) de triple acristalamiento</a>.
+            Especifíquelo con un relleno mínimo del 90%, en una cámara de 12-16mm con un recubrimiento de baja emisividad (Low-E), y obtendrá casi todo el beneficio térmico con un sobrecosto que se pierde en el redondeo. El criptón gana en un solo escenario: cuando el espesor total del DVH (Vidrio Insulado) debe mantenerse por debajo de 24-28mm y aun así se requieren valores U de nivel Passive House. En cualquier otro caso, el sobrecosto del criptón rinde más si se invierte en un mejor recubrimiento Low-E, un perfil separador de borde cálido o, en edificios de clima frío, un{" "}
+            <a href="/blog/double-pane-vs-triple-pane-glass">DVH (Vidrio Insulado) de triple acristalamiento</a>.
           </p>
         </section>
 
@@ -128,7 +129,7 @@ export default function Page() {
         <section id="conductivity">
           <h2>Conductividad térmica: los datos en bruto</h2>
           <p>
-            Una menor conductividad implica menos transferencia de calor a través de la capa de gas y, por tanto, un valor U más bajo para la UVA (Unidad de Vidrio Aislante). El criptón tiene una conductividad aproximadamente la mitad que la del argón, y el argón es aproximadamente dos tercios menos conductor que el aire. El xenón ofrece mejores prestaciones todavía, pero su coste lo excluye del acristalamiento arquitectónico comercial.
+            Una menor conductividad implica menor transferencia de calor a través de la capa de gas y, por tanto, un valor U más bajo para el DVH (Vidrio Insulado). El criptón es aproximadamente la mitad de conductor que el argón, y el argón es aproximadamente dos tercios de conductor que el aire. El xenón es aún mejor, pero su precio lo excluye del acristalamiento arquitectónico comercial.
           </p>
 
           <GasConductivityComparator />
@@ -152,14 +153,14 @@ export default function Page() {
               <strong>Air</strong> es prácticamente plana a partir de los 14mm. Cualquier espesor mayor es espacio desaprovechado.
             </li>
             <li>
-              <strong>Argon</strong> se optimiza en torno a los 14-16mm. Por eso las configuraciones estándar de UVA (Unidad de Vidrio Aislante) especifican cámaras de 12mm o 16mm con argón: ambas están suficientemente próximas al punto óptimo como para ser técnicamente justificables.
+              <strong>Argon</strong> se optimiza en torno a 14-16mm. Por eso las composiciones estándar de DVH (Vidrio Insulado) especifican cámaras de 12mm o 16mm con argón: ambas se acercan lo suficiente al punto óptimo como para ser defendibles.
             </li>
             <li>
-              <strong>Krypton</strong> se optimiza en torno a los 8-10mm. Más allá de ese punto, la convección se activa antes porque el criptón es más denso y se deposita con mayor rapidez. Esta es la razón física por la que el criptón se especifica para UVA (Unidad de Vidrio Aislante) delgadas, no para las de mayor espesor.
+              <strong>Krypton</strong> se optimiza en torno a 8-10mm. Más allá, la convección aparece antes porque el criptón es más denso y se asienta más rápido. Esta es la razón física por la que el criptón se especifica para DVH (Vidrio Insulado) delgados, no gruesos.
             </li>
           </ul>
           <p>
-            Una cámara de argón de 20mm y una cámara de criptón de 10mm ofrecen prácticamente el mismo valor U. Si el espesor total de la UVA (Unidad de Vidrio Aislante) no está condicionado, el argón resulta más económico. Si está condicionado (marco esbelto, hueco de rehabilitación, triple acristalamiento con dos cámaras), el criptón justifica su sobreprecio.
+            Una cámara de argón de 20mm y una de criptón de 10mm ofrecen prácticamente el mismo valor U. Si el espesor total del DVH (Vidrio Insulado) no está limitado, el argón gana en costo. Si está limitado (marco esbelto, alojamiento de rehabilitación, triple acristalamiento con dos cámaras), el criptón justifica su sobreprecio.
           </p>
         </section>
 
@@ -172,7 +173,7 @@ export default function Page() {
             <strong>Qué significa «90% de llenado» en una orden de compra.</strong> La máquina de llenado de gas purga la cámara con argón antes del sellado. Un porcentaje de llenado del 90% significa que el 90% del volumen de la cámara es argón y el 10% es aire residual. Las líneas automatizadas bien ajustadas alcanzan el 92-95%; las manuales o más antiguas pueden caer al 80-85%. Los porcentajes de llenado inferiores al 85% deben rechazarse en el control de calidad: el cálculo del valor U asume el 90%, de modo que un llenado al 80% ofrece un rendimiento térmico measurablemente peor que el que promete la ficha técnica.
           </p>
           <p>
-            <strong>Pérdida de llenado en condiciones reales.</strong> Una UVA (Unidad de Vidrio Aislante) de doble sello correctamente sellada pierde argón a un ritmo de 0,3-0,7% anual según los ensayos acelerados de EN 1279-3. A lo largo de 25 años, el porcentaje de llenado desciende del 90% a aproximadamente el 75-82%, lo que supone una penalización de alrededor de 0,1-0,15 W/m²K en el valor U. La mayoría de los ocupantes no lo notará; la mayoría de las auditorías de edificios, sí. Especifique la tasa de fuga explícitamente en la orden de compra (véase la sección de ficha técnica más adelante).
+            <strong>Pérdida de llenado en condiciones reales.</strong> Un DVH (Vidrio Insulado) de doble sello correctamente sellado pierde argón a razón de 0.3-0.7% por año según los ensayos acelerados de EN 1279-3. A lo largo de 25 años, el nivel de relleno baja del 90% a aproximadamente 75-82%, lo que supone unos 0.1-0.15 W/m2K en el valor U. La mayoría de los ocupantes no lo notará; la mayoría de las auditorías de edificios, sí. Especifique la tasa de fuga de forma explícita en la orden de compra (PO) (véase la sección de ficha técnica más abajo).
           </p>
 
           <InlineQuoteCTA variant="default" />
@@ -189,10 +190,10 @@ export default function Page() {
           <p>Tres arquetipos de proyecto donde el criptón justifica su coste:</p>
           <ol>
             <li>
-              <strong>Reformas de Casa Pasiva con profundidad de marco reducida.</strong> Los marcos de ventana existentes no pueden alojar una UVA (Unidad de Vidrio Aislante) de triple hoja de 44mm con tres cámaras de argón. Una triple hoja con dos cámaras de criptón de 8mm alcanza un espesor total de 28mm y encaja en el marco. Este es el caso de uso clásico del criptón.
+              <strong>Reformas de Casa Pasiva con profundidad de marco reducida.</strong> Los marcos de ventana existentes no admiten un DVH (Vidrio Insulado) de triple hoja de 44mm con tres cámaras de argón. Un triple acristalamiento con dos cámaras de criptón de 8mm alcanza 28mm en total y cabe en el marco. Es el caso de uso clásico del criptón.
             </li>
             <li>
-              <strong>Muros cortina de perfil delgado donde se especifica el valor U del sistema completo.</strong> Cuando el arquitecto ha especificado una UVA (Unidad de Vidrio Aislante) nominal de 32mm por razones estéticas y el ingeniero necesita un valor U inferior a 1,0 W/m²K, el criptón en doble vidrio de baja emisividad (Low-E) permite alcanzar el objetivo sin ampliar la línea de visión.
+              <strong>Muros cortina de perfil delgado donde se especifica el valor U del sistema completo.</strong> Cuando el arquitecto ha especificado un DVH (Vidrio Insulado) nominal de 32mm por razones estéticas y el ingeniero necesita un valor U inferior a 1.0 W/m2K, el criptón con doble recubrimiento de baja emisividad (Low-E) permite alcanzar la cifra sin ensanchar el perfil visible.
             </li>
             <li>
               <strong>Nicho de alto valor: residencial en clima frío con presupuesto ajustado en todo excepto en energía.</strong> Si el precio de la energía es de USD 0,25+/kWh y los GDD superan los 5.000, el cálculo de amortización a 25 años puede favorecer el criptón incluso en un diseño de cámara más ancha, ya que la reducción marginal del valor U se acumula anualmente. Verifique con la calculadora anterior.
@@ -202,13 +203,13 @@ export default function Page() {
             Fuera de esos arquetipos, el criptón es una partida que un especificador poco informado añadió a partir de una ficha de producto de Guardian Glass o Saint-Gobain sin verificar cuál es la anchura de la cámara. Debátalo en la revisión de diseño.
           </p>
 
-          <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="¿Necesita verificar las especificaciones de su composición de UVA (Unidad de Vidrio Aislante)?" description="Envíe el ancho de su cámara, el recubrimiento de vidrio de baja emisividad (Low-E) y el valor U objetivo. Le indicaremos si el argón es suficiente o si el criptón está justificado — especificación de fábrica, sin discurso comercial." />
+          <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="¿Necesita una revisión técnica de la composición de su DVH (Vidrio Insulado)?" description="Envíe el ancho de su cámara, el recubrimiento de vidrio de baja emisividad (Low-E) y el valor U objetivo. Le indicaremos si el argón es suficiente o si el criptón está justificado — especificación de fábrica, sin discurso comercial." />
         </section>
 
         <section id="xenon">
           <h2>Xenón: el gas exótico que casi nadie utiliza</h2>
           <p>
-            El xenón es el campeón térmico entre los gases para UVA (Unidad de Vidrio Aislante) — el 21% de la conductividad del aire y el 58% de la del criptón. En teoría, permitiría que una cámara de 6mm alcanzara los valores U de Casa Pasiva. En la práctica, el xenón cuesta entre USD 1.500 y 3.000 por metro cúbico a precio mayorista, aproximadamente 100 veces el criptón. Una UVA (Unidad de Vidrio Aislante) típica de 1m × 1m contiene entre 6 y 16 litros de gas de relleno; el xenón añade entre USD 200 y 400 por m² de UVA frente al argón. Para casi cualquier proyecto, ese dinero aporta mayor beneficio invertido en un mejor recubrimiento de vidrio de baja emisividad (Low-E) o una hoja adicional.
+            El xenón es el campeón térmico entre los gases para DVH (Vidrio Insulado): 21% de la conductividad del aire y 58% de la del criptón. En teoría permitiría que una cámara de 6mm alcanzara valores U de Passivhaus. En la práctica, el xenón cuesta USD 1,500-3,000 por metro cúbico a precio de volumen, aproximadamente 100x el criptón. Un DVH típico de 1m por 1m contiene 6-16 litros de gas de relleno; el xenón añade USD 200-400 por m2 de DVH respecto al argón. En casi todos los proyectos, ese dinero aporta más beneficio invertido en un mejor recubrimiento de baja emisividad (Low-E) o en una hoja adicional.
           </p>
           <p>
             Donde aparece el xenón: prototipos de acristalamiento con aislamiento al vacío (VIG), acristalamiento de cabinas aeroespaciales y un reducido número de proyectos de Casa Pasiva certificados con valor U ultrareducido donde el presupuesto de espesor es inferior a 20mm y el coste no es limitante. Nada de eso es vidrio arquitectónico de uso corriente. Considere el xenón como una especificación que probablemente nunca encontrará y continúe.
@@ -218,7 +219,7 @@ export default function Page() {
         <section id="leak-rate">
           <h2>El problema de la tasa de fuga (EN 1279-3)</h2>
           <p>
-            Toda UVA (Unidad de Vidrio Aislante) tiene fugas. El sistema de sellado (sello primario de PIB (polivinil butiral), sello secundario de silicona o polisulfuro) ralentiza la difusión al mínimo, pero los gases nobles de tamaño molecular acabarán migrando a través de cualquier sellante orgánico. La cuestión es con qué rapidez.
+            Todo DVH (Vidrio Insulado) tiene fugas. El sistema de sellado (sello primario de PIB, sello secundario de silicona o polisulfuro) reduce la difusión al mínimo, pero los gases nobles, de tamaño molecular, acabarán migrando a través de cualquier sellador orgánico. La cuestión es a qué velocidad.
           </p>
           <table>
             <thead>
@@ -278,7 +279,7 @@ export default function Page() {
 
         <section id="spec-sheet">
           <h2>Redacción de la hoja de especificaciones</h2>
-          <p>Una orden de compra clara previene el 90 % de las disputas relacionadas con el relleno de gas. Para cualquier especificación de UVA (Unidad de Vidrio Aislante):</p>
+          <p>Una orden de compra (PO) clara evita el 90% de las disputas sobre el relleno de gas. Para cualquier especificación de DVH (Vidrio Insulado):</p>
           <ol>
             <li>
               <strong>Tipo de gas:</strong> "Relleno de argón" o "relleno de criptón" de forma explícita. No "relleno de gas inerte": esa expresión permite a la fábrica usar aire y alegar cumplimiento.
@@ -287,10 +288,10 @@ export default function Page() {
               <strong>Tasa de llenado:</strong> "Mínimo 90% en el momento de la producción, verificado por muestreo por lote." Clase 1 de EN 1279-3 o clase CBA de ASTM E2190.
             </li>
             <li>
-              <strong>Ancho de cámara:</strong> Nominal en mm. Especifique la composición completa de la UVA (Unidad de Vidrio Aislante): "4mm transparente + 12mm argón + 4mm vidrio de baja emisividad (Low-E) (superficie 3), e = 0,04."
+              <strong>Ancho de cámara:</strong> Nominal en mm. Especifique la composición completa del DVH (Vidrio Insulado): "4mm transparente + 12mm argón + 4mm de baja emisividad (Low-E) (cara 3), e = 0.04."
             </li>
             <li>
-              <strong>Sistema de sellado:</strong> "Doble sello: PIB primario, silicona secundaria." Rechace las ofertas de sello único para cualquier UVA (Unidad de Vidrio Aislante) rellena de gas con una vida útil prevista superior a 10 años.
+              <strong>Sistema de sellado:</strong> "Doble sello: sello primario de PIB, sello secundario de silicona." Rechace las ofertas de sello simple para cualquier DVH (Vidrio Insulado) con relleno de gas destinado a durar más de 10 años.
             </li>
             <li>
               <strong>Perfil separador:</strong> Perfil separador de borde cálido (acero inoxidable o termoplástico) para climas fríos y estándar Passive House. Perfil separador de aluminio estándar aceptable en Zonas 4-5 si el coste es el factor limitante.
@@ -310,7 +311,7 @@ export default function Page() {
         <section id="factory-pov">
           <h2>Qué gas usamos en nuestra línea de Wuhan</h2>
           <p>
-            En nuestra línea de ensamblaje automatizada de UVA (Unidad de Vidrio Aislante) operamos con dos configuraciones de llenado de gas. La configuración estándar es argón al 90% con ancho de cámara de 12 mm o 16 mm (a elección del cliente), doble sello con PIB primario y silicona secundaria, y perfil separador de borde cálido o de aluminio. Aproximadamente el 95% de nuestro volumen de UVA (Unidad de Vidrio Aislante) se despacha de esta forma; cumple la clase 1 de EN 1279-3 con margen y mantiene su rendimiento durante los 25 años de especificación para proyectos de muro cortina en Europa y América del Norte.
+            En nuestra línea automatizada de ensamblaje de DVH (Vidrio Insulado) trabajamos con dos configuraciones de relleno de gas. La configuración estándar es 90% argón con cámara de 12mm o 16mm de ancho (a elección del cliente), doble sello con sello primario de PIB y sello secundario de silicona, y perfil separador de borde cálido o de aluminio. Enviamos aproximadamente el 95% de nuestro volumen de DVH de esta forma; cumple la clase 1 de EN 1279-3 con margen y se mantiene durante toda la especificación de 25 años para proyectos de muro cortina en Europa y Norteamérica.
           </p>
           <p>
             La excepción es el relleno de criptón bajo pedido — representa típicamente entre el 2 % y el 5 % del volumen de proyectos, especificado por clientes en retrofits de Casa Pasiva o muros cortina de perfiles estrechos. Procesamos el criptón en lotes dedicados una vez por semana para minimizar el desperdicio de gas (los costes del criptón hacen que los ciclos de llenado parcial sean muy penalizadores). Pedido mínimo para relleno de criptón: 50 m² por especificación para justificar un lote dedicado. Por debajo de ese volumen, cotizamos, pero recomendamos argón.
@@ -318,7 +319,7 @@ export default function Page() {
           <p>
             Para ambos rellenos, el muestreo de control de calidad extrae una unidad por cada 50 m² de producción y mide la tasa de relleno residual mediante cromatografía de gases. Las unidades que no superan el umbral de tasa de relleno se devuelven para retrabajo, no para envío. Los registros viajan junto con el contenedor.{" "}
             <a href="/blog/how-is-insulated-glass-made">
-              Recorrido completo por nuestra línea de ensamblaje de UVA (Unidad de Vidrio Aislante)
+              Recorrido completo por nuestra línea de ensamblaje de DVH (Vidrio Insulado)
             </a>{" "}
             muestra la estación de relleno de gas en contexto.
           </p>
@@ -342,6 +343,20 @@ export default function Page() {
         </aside>
         <section id="faq">
           <h2>FAQ</h2>
+          {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+          <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Herramienta interactiva de ROI</div>
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div>
+                <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Modele la amortización y el ahorro energético de un DVH (Vidrio Insulado) multicámara</h3>
+                <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Evalúe si pasar de doble hoja con argón a un acristalamiento de triple hoja de alto rendimiento se amortiza con sus costos energéticos locales.</p>
+              </div>
+              <Link href="/tools/triple-pane-roi-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+                Iniciar la calculadora de ROI de DVH (Vidrio Insulado) →
+              </Link>
+            </div>
+          </div>
+
           <FAQ items={faqItems} />
         </section>
       </BlogArticleLayout>

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from "next/link";
 import Script from 'next/script';
 import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd } from "@/_i18n/es/components/blog/BlogArticleLayout";
@@ -243,7 +244,7 @@ export default function Page() {
         <ol>
           <li>
             <strong>Fachada de torre de oficinas, edificio comercial de 6 a 12 plantas.</strong>{' '}
-            Hoja exterior de vidrio laminado con PVB (polivinil butiral) estándar en UVA (Unidad de Vidrio Aislante) de baja emisividad (Low-E). Motivo principal: acristalamiento de seguridad sin requisito de prestaciones estructurales ni acústicas. El SGP (SentryGlas Plus) añadiría aproximadamente un 25 por ciento al presupuesto del vidrio de fachada sin ningún beneficio medible para el proyecto.
+            Hoja exterior laminada con PVB (polivinil butiral) estándar en DVH (Vidrio Insulado) Low-E. Motivo principal: acristalamiento de seguridad sin necesidad de un sobrecosto estructural ni acústico. El SGP (SentryGlas Plus) añadiría aproximadamente un 25 por ciento al presupuesto de vidrio de la fachada, sin ningún beneficio medible para el proyecto.
           </li>
           <li>
             <strong>Barandilla de vidrio sin marco en entreplanta, edificio de uso público.</strong>{' '}
@@ -307,7 +308,7 @@ export default function Page() {
           </li>
         </ul>
         <p>
-          El criterio que aplicamos con nuestros clientes es sencillo: si la aplicación es estructural o crítica para la seguridad, o si el borde queda expuesto o el clima es húmedo, o si la garantía es de 10 años o más, el SGP casi siempre resulta ganador en coste de ciclo de vida, aunque el PVB sea más económico en el día 0. En los demás casos —UVA (Unidad de Vidrio Aislante) en fachadas con marco, particiones interiores, acristalamiento de seguridad en interiores secos— el PVB estándar es la opción correcta. La zona gris es el proyecto con vano de 1,5 a 2,5 m, carga media y exposición moderada; es exactamente ahí donde la herramienta de selección anterior justifica su valor.
+          El criterio que aplicamos con los clientes es sencillo: si la aplicación es estructural o crítica para la seguridad, o si el borde queda expuesto o el clima es húmedo, o si la garantía es de 10 años o más, el SGP (SentryGlas Plus) casi siempre resulta ganador en costo de ciclo de vida, aun cuando el PVB (polivinil butiral) gane en el día 0. En todos los demás casos —DVH (Vidrio Insulado) de fachada enmarcados, particiones interiores, acristalamiento de seguridad en interiores secos— el PVB estándar es la decisión correcta. La zona gris es el proyecto con luz de 1.5 a 2.5 m, carga media y exposición moderada; precisamente ahí es donde el selector anterior demuestra su utilidad.
         </p>
 
         <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="Gratis: Comparativa Global de Códigos de Construcción para Vidrio Arquitectónico" description="PDF de 11 páginas en formato comparativo que cubre los requisitos para vidrio laminado según IBC (Código Internacional de Construcción) de EE. UU., normas europeas EN, GB de China y AS de Australia, para todas las aplicaciones habituales. Descarga gratuita para arquitectos, prescriptores y equipos de compras." />
@@ -315,6 +316,27 @@ export default function Page() {
         <p className="text-sm text-[#8B95A5] mt-6">
           Para una visión global de cómo esta decisión a nivel de producto encaja en una especificación completa de vidrio arquitectónico, consulte nuestra <a href="/blog/architectural-glass-specification-guide" className="text-[#DAA745] hover:underline">guía de especificación de vidrio arquitectónico</a>.
         </p>
+        {/* SG-ART38-RECIP-V1 */}
+        <div className="my-6 rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-sm text-slate-800">
+          <strong>Guía acústica relacionada:</strong> ¿Está comparando láminas intermedias por aislamiento acústico y no por carga de viento? Lea por qué los ionoplastos rígidos pierden amortiguamiento en nuestra 
+          <Link href="/blog/acoustic-laminated-glass-guide" className="font-semibold text-amber-900 underline hover:text-amber-700">
+            guía de vidrio laminado acústico y amortiguamiento de la lámina intermedia
+          </Link>.
+        </div>
+
+
+        {/* SG-ART39-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/35 bg-[#3A4250]/15 p-5 text-sm text-[#F2F0ED]">
+          <strong>¿Está seleccionando combinaciones exactas de hojas (6.38mm, 10.76mm, 13.52mm, 17.52mm o 21.52mm)?</strong> Compare el espesor efectivo según ASTM E1300 y las ventajas y desventajas de PVB (polivinil butiral) frente a EVA (etileno vinil acetato) y SGP (SentryGlas Plus) en nuestra <Link href="/blog/laminated-glass-thickness" className="font-semibold text-[#DAA745] underline">guía completa de espesores del vidrio laminado</Link>.
+        </div>
+        {/* SG-ART40-RECIP-V1 */}
+        <div className="my-6 rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-sm text-slate-800">
+          <strong>Guía de precios relacionada:</strong> ¿Necesita precios completos de contenedor puesto en destino para espesores de 6.38mm-21.52mm y puertos de Medio Oriente, Asia o Latinoamérica? Utilice nuestra 
+          <Link href="/blog/laminated-glass-cost" className="font-semibold text-amber-900 underline hover:text-amber-700">
+            calculadora de costo de vidrio laminado 2026 y FOB Wuhan
+          </Link>.
+        </div>
+
 
         <FAQ items={faqItems} />
 

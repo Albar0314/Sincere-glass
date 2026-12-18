@@ -1,3 +1,4 @@
+import Link from "next/link";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
@@ -183,7 +184,7 @@ export default function Page() {
           <li>La línea de corte de vidrio y la estación de rectificado de bordes — pedir al operario que mida una muestra cortada con calibre delante de usted detecta problemas de tolerancia de inmediato.</li>
           <li>La placa de datos del horno de templado (confirma que la capacidad del horno coincide con lo que le indicaron).</li>
           <li>El autoclave de laminado y la sala de ensamblaje limpia (los defectos de laminado son en un 90% una cuestión de polvo y humedad).</li>
-          <li>La línea de UVA (Unidad de Vidrio Aislante), si se pide vidrio aislante — estación de relleno de argón, dispensador de sellante, comprobador de punto de rocío en el banco de control de calidad.</li>
+          <li>La línea de DVH (Vidrio Insulado), si se pide vidrio insulado — estación de relleno de argón, dosificador de sellante y medidor de punto de rocío en el banco de control de calidad.</li>
           <li>El área de embalaje de producto terminado — un embalaje deficiente destruye más vidrio que cualquier fallo de producción.</li>
         </ol>
 
@@ -212,7 +213,7 @@ export default function Page() {
         </TechNote>
 
         <p>
-          El plazo de entrega estándar desde nuestra fábrica en Wuhan para un pedido mixto de <a href="/products/tempered-glass">tempered</a> and <a href="/products/laminated-glass">vidrio laminado</a> es de 25–35 días desde la confirmación del pedido hasta listo en fábrica (ex-works). El vidrio de baja emisividad (Low-E) con recubrimiento <a href="/products/insulated-glass">unidades de vidrio aislante</a> toman entre 30 y 45 días, porque el plazo de entrega del recubrimiento de baja emisividad (Low-E) y la ventana de curado del doble sello de la UVA (Unidad de Vidrio Aislante) se acumulan de forma secuencial. Añada 1–2 semanas para la inspección previa al embarque y la carga del contenedor. Añada el tiempo de tránsito conforme a la sección de Incoterms que figura a continuación.
+          El plazo de entrega estándar desde nuestra fábrica en Wuhan para un pedido mixto de <a href="/products/tempered-glass">tempered</a> and <a href="/products/laminated-glass">vidrio laminado</a> es de 25–35 días desde la confirmación del pedido hasta listo en fábrica (ex-works). El vidrio de baja emisividad (Low-E) con recubrimiento <a href="/products/insulated-glass">unidades de vidrio insulado (DVH)</a> son de 30–45 días porque el plazo de entrega del recubrimiento Low-E y la ventana de curado del doble sello del DVH (Vidrio Insulado) se acumulan de forma secuencial. Añada 1–2 semanas para la inspección previa al embarque y la carga del contenedor. Añada el tiempo de tránsito según la sección de Incoterms a continuación.
         </p>
 
         <h2 id="stage-4">Etapa 4 — Logística e Incoterms</h2>
@@ -245,7 +246,7 @@ export default function Page() {
 
         <ul>
           <li>
-            <strong>Autoinspección por el equipo de control de calidad de la fábrica</strong> — la opción predeterminada. La fábrica emite un informe de inspección que cubre planitud, calidad de bordes, tolerancia dimensional, orientación del recubrimiento, claridad de la lámina intermedia en el vidrio laminado e integridad del sello de la UVA (Unidad de Vidrio Aislante). Solicite este informe por escrito antes de que la mercancía salga de la planta.
+            <strong>Autoinspección por el equipo de control de calidad de la fábrica</strong> — la opción predeterminada. La fábrica emite un informe de inspección que abarca planitud, calidad de los bordes, tolerancia dimensional, orientación del recubrimiento, claridad de la lámina intermedia del laminado e integridad del sello del DVH (Vidrio Insulado). Solicite este informe por escrito antes de que la mercancía salga de la planta.
           </li>
           <li>
             <strong>Inspección por terceros</strong> — SGS, Intertek, QIMA, Bureau Veritas. El coste es de USD 300–500 por día de inspección en una fábrica de vidrio. Independiente y muy recomendable en pedidos superiores a USD 30,000 o para compradores que realizan su primer pedido.
@@ -253,7 +254,7 @@ export default function Page() {
         </ul>
 
         <p>
-          En cualquier caso, la lista de verificación de inspección para vidrio arquitectónico debe incluir: recuento de paneles frente a la lista de embalaje; tolerancia dimensional (típicamente ±2 mm para corte a medida, ±1 mm para vidrio templado); defectos visuales según <a href="https://www.glass.org/" target="_blank" rel="noopener noreferrer">NGA (National Glass Association)</a> o los límites de la norma EN 572-8; desconchado de bordes; burbujas o delaminación en la lámina intermedia del vidrio laminado; integridad del sello perimetral de la UVA (Unidad de Vidrio Aislante) y comprobación del desecante; verificación de la orientación del recubrimiento mediante un detector de vidrio de baja emisividad (Low-E); integridad de los cajones y presencia de protección en esquinas.
+          En cualquier caso, la lista de verificación de inspección para vidrio arquitectónico debe incluir: recuento de paneles frente a la lista de embalaje; tolerancia dimensional (típicamente ±2 mm para corte a medida, ±1 mm para vidrio templado); defectos visuales según <a href="https://www.glass.org/" target="_blank" rel="noopener noreferrer">NGA (National Glass Association)</a> o los límites de EN 572-8; astillado de bordes; burbujas o delaminación de la lámina intermedia del vidrio laminado; integridad del sello de borde del DVH (Vidrio Insulado) y verificación del desecante; verificación de la orientación del recubrimiento mediante un lápiz detector Low-E; integridad de los cajones y presencia de protecciones de esquina.
         </p>
 
         <h3>Cálculo de carga del contenedor</h3>
@@ -390,6 +391,35 @@ export default function Page() {
             <VideoSchema videoId="7jN6dhjsXls" name="Loaded glass transport truck departing Wuhan factory gate" description="Pedido de vidrio arquitectónico terminado cargado en un camión de transporte, saliendo de la puerta de la fábrica de Sincere Glass en Wuhan, China." uploadDate="2026-12-01" />
           </div>
         </div>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Herramienta interactiva de logística</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Planifique la carga del contenedor antes de solicitar cotización FOB / CIF</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Estime el tonelaje neto de vidrio, el ajuste en cajones de madera y el aprovechamiento de contenedores Open Top de 20ft vs. 40ft para minimizar el costo de flete puesto en destino por metro cuadrado.</p>
+            </div>
+            <Link href="/tools/glass-container-load-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Estimar la carga del contenedor →
+            </Link>
+          </div>
+        </div>
+
+        {/* SG-ART42-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Guía de precios de vidrio curvo relacionada
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">¿Importa vidrio curvado? Atención a la penalización de llenado del contenedor de 20' GP</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            Los cajones curvados de madera contrachapada reducen la carga útil del contenedor de 20 pies de ~19 MT a 9-13 MT y añaden cargos de preparación por radio. Consulte las cifras completas FOB y puesto en destino en nuestra 
+            <Link href="/blog/curved-glass-cost" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              Guía de costos y envío de exportación de vidrio curvado
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={article.relatedProductSlugs || []} />

@@ -68,8 +68,8 @@ const DATA: Record<Construction, {
     }]
   },
   igu: {
-    title: "UVA (Unidad de Vidrio Aislante) 6 / 12A / 6 con vidrio de baja emisividad (Low-E) de capa blanda en la superficie 2",
-    description: "Vidrio aislante con relleno de argón y vidrio de baja emisividad (Low-E) de capa blanda. El recubrimiento Low-E domina el comportamiento óptico, aunque el vidrio extraclaro sigue mejorando la VLT (Transmitancia de Luz Visible) y el IRC (Índice de Reproducción Cromática).",
+    title: "DVH 6 / 12A / 6 con capa blanda Low-E en la superficie 2",
+    description: "Vidrio insulado con relleno de argón y capa blanda Low-E. El recubrimiento Low-E domina el comportamiento óptico, pero el vidrio extraclaro sigue influyendo en la VLT y el IRC.",
     rows: [{
       label: "Transmitancia de luz visible",
       unit: "VLT %",
@@ -108,7 +108,11 @@ export default function LightTransmittanceComparator() {
       </div>
 
       <p className="mb-5 text-sm text-slate-600">
-        Alterne entre una hoja simple, un conjunto laminado con PVB (polivinil butiral) y una UVA (Unidad de Vidrio Aislante) con vidrio de baja emisividad (Low-E). La ventaja del vidrio extraclaro se reduce cuando un recubrimiento Low-E forma parte del conjunto, ya que el recubrimiento domina el comportamiento óptico. La ventaja aumenta en el vidrio laminado, porque el mayor recorrido de la luz magnifica la absorción del hierro.
+        Alterne entre una hoja sencilla, una composición laminada con PVB (polivinil butiral) y un DVH con
+        Low-E. La ventaja del vidrio extraclaro se reduce cuando hay un recubrimiento Low-E en
+        la composición, porque el recubrimiento domina el comportamiento óptico. La ventaja
+        aumenta en el vidrio laminado porque el mayor recorrido de la luz amplifica la
+        absorción del hierro.
       </p>
 
       <div className="mb-6 flex flex-wrap gap-2">

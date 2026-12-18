@@ -273,6 +273,26 @@ export default function Page() {
           <strong className="text-slate-900">Guía relacionada: </strong>
           ¿Necesita coordinar las soluciones de barandilla con los calendarios de muro cortina, claraboya y particiones interiores? Consulte nuestra <Link href="/blog/architectural-glass-applications-guide" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">matriz de aplicaciones de vidrio arquitectónico por zona del edificio</Link> para las reglas de selección de vidrio por zona.
         </div>
+        {/* SG-ART39-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/35 bg-[#3A4250]/15 p-5 text-sm text-[#F2F0ED]">
+          <strong>¿Está comparando barandillas de vidrio laminado de 13.52mm vs. 17.52mm vs. 21.52mm?</strong> Verifique las tolerancias de calibre, la rigidez efectiva y las holguras del perfil base en nuestra <Link href="/blog/laminated-glass-thickness" className="font-semibold text-[#DAA745] underline">guía de ingeniería de espesor y lámina intermedia del vidrio laminado</Link>.
+        </div>
+
+        {/* SG-ART41-RECIP-V1 */}
+        <div className="my-8 rounded-xl border border-[#DAA745]/30 bg-[#1B222C] p-5">
+          <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">
+            Guía relacionada de acristalamiento curvo
+          </p>
+          <p className="text-sm text-[#F2F0ED] font-semibold mb-1.5">¿Diseña barandillas de vidrio curvas para centros comerciales o atrios?</p>
+          <p className="text-sm text-[#8B95A5] leading-relaxed m-0">
+            Las barandillas de vidrio curvas con canto expuesto requieren hojas de vidrio templado de radio coincidente, la estabilidad a la humedad de la SGP (SentryGlas Plus) y una holgura de +/-3 mm en el perfil base. Verifique los límites de Rmin y las composiciones en nuestra 
+            <Link href="/blog/curved-laminated-glass-guide" className="text-[#DAA745] underline hover:text-[#e8b95b]">
+              Guía de especificación de vidrio laminado curvo
+            </Link>
+            .
+          </p>
+        </div>
+
         <FAQ items={faqItems} />
 
         {article.buyerFaq && article.buyerFaq.length > 0 && <FAQ items={article.buyerFaq} title="Adquisición y Entrega" />}

@@ -213,10 +213,10 @@ export default function CurvedTemperedGlassPage() {
           {/* SG-FACTORY-VIDEOS-202612 */}
           <div className="mt-10">
             <div className="rounded-xl overflow-hidden">
-              <YouTubeEmbed videoId="_e_i5xgG_8g" title="Sellado de bordes con silicona secundaria en vidrio aislante curvado" aspectRatio="16/9" />
-              <VideoSchema videoId="_e_i5xgG_8g" name="Curved insulated glass secondary silicone edge sealing" description="Sellado de bordes con silicona estructural secundaria neumática en unidades de vidrio aislante templado curvado en la planta de producción de Sincere Glass en Wuhan." uploadDate="2026-12-01" duration="PT28S" />
+              <YouTubeEmbed videoId="_e_i5xgG_8g" title="Sellado de borde secundario con silicona en vidrio insulado curvado" aspectRatio="16/9" />
+              <VideoSchema videoId="_e_i5xgG_8g" name="Curved insulated glass secondary silicone edge sealing" description="Sellado de borde secundario neumático con silicona estructural en unidades de vidrio insulado (DVH) con vidrio templado curvado en la planta de producción de Sincere Glass en Wuhan." uploadDate="2026-12-01" duration="PT28S" />
             </div>
-            <p className="mt-3 text-xs text-[#8B95A5]">Sellado de bordes con silicona estructural secundaria aplicado a unidades de vidrio aislante templado curvado en nuestra planta de Wuhan.</p>
+            <p className="mt-3 text-xs text-[#8B95A5]">Sellado de borde secundario con silicona estructural aplicado a unidades de vidrio insulado (DVH) con vidrio templado curvado en nuestra planta de Wuhan.</p>
           </div>
 
         </div>
@@ -366,5 +366,34 @@ export default function CurvedTemperedGlassPage() {
           </div>
         </div>
       </section>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:product-hub */}
+        <section className="border-t border-[#3A4250]/40 bg-[#1C1F26] py-14">
+          <div className="max-w-7xl mx-auto px-6 md:px-12">
+            <h2 className="text-2xl font-bold text-[#F2F0ED] tracking-tight">Herramientas de ingeniería y guías técnicas</h2>
+            <p className="mt-2 text-sm text-[#8B95A5] max-w-2xl">Verifique los límites dimensionales, planifique el embalaje de exportación y compare el acristalamiento de fachada curvo frente al plano.</p>
+            <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <Link href="/tools/glass-max-panel-size-calculator" className="group rounded-xl border border-[#3A4250]/50 bg-[#3A4250]/15 p-5 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Calculator</div>
+              <h3 className="mt-1.5 text-base font-semibold text-[#F2F0ED] group-hover:text-[#DAA745] transition-colors">Calculadora de tamaño máximo de panel</h3>
+              <p className="mt-1.5 text-xs text-[#8B95A5] leading-relaxed">Verifique la longitud de arco, el espesor y la viabilidad del vidrio templado curvado.</p>
+            </Link>
+            <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-[#3A4250]/50 bg-[#3A4250]/15 p-5 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Calculator</div>
+              <h3 className="mt-1.5 text-base font-semibold text-[#F2F0ED] group-hover:text-[#DAA745] transition-colors">Calculadora de carga de contenedor</h3>
+              <p className="mt-1.5 text-xs text-[#8B95A5] leading-relaxed">Estime la superficie de la caja de exportación y el peso útil del contenedor.</p>
+            </Link>
+            <Link href="/blog/curved-glass-vs-flat-glass" className="group rounded-xl border border-[#3A4250]/50 bg-[#3A4250]/15 p-5 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Comparativa</div>
+              <h3 className="mt-1.5 text-base font-semibold text-[#F2F0ED] group-hover:text-[#DAA745] transition-colors">Vidrio curvado vs. vidrio plano</h3>
+              <p className="mt-1.5 text-xs text-[#8B95A5] leading-relaxed">Multiplicadores de costo, radio mínimo de curvatura y compromisos del diseño facetado.</p>
+            </Link>
+            <Link href="/blog/curtain-wall-glass-specification" className="group rounded-xl border border-[#3A4250]/50 bg-[#3A4250]/15 p-5 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Facade</div>
+              <h3 className="mt-1.5 text-base font-semibold text-[#F2F0ED] group-hover:text-[#DAA745] transition-colors">Especificación de Vidrio para Muro Cortina</h3>
+              <p className="mt-1.5 text-xs text-[#8B95A5] leading-relaxed">Tolerancias de acristalamiento estructural y normas regionales de fachada.</p>
+            </Link>
+            </div>
+          </div>
+        </section>
     </>;
 }

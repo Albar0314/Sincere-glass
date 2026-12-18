@@ -208,7 +208,7 @@ export default function CavityWidthOptimizer() {
       </div>
 
       <p className="mt-3 text-xs text-slate-500">
-        Los valores son aproximaciones técnicas para una UVA (Unidad de Vidrio Aislante) de baja emisividad (Low-E) 4-X-4 con una capa blanda a e = 0,04, calculados según EN 673 Anexo A. El valor U de la ventana completa con marco será 0,2–0,4 superior.
+        Los valores son aproximaciones de ingeniería para un DVH (Vidrio Insulado) Low-E 4-X-4 con un recubrimiento de capa blanda con e = 0.04, calculadas según EN 673 Anexo A. El valor U de la ventana completa con marco será 0.2-0.4 superior.
       </p>
     </div>;
 }

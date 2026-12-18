@@ -27,7 +27,7 @@ const toc: TOCItem[] = [{
   level: 3
 }, {
   id: 'igu',
-  text: "3. Ensamblaje de UVA (Unidad de Vidrio Aislante) — Ingeniería de sistema sellado",
+  text: "3. Ensamblaje de DVH (Vidrio Insulado) — Ingeniería de sistemas sellados",
   level: 3
 }, {
   id: 'process-map',
@@ -69,11 +69,10 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["Tres procesos principales de fabricación transforman el vidrio recocido en bruto en productos arquitectónicos terminados: el templado (térmico), el laminado (unión química) y el ensamblaje de UVA (Unidad de Vidrio Aislante) (sistema sellado).", "Cada proceso responde a una preocupación diferente del comprador: el templado para la resistencia de seguridad, el laminado para la retención de fragmentos y el aislamiento acústico, y la UVA (Unidad de Vidrio Aislante) para el rendimiento energético.", "La mayoría de los edificios modernos utilizan vidrio que ha pasado por 2 o 3 de estos procesos: una UVA (Unidad de Vidrio Aislante) de vidrio laminado de baja emisividad (Low-E), por ejemplo, atraviesa los tres.", "Pocas fábricas de gama media ejecutan los tres procesos internamente. La producción de fuente única es determinante para los productos combinados: la manipulación entre distintas fábricas genera riesgo de calidad.", "Nuestra instalación de 20.000 m² en Wuhan ejecuta los 3 procesos en líneas dedicadas (2 hornos de templado, 2 autoclaves de laminado, 2 líneas de UVA (Unidad de Vidrio Aislante)) — una de las mayores capacidades multiproceso de la provincia de Hubei."]} />
+        <TLDRBox takeaways={["Tres procesos principales de fabricación convierten el vidrio recocido en bruto en productos arquitectónicos terminados: templado (térmico), laminado (unión química) y ensamblaje de DVH (Vidrio Insulado) (sistema sellado).", "Cada proceso responde a una preocupación distinta del comprador: el templado, a la resistencia y la seguridad; el laminado, a la retención de fragmentos y a la acústica; el DVH (Vidrio Insulado), al desempeño energético.", "La mayoría de los edificios modernos utilizan vidrio que ha pasado por 2–3 de estos procesos. Un DVH (Vidrio Insulado) laminado Low-E, por ejemplo, pasa por los tres.", "Pocas fábricas de gama media ejecutan los tres procesos internamente. La producción de fuente única es determinante para los productos combinados: la manipulación entre distintas fábricas genera riesgo de calidad.", "Nuestra planta de Wuhan, de 20,000 m², ejecuta los 3 procesos en líneas dedicadas (2 hornos de templado, 2 autoclaves de laminado, 2 líneas de DVH (Vidrio Insulado)), una de las mayores capacidades multiproceso de la provincia de Hubei."]} />
 
         <p>
-          La mayoría del contenido dirigido al comprador trata el vidrio arquitectónico como una <em>product</em> — vidrio templado,
-          vidrio laminado, vidrio de baja emisividad (Low-E), UVA (Unidad de Vidrio Aislante). Pero cada uno de esos productos está definido por el{' '}
+          La mayoría del contenido dirigido al comprador trata el vidrio arquitectónico como una <em>product</em> — vidrio templado, vidrio laminado, vidrio de baja emisividad (Low-E), DVH (Vidrio Insulado). Pero cada uno de esos productos queda definido por el{' '}
           <em>proceso de fabricación</em> que lo crea. Comprender los tres procesos
           es importante por dos razones: indica qué capacidades del proveedor hay que buscar y
           explica por qué algunos productos son económicos y otros son costosos.
@@ -100,7 +99,7 @@ export default function Page() {
 
         <TechNote type="tip" title="La lógica del selector">
           <p>
-            Las cuatro opciones corresponden a los cuatro pedidos de vidrio arquitectónico más comunes: templado de proceso único (solo seguridad), laminado de proceso único (retención de fragmentos), UVA (Unidad de Vidrio Aislante) de proceso único (solo rendimiento térmico), o la combinación laminado-UVA que requieren las fachadas de alta gama. El selector indica qué líneas de producción deben intervenir — lo que, a su vez, determina qué proveedores pueden fabricarlo realmente.
+            Las cuatro opciones corresponden a los cuatro pedidos más habituales de vidrio arquitectónico: vidrio templado de un solo proceso (solo seguridad), vidrio laminado de un solo proceso (retención de fragmentos), DVH (Vidrio Insulado) de un solo proceso (solo desempeño térmico), o el DVH (Vidrio Insulado) laminado combinado que requieren las fachadas premium. El selector indica qué líneas de producción deben intervenir y, a su vez, qué proveedores pueden realmente fabricarlo.
           </p>
         </TechNote>
 
@@ -146,20 +145,20 @@ export default function Page() {
 
         <LeadMagnetCTA variant="inline" articleSlug="architectural-glass-manufacturing-guide" />
 
-        <h3 id="igu">3. Ensamblaje de UVA (Unidad de Vidrio Aislante) — Ingeniería de sistema sellado</h3>
+        <h3 id="igu">3. Ensamblaje de DVH (Vidrio Insulado) — Ingeniería de sistemas sellados</h3>
 
         <p>
-          El montaje de UVA (Unidad de Vidrio Aislante) construye una unidad de vidrio aislante: dos o más hojas de vidrio separadas por una cámara sellada rellena de gas inerte (típicamente argón), delimitada por un perfil separador relleno de desecante y un perímetro de doble sello. El proceso se desarrolla en una línea de montaje de 8 estaciones: preparación del vidrio, ensamblaje del marco separador, sello primario de butil, prensa de ensamblaje, relleno de gas, sellado del orificio de llenado, sello secundario de silicona y curado.
+          El ensamblaje de DVH (Vidrio Insulado) fabrica una unidad de vidrio insulado (DVH): dos o más hojas de vidrio separadas por una cámara sellada rellena de gas inerte (normalmente argón), delimitada por un perfil separador con desecante y un perímetro de doble sello. El proceso se desarrolla en una línea de ensamblaje de 8 estaciones: preparación del vidrio, ensamblaje del marco del perfil separador, sello primario de butilo, prensa de ensamblaje, relleno de gas, sellado del orificio de llenado, sello secundario de silicona y curado.
         </p>
 
         <p>
-          A diferencia del templado o el laminado (ambos eventos térmicos únicos), el montaje de UVA es un proceso secuencial en el que cinco componentes deben funcionar conjuntamente durante más de 25 años en un sistema sellado que nunca puede abrirse para mantenimiento. El rendimiento térmico proviene del relleno de argón y el recubrimiento de vidrio de baja emisividad (Low-E); la vida útil depende del sistema de doble sello. Especificación base para torres de oficinas comerciales, ventanas residenciales en climas templados y fríos, y cualquier edificio con cargas de climatización significativas.
+          A diferencia del templado o el laminado (ambos eventos térmicos únicos), el ensamblaje de DVH (Vidrio Insulado) es una disciplina secuencial en la que cinco componentes deben funcionar conjuntamente durante más de 25 años en un sistema sellado que nunca puede abrirse para su mantenimiento. El desempeño térmico proviene del relleno de gas y del recubrimiento Low-E; la vida útil, del sistema de doble sello. Es la especificación base para torres de oficinas comerciales, ventanas residenciales en climas templados y fríos, y cualquier edificio con cargas de climatización significativas.
         </p>
 
         <p className="text-sm">
           <strong>Análisis en profundidad:</strong>{' '}
           <a href="/blog/how-is-insulated-glass-made">
-            ¿Cómo se fabrica el vidrio aislante? Dentro del sistema sellado de 25 años que reduce las pérdidas de calor en un 70 %
+            ¿Cómo se fabrica el vidrio insulado? El sistema sellado de 25 años que reduce la pérdida de calor en un 70%
           </a>
         </p>
 
@@ -177,10 +176,10 @@ export default function Page() {
 
         <ul>
           <li>
-            <strong>El templado está presente en casi todo.</strong> Incluso los productos que parecen ser de otra categoría (vidrio laminado, vidrio esmaltado, UVA (Unidad de Vidrio Aislante) de baja emisividad) suelen comenzar con hojas de vidrio templado, ya que el vidrio de seguridad es un requisito normativo en la mayoría de las aplicaciones de vidrio arquitectónico.
+            <strong>El templado está presente en casi todo.</strong> Incluso los productos que parecen tratarse de otra cosa (vidrio laminado, vidrio esmaltado, DVH (Vidrio Insulado) de baja emisividad (Low-E)) suelen partir de hojas de vidrio templado, porque el vidrio de seguridad es obligatorio por norma en la mayoría de las aplicaciones de vidrio arquitectónico.
           </li>
           <li>
-            <strong>Los productos combinados requieren las tres líneas.</strong> Un laminado-UVA — la especificación de fachada premium para proyectos de alta gama — pasa primero por el templado (ambas hojas templadas), luego por el laminado (hoja exterior laminada) y finalmente por el ensamblaje de la UVA (exterior laminado + interior templado de baja emisividad ensamblados en la unidad final). Un proveedor sin las tres líneas no puede fabricar este producto en sus propias instalaciones.
+            <strong>Los productos combinados requieren las tres líneas.</strong> Un DVH (Vidrio Insulado) laminado, la especificación de fachada premium para proyectos de alto nivel, pasa primero por templado (ambas hojas templadas), luego por laminado (hoja exterior laminada) y finalmente por el ensamblaje del DVH (Vidrio Insulado), donde la hoja exterior laminada y la hoja interior templada Low-E se ensamblan en la unidad final. Un proveedor que no cuente con las tres líneas no puede fabricar este producto internamente.
           </li>
         </ul>
 
@@ -192,13 +191,13 @@ export default function Page() {
 
         <ul>
           <li>
-            <strong>Los productos combinados permanecen en una sola instalación.</strong> Nuestro flujo de trabajo para laminado-UVA sigue la secuencia templado → laminado → ensamblaje de UVA en paneles dimensionados para las tres líneas, con trazabilidad completa por lote. El traslado entre fábricas introduce riesgo de daños por manipulación, incertidumbre en los plazos y disputas sobre responsabilidad cuando surgen problemas de calidad.
+            <strong>Los productos combinados permanecen en una sola instalación.</strong> Nuestro flujo de trabajo de DVH (Vidrio Insulado) laminado va de templado → laminado → ensamblaje de DVH (Vidrio Insulado) en paneles dimensionados para las tres líneas, con trazabilidad completa por lote. El traslado entre fábricas introduce riesgo de daños por manipulación, incertidumbre en los plazos y cruce de responsabilidades cuando surgen problemas de calidad.
           </li>
           <li>
-            <strong>Capacidad jumbo en las tres líneas.</strong> Nuestro horno de templado procesa paneles de hasta 3m × 15m. Nuestro autoclave de laminado maneja paneles de hasta 3m × 15m. Nuestra línea de UVA automática de gran formato con relleno de argón puede acomodar los paneles laminados jumbo resultantes. Las fábricas de nivel medio suelen tener capacidad jumbo en uno de los procesos, pero no en los tres.
+            <strong>Capacidad jumbo en las tres líneas.</strong> Nuestro horno de templado procesa paneles de hasta 3m × 15m. Nuestro autoclave de laminado procesa paneles de hasta 3m × 15m. Nuestra línea automática ultragrande de DVH (Vidrio Insulado) con relleno de argón puede alojar los paneles laminados jumbo resultantes. Las fábricas de nivel medio suelen tener capacidad jumbo en un proceso, pero no en los tres.
           </li>
           <li>
-            <strong>Responsabilidad de calidad con fuente única.</strong> Si un laminado-UVA falla en obra, podemos rastrear el problema hasta un lote, ciclo y partida de materia prima específicos en los tres procesos. Una cadena de suministro multifábrica no puede ofrecer esta trazabilidad.
+            <strong>Responsabilidad de calidad con fuente única.</strong> Si un DVH (Vidrio Insulado) laminado falla en obra, podemos rastrear el problema hasta un lote, un ciclo y una partida de materia prima específicos en los tres procesos. Una cadena de suministro con varias fábricas no puede ofrecer esto.
           </li>
           <li>
             <strong>Más de 15 años de trayectoria en el mercado nacional.</strong> Nuestras dos instalaciones (武汉欣城 y 湖北欣之城) han operado estas líneas para el mercado interno chino desde principios de la década de 2010. La oferta para el mercado de exportación es nueva, pero la capacidad de producción es consolidada.
@@ -219,17 +218,17 @@ export default function Page() {
             <strong>¿Produce vidrio laminado en sus propias instalaciones o lo subcontrata?</strong> Si se subcontrata, ¿quién es el subcontratista y cuál es su sistema de calidad?
           </li>
           <li>
-            <strong>¿Puede producir vidrio laminado combinado con UVA (Unidad de Vidrio Aislante) en una sola instalación?</strong> En caso afirmativo, ¿qué líneas de producción intervienen y cuál es el plazo de entrega habitual?
+            <strong>¿Pueden producir DVH (Vidrio Insulado) laminado combinado en una sola planta?</strong> En caso afirmativo, ¿qué líneas de producción intervienen y cuál es el plazo de entrega habitual?
           </li>
           <li>
-            <strong>¿Qué certificaciones se incluyen con los pedidos de exportación?</strong> Mínimo requerido: certificación 3C (CCC) conforme a las normas nacionales chinas, con informes de ensayo según las normas GB aplicables (15763.2 para vidrio templado, 15763.3 para vidrio laminado, 11944 para UVA (Unidad de Vidrio Aislante)). Para exportación, informes de ensayo adecuados para la revisión de cumplimiento con ASTM C1048, EN 12150 o AS/NZS 2208.
+            <strong>¿Qué certificaciones se incluyen con los pedidos de exportación?</strong> Mínimo esperable: certificación 3C (CCC) conforme a las normas nacionales chinas, con informes de ensayo según las normas GB correspondientes (15763.2 para vidrio templado, 15763.3 para vidrio laminado y 11944 para DVH (Vidrio Insulado)). Para exportación, informes de ensayo adecuados para la revisión de conformidad con ASTM C1048, EN 12150 o AS/NZS 2208.
           </li>
           <li>
             <strong>¿Puede proporcionar registros de lote de un pedido reciente representativo?</strong>{' '}
             Esta es la prueba diagnóstica: una fábrica real mantiene registros de producción; una empresa comercializadora no puede presentarlos porque no fabricó el vidrio.
           </li>
           <li>
-            <strong>¿Cuál es su proceso de control de calidad para el porcentaje de llenado de gas en las UVA (Unidad de Vidrio Aislante)?</strong> Cualquier fábrica que afirme fabricar UVA (Unidad de Vidrio Aislante) con relleno de argón sin capacidad de medición está haciendo suposiciones.
+            <strong>¿Cuál es su proceso de control de calidad del porcentaje de relleno de gas en el DVH (Vidrio Insulado)?</strong> Cualquier fábrica que afirme fabricar "DVH (Vidrio Insulado) con relleno de argón" sin capacidad de medición está adivinando.
           </li>
           <li>
             <strong>¿Cuál es el sistema de doble sellado estándar?</strong> PIB + silicona es el estándar premium; PIB + polisulfuro es de nivel intermedio; el sellado simple es exclusivo para uso residencial de gama básica.
@@ -245,14 +244,7 @@ export default function Page() {
 
         <TechNote type="warning" title="Señales de alerta en las respuestas de proveedores">
           <p>
-            Esté atento a: incapacidad para especificar el tamaño del horno de templado, respuestas
-            vagas sobre "cualquier capacidad de producción," ausencia de informes de ensayo,
-            ausencia de registros de lote, ausencia de datos de control de calidad para el llenado
-            de gas en UVA (Unidad de Vidrio Aislante), negativa a aceptar visitas a las
-            instalaciones, precios significativamente por debajo del mercado, o cotizaciones que
-            mezclan "FOB cualquier puerto de China" (indicio de intermediario, no de fábrica).
-            Cualquiera de estos factores debe motivar una auditoría más exhaustiva antes de
-            realizar pedidos.
+            Esté atento a: incapacidad para especificar el tamaño del horno de templado, respuestas vagas sobre "cualquier capacidad de producción", ausencia de informes de ensayo, ausencia de registros de lote, ausencia de datos de control de calidad del relleno de gas del DVH (Vidrio Insulado), falta de disposición para aceptar visitas a la planta, precios drásticamente inferiores a los del mercado o cotizaciones que mezclan "FOB cualquier puerto de China" (indica un intermediario, no una fábrica). Cualquiera de estas señales debería motivar una auditoría más profunda antes de realizar pedidos.
           </p>
         </TechNote>
 

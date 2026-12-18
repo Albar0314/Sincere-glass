@@ -48,7 +48,7 @@ const families: Family[] = [{
   linkLabel: "Vidrio templado vs. vidrio laminado →"
 }, {
   id: 'insulated',
-  name: "Aislante (UVA)",
+  name: "Insulado: DVH (Vidrio Insulado)",
   desc: "Cavidad sellada + vidrio de baja emisividad (Low-E). Ahorro energético.",
   position: {
     x: 200,
@@ -56,7 +56,7 @@ const families: Family[] = [{
   },
   color: '#60A5FA',
   linkHref: '/blog/insulated-glass-vs-laminated-glass',
-  linkLabel: "Vidrio aislante vs laminado →"
+  linkLabel: "Vidrio insulado vs. vidrio laminado →"
 }, {
   id: 'coated',
   name: "Recubierto (Low-E / esmaltado)",

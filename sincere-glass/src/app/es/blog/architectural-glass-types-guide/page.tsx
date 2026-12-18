@@ -32,7 +32,7 @@ const toc: TOCItem[] = [{
   level: 3
 }, {
   id: 'insulated-family',
-  text: "4. Vidrio aislante (UVA)",
+  text: "4. Vidrio insulado (DVH)",
   level: 3
 }, {
   id: 'coated-family',
@@ -74,7 +74,7 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["El vidrio arquitectónico se divide en 5 familias funcionales: recocido (en bruto), templado (resistencia de seguridad), laminado (retención ante rotura), aislante (eficiencia energética) y con recubrimiento (baja emisividad / decorativo).", "La lógica de selección no se basa en \"cuál es el mejor\", sino en qué modo de fallo no puede aceptar: lesiones por impacto, caída de fragmentos, pérdida de calor o daño por radiación UV.", "La mayoría de los edificios modernos emplean entre 2 y 3 tipos en combinación (por ejemplo, puertas de vidrio templado + acristalamiento laminado en cubierta + ventanas con vidrio aislante). Pocos proyectos especifican un único tipo en toda la obra.", "Nuestra instalación de 20.000 m² produce las 5 familias en planta propia, incluido el laminado combinado con UVA (Unidad de Vidrio Aislante) en nuestras líneas jumbo de 3 m × 15 m — una de las mayores capacidades de la provincia de Hubei.", "Esta guía abarca las 5 familias, incluye enlaces a artículos comparativos detallados y concluye con una herramienta de selección interactiva y una lista de verificación para adquisiciones."]} />
+        <TLDRBox takeaways={["El vidrio arquitectónico se divide en 5 familias funcionales: recocido (en bruto), templado (resistencia de seguridad), laminado (retención ante rotura), aislante (eficiencia energética) y con recubrimiento (baja emisividad / decorativo).", "La lógica de selección no se basa en \"cuál es el mejor\", sino en qué modo de fallo no puede aceptar: lesiones por impacto, caída de fragmentos, pérdida de calor o daño por radiación UV.", "La mayoría de los edificios modernos combinan 2-3 tipos (p. ej., puertas de vidrio templado, vidrio laminado en voladizos y ventanas de vidrio insulado). Pocos proyectos especifican un único tipo en toda la obra.", "Nuestra fábrica de 20,000 m² produce las 5 familias internamente, incluido el vidrio laminado-DVH combinado en nuestras líneas de vidrio jumbo de 3m × 15m, entre las más grandes de la provincia de Hubei.", "Esta guía abarca las 5 familias, incluye enlaces a artículos comparativos detallados y concluye con una herramienta de selección interactiva y una lista de verificación para adquisiciones."]} />
 
         <p>
           "¿Qué tipo de vidrio debo usar?" es una pregunta sin respuesta universal: depende
@@ -119,7 +119,8 @@ export default function Page() {
 
         <p>
           Las conexiones del mapa anterior no son arbitrarias. <strong>Annealed</strong> en la parte superior está la materia prima — todas las demás familias parten de una hoja de vidrio flotado recocido. <strong>Tempered</strong> and <strong>laminated</strong> son las dos versiones de vidrio de seguridad mejorado, cada una orientada a un modo de fallo diferente. <strong>Insulated</strong> las unidades se construyen con hojas de vidrio templado o vidrio laminado (nunca vidrio recocido, por razones de seguridad).{' '}
-          <strong>Coated</strong> el vidrio es un tratamiento superficial que puede aplicarse a cualquiera de las otras familias, pero se utiliza con mayor frecuencia como vidrio de baja emisividad (Low-E) en el interior de una UVA (Unidad de Vidrio Aislante).
+          <strong>Coated</strong> el vidrio es un tratamiento superficial que puede aplicarse a cualquiera de
+          las demás familias, pero se emplea con mayor frecuencia como vidrio de baja emisividad (Low-E) dentro de un DVH.
         </p>
 
         <h3 id="annealed-family">1. Vidrio flotado recocido — La materia prima</h3>
@@ -175,23 +176,30 @@ export default function Page() {
 
         <LeadMagnetCTA variant="inline" articleSlug="architectural-glass-types-guide" />
 
-        <h3 id="insulated-family">4. Vidrio Aislante (UVA) — Rendimiento Energético</h3>
+        <h3 id="insulated-family">4. Vidrio insulado (DVH) — Rendimiento energético</h3>
 
         <p>
-          Una unidad de vidrio aislante (UVA) está compuesta por dos o más hojas de vidrio separadas por una cámara sellada rellena de gas inerte (típicamente argón) y delimitada por un perfil separador de borde cálido. El problema técnico que resuelve es la transferencia de calor: una UVA básica de configuración 6+12A+6 alcanza un valor U de 2,6–2,8 W/m²·K; con recubrimiento de vidrio de baja emisividad (Low-E), este valor desciende a 1,4–1,8 — una mejora del 70 % respecto al acristalamiento de hoja simple.
+          Una unidad de vidrio insulado (DVH) está formada por dos o más hojas de vidrio separadas por una cámara sellada
+          rellena de gas inerte (normalmente argón) y delimitada por un perfil separador de borde cálido. El
+          problema de ingeniería que resuelve es la transferencia de calor: un DVH básico 6+12A+6 alcanza un valor U
+          de 2.6-2.8 W/m²·K; con recubrimiento Low-E, este baja a 1.4-1.8, una mejora del 70%
+          respecto al acristalamiento simple.
         </p>
 
         <p>
-          Las UVA son la especificación de referencia para torres de oficinas comerciales, ventanas residenciales en climas templados y fríos, y cualquier edificio donde los costes de climatización representen un gasto operativo significativo. En fachadas premium que combinan UVA con vidrio laminado de seguridad, el resultado es una "UVA laminada" — la configuración que recomendamos para proyectos de alta gama.
+          Los DVH son la especificación base para torres de oficinas comerciales, ventanas residenciales
+          en climas templados y fríos, y cualquier edificio donde los costos de climatización representen un gasto operativo
+          significativo. En fachadas premium que combinan DVH con vidrio de seguridad laminado, el
+          resultado es un "DVH laminado", la configuración que recomendamos para proyectos de alta gama.
         </p>
 
         <p className="text-sm">
           <strong>Análisis en profundidad:</strong>{' '}
           <a href="/blog/insulated-glass-vs-laminated-glass">
-            Vidrio Aislante vs Vidrio Laminado: ¿Cuál Necesita Realmente su Proyecto?
+            Vidrio insulado frente a vidrio laminado: ¿cuál necesita realmente su proyecto?
           </a>{' '}
           · <strong>Página del producto:</strong>{' '}
-          <a href="/products/insulated-glass">Detalles del Vidrio Aislante</a>
+          <a href="/products/insulated-glass">Detalles del vidrio insulado</a>
         </p>
 
         <h3 id="coated-family">5. Vidrio con Recubrimiento — Baja Emisividad y Esmaltado</h3>
@@ -202,7 +210,10 @@ export default function Page() {
 
         <ul>
           <li>
-            <strong>Recubrimiento de baja emisividad (Low-E)</strong> — una capa metálica microscópicamente delgada (recubrimiento por pulverización catódica de capa blanda o recubrimiento pirolítico de capa dura) que refleja el calor infrarrojo mientras transmite la luz visible. Se utiliza casi exclusivamente en la superficie n.º 2 o n.º 3 de una UVA (Unidad de Vidrio Aislante) para mejorar el rendimiento térmico.
+            <strong>Recubrimiento de baja emisividad (Low-E)</strong> — una capa metálica microscópicamente fina
+            (capa blanda por pulverización catódica o capa dura pirolítica) que refleja el calor infrarrojo
+            y deja pasar la luz visible. Se utiliza casi exclusivamente en la cara n.º 2 o n.º 3 de
+            un DVH para mejorar el rendimiento térmico.
           </li>
           <li>
             <strong>Vidrio esmaltado (vidrio con frita cerámica)</strong> — tinta cerámica cocida sobre la superficie del vidrio a temperatura de templado, creando un color o patrón decorativo permanente. Se utiliza en paneles spandrel (zonas opacas de un muro cortina que ocultan los forjados), paredes de diseño y aplicaciones decorativas.
@@ -223,10 +234,12 @@ export default function Page() {
 
         <ul>
           <li>
-            <strong>Muros cortina (edificios comerciales en altura):</strong> UVA (Unidad de Vidrio Aislante) laminada con recubrimiento de baja emisividad (Low-E). Rendimiento térmico para el ahorro en climatización; hoja exterior laminada para seguridad frente a caídas y reserva de resistencia a la carga de viento.
+            <strong>Muros cortina (edificios comerciales en altura):</strong> DVH laminado con recubrimiento Low-E.
+            Rendimiento térmico para el ahorro en climatización; hoja exterior laminada para
+            seguridad anticaídas y reserva de resistencia a la carga de viento.
           </li>
           <li>
-            <strong>Ventanas residenciales (clima templado):</strong> Vidrio aislante con recubrimiento de baja emisividad (Low-E). Relleno de argón si el presupuesto lo permite. Sin capa laminada salvo que el ruido de la calle sea un factor específico.
+            <strong>Ventanas residenciales (clima templado):</strong> Vidrio insulado con recubrimiento de baja emisividad (Low-E). Relleno de argón si el presupuesto lo permite. Sin vidrio laminado, salvo que el ruido de la calle sea un problema específico.
           </li>
           <li>
             <strong>Mamparas de ducha y puertas de vidrio:</strong> Vidrio templado, espesor mínimo de 8 mm, con pulido de bordes. La versión laminada añade protección UV y retención de fragmentos en diseños sin marco.
@@ -263,8 +276,7 @@ export default function Page() {
 
         <ul>
           <li>
-            <strong>Tipo de vidrio</strong> — vidrio recocido / vidrio templado / vidrio laminado / UVA (Unidad de Vidrio Aislante) / configuración combinada
-            (p. ej., "UVA laminado templado: 6 mm Low-E templado + 12 mm argón + 6 mm templado incoloro + 1,52 mm PVB (polivinil butiral) + 6 mm templado incoloro")
+            <strong>Tipo de vidrio</strong> — vidrio recocido / vidrio templado / vidrio laminado / DVH (Vidrio Insulado) / configuración combinada (p. ej., "DVH (Vidrio Insulado) templado laminado: 6mm de vidrio templado Low-E + 12mm de relleno de argón + 6mm de vidrio templado transparente + 1.52mm de PVB (polivinil butiral) + 6mm de vidrio templado transparente")
           </li>
           <li>
             <strong>Espesor por hoja</strong> — cada hoja de vidrio del conjunto por separado
@@ -285,7 +297,7 @@ export default function Page() {
             <strong>Especificación de lámina intermedia</strong> — PVB (polivinil butiral) / SGP (SentryGlas Plus) / PVB (polivinil butiral) acústico; espesor en mm
           </li>
           <li>
-            <strong>Relleno de gas</strong> — aire / relleno de argón / relleno de criptón (para UVA (Unidad de Vidrio Aislante))
+            <strong>Relleno de gas</strong> — aire / argón / criptón (para DVH (Vidrio Insulado))
           </li>
           <li>
             <strong>Tipo de perfil separador</strong> — aluminio / perfil separador de borde cálido (TPS, Super Spacer, etc.)
@@ -314,7 +326,7 @@ export default function Page() {
         </p>
         <ul className="space-y-2 text-sm text-slate-700 dark:text-slate-300">
           <li>¿No tiene claro dónde termina el acristalamiento de vidrio flotado estándar y dónde comienzan las exigencias de los códigos de seguridad? Comience con nuestra <a href="/blog/tempered-glass-vs-annealed-glass" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">guía de resistencia y normativa: vidrio flotado recocido frente a vidrio templado de seguridad</a>.</li>
-          <li>¿Busca equilibrar el cumplimiento del código energético con los objetivos acústicos STC (Clase de Transmisión Sonora)? Compare <a href="/blog/insulated-glass-vs-laminated-glass" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">las compensaciones acústicas y térmicas entre el vidrio aislante y el vidrio laminado</a>.</li>
+          <li>¿Busca equilibrar el cumplimiento del código energético con los objetivos acústicos STC (Clase de Transmisión Sonora)? Compare <a href="/blog/insulated-glass-vs-laminated-glass" className="font-medium text-amber-700 underline underline-offset-2 hover:text-amber-600 dark:text-amber-400">compromisos acústicos y térmicos entre vidrio insulado y vidrio laminado</a>.</li>
         </ul>
       </div>
 
@@ -323,6 +335,15 @@ export default function Page() {
           <strong className="text-slate-900">Guía relacionada: </strong>
           ¿Contempla elevaciones cilíndricas o curvas en lugar de paneles planos segmentados? Explore los radios de curvatura mínimos, las tolerancias ópticas y las compensaciones de coste en nuestra <Link href="/blog/curved-glass-vs-flat-glass" className="font-semibold text-sky-700 underline decoration-sky-300 underline-offset-2 hover:text-sky-900">comparación de diseño y coste: vidrio curvado frente a vidrio plano</Link>.
         </div>
+        {/* SG-ART43-RECIP-V1 */}
+        <div className="my-6 rounded-xl border border-[#3A4250]/50 bg-[#1C1F26] p-4 text-sm text-[#CBD5E1]">
+          <strong className="text-[#DAA745]">Guía relacionada sobre recubrimientos de baja emisividad (Low-E): </strong>
+          ¿Va a especificar vidrio con recubrimiento de alta eficiencia energética para fachadas en climas cálidos o para renovaciones monolíticas? Compare la química de los recubrimientos en nuestra{" "}
+          <Link href="/blog/hard-coat-vs-soft-coat-low-e-glass" className="text-[#DAA745] underline hover:text-[#F2F0ED]">
+            guía de vidrio de baja emisividad (Low-E): capa dura pirolítica vs. capa blanda por pulverización catódica
+          </Link>.
+        </div>
+
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={['tempered-glass', 'laminated-glass', 'insulated-glass', 'low-e-glass', 'enameled-glass']} />

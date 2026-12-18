@@ -93,7 +93,7 @@ export default function Page() {
               El límite de volumen es la longitud útil del suelo del contenedor (longitud interior menos 0,3 m de holgura en la puerta) multiplicada por una densidad de empaque efectiva para la estrategia de embalaje elegida, expresada en metros cuadrados de vidrio por metro de suelo. El menor de los dos límites es la capacidad práctica, y el peso cargado se calcula añadiendo de nuevo el peso de los embalajes.
             </p>
             <p>
-              Las barras de utilización muestran qué tan cerca está la carga del límite de carga útil y de la huella de los embalajes, y la advertencia de riesgo de daño señala combinaciones problemáticas (contenedor abierto con UVA (Unidad de Vidrio Aislante) pesada, cajas cerradas en un contenedor de 20 pies con límite de peso) que requieren refuerzo técnico o un contenedor diferente. Estas cifras emplean supuestos de empaque estándar del sector, no datos de ensayos de fábrica, y son meramente orientativas.
+              Las barras de utilización muestran qué tan cerca está la carga del límite de peso útil y de la superficie del cajón, y la nota de riesgo de daños señala las combinaciones (contenedor open-top con DVH pesado, cajas cerradas en un contenedor de 20 pies limitado por peso) que requieren refuerzos diseñados a medida o un contenedor diferente. Estas cifras se basan en supuestos de embalaje habituales del sector, no en datos de ensayos de fábrica, y son meramente indicativas.
             </p>
             <p>
               Para el contexto operativo completo — tipos de embalaje, secuencia de carga, zonas de daño, seguro marítimo y códigos HS — consulte nuestra{" "}
@@ -135,10 +135,10 @@ export default function Page() {
           <div className="grid md:grid-cols-2 gap-6">
             <div>
               <div className="rounded-xl overflow-hidden">
-                <YouTubeEmbed videoId="aKs0cPhugtk" title="Ventosa elevadora manipulando vidrio aislante sobre bastidor de transporte tipo A" aspectRatio="16/9" />
-                <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Ventosa elevadora cenital transfiriendo unidades de vidrio aislante de gran formato terminadas a bastidores de transporte de acero tipo A en Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
+                <YouTubeEmbed videoId="aKs0cPhugtk" title="Elevador de vacío que manipula vidrio insulado hacia caballete de transporte en forma de A" aspectRatio="16/9" />
+                <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Elevador de vacío aéreo que transfiere unidades de vidrio insulado (DVH) terminadas de gran formato a caballetes de transporte de acero en forma de A en Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
               </div>
-              <p className="mt-2.5 text-xs text-[#8B95A5]">Ventosa elevadora cenital transfiriendo unidades de vidrio aislante terminadas a bastidores de transporte de acero tipo A.</p>
+              <p className="mt-2.5 text-xs text-[#8B95A5]">Elevador de vacío aéreo que transfiere unidades de vidrio insulado (DVH) terminadas a caballetes de transporte de acero en forma de A.</p>
             </div>
             <div>
               <div className="rounded-xl overflow-hidden">
@@ -178,7 +178,7 @@ export default function Page() {
             </Link>
             <Link href="/products/insulated-glass" className="rounded-lg border border-[#3A4250]/40 bg-[#3A4250]/15 p-4 hover:border-[#DAA745]/60 transition-colors">
               <div className="text-xs text-[#DAA745] uppercase tracking-wider mb-1">Product</div>
-              <div className="text-base font-semibold text-[#F2F0ED]">Vidrio Aislante</div>
+              <div className="text-base font-semibold text-[#F2F0ED]">Vidrio insulado</div>
             </Link>
             <Link href="/tools" className="rounded-lg border border-[#3A4250]/40 bg-[#3A4250]/15 p-4 hover:border-[#DAA745]/60 transition-colors">
               <div className="text-xs text-[#DAA745] uppercase tracking-wider mb-1">More</div>

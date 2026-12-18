@@ -139,7 +139,7 @@ export default function Page() {
           <div className="grid md:grid-cols-2 gap-4">
             <Link href="/products/insulated-glass" className="rounded-lg border border-[#3A4250]/40 bg-[#3A4250]/15 p-4 hover:border-[#DAA745]/60 transition-colors">
               <div className="text-xs text-[#DAA745] uppercase tracking-wider mb-1">Product</div>
-              <div className="text-base font-semibold text-[#F2F0ED]">Vidrio Aislante</div>
+              <div className="text-base font-semibold text-[#F2F0ED]">Vidrio insulado</div>
             </Link>
             <Link href="/products/low-e-glass" className="rounded-lg border border-[#3A4250]/40 bg-[#3A4250]/15 p-4 hover:border-[#DAA745]/60 transition-colors">
               <div className="text-xs text-[#DAA745] uppercase tracking-wider mb-1">Product</div>

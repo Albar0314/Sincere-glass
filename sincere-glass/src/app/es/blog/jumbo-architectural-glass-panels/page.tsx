@@ -85,32 +85,10 @@ export default function Page() {
 
         <h2 id="what-is-jumbo">Dónde comienza el gran formato, por tipo de producto</h2>
         <p>
-          No existe un único número que defina el vidrio arquitectónico "jumbo".
-          El umbral varía según el tipo de producto, porque cada composición
-          choca con una limitación de maquinaria diferente. Para el vidrio templado
-          monolítico, consideramos jumbo todo lo que supere aproximadamente
-          2.6 m x 5 m — ese es el sobre estándar del horno de templado en el que
-          operan la mayoría de los talleres de templado chinos y europeos. Para el
-          vidrio laminado, el diámetro del autoclave es la primera restricción
-          determinante, y el formato jumbo comienza alrededor de 2.5 m de ancho
-          o 6 m de largo. Para una unidad de vidrio aislante sellada, el umbral
-          jumbo comienza ya desde 2.5 m x 4 m, porque la maquinaria de ensamblaje
-          de UVA (Unidad de Vidrio Aislante) es más restrictiva que la del templado
-          o el laminado.
+          No existe una única cifra que defina el vidrio arquitectónico "jumbo". El umbral varía según el tipo de producto, porque cada configuración alcanza un límite distinto de la maquinaria. Para el vidrio templado monolítico, consideramos vidrio jumbo todo lo que supere aproximadamente 2.6 m x 5 m, que es el tamaño estándar del horno de templado con el que opera la mayoría de los talleres de templado chinos y europeos. En el vidrio laminado, el diámetro del autoclave pasa a ser la primera restricción, y el formato jumbo comienza en torno a 2.5 m de ancho o 6 m de largo. En una unidad de vidrio insulado (DVH) sellada, el formato jumbo comienza ya en 2.5 m x 4 m, porque la maquinaria de ensamblaje de vidrio insulado está más limitada que la de templado o laminado.
         </p>
         <p>
-          Confundir esos umbrales en la etapa de RFQ genera tres respuestas
-          negativas distintas de proveedores que podrían haber fabricado el panel
-          si la especificación hubiera estado formulada según sus propias
-          capacidades. Un correo de solicitud que dice "necesitamos una unidad
-          aislante de 3 m x 8 m" descarta talleres especializados solo en
-          UVA (Unidad de Vidrio Aislante) que perfectamente podrían haber templado
-          y laminado las hojas, pero tienen dificultades con el ensamblaje de la
-          unidad sellada a ese tamaño. La misma solicitud reformulada como
-          "necesitamos hojas templadas de 3 m x 8 m, laminadas, enviadas a
-          nuestro ensamblador local de UVA para el paso de sellado" amplía
-          considerablemente la base de proveedores y frecuentemente reduce el
-          precio cotizado entre un 20 y un 30 por ciento.
+          Si se confunden estos umbrales en la etapa de solicitud de cotización (RFQ), se obtienen tres respuestas negativas de proveedores que, cada uno, podrían fabricar el panel si la especificación se hubiera planteado según su propio límite de capacidad. Un correo comercial que diga "necesitamos una unidad insulada de 3 m x 8 m" descarta a los talleres especializados solo en vidrio insulado que podrían haber templado y laminado las hojas sin problema, pero que tienen dificultades con el ensamblaje de la unidad sellada a ese tamaño. La misma solicitud planteada como "necesitamos hojas templadas de 3 m x 8 m, laminadas, enviadas a nuestro ensamblador local de vidrio insulado para el paso de sellado" amplía la base de proveedores y, con frecuencia, reduce el precio cotizado entre 20 y 30 por ciento.
         </p>
         <p>
           Para mayor contexto sobre los pasos de producción subyacentes, nuestro
@@ -172,7 +150,7 @@ export default function Page() {
                 </tr>
                 <tr>
                   <th scope="row" className="text-left py-2 pr-4 font-normal">
-                    UVA (Unidad de Vidrio Aislante) sellada
+                    DVH (Vidrio Insulado) sellado
                   </th>
                   <td className="py-2 pr-4">2.5 x 4 m</td>
                   <td className="py-2 pr-4">3 x 6 m</td>
@@ -194,7 +172,7 @@ export default function Page() {
           <strong>Compuerta 2 - Autoclave de laminado.</strong> Si el panel es laminado, ambas hojas templadas deben pasar por el autoclave a aproximadamente 140 °C y 12 bar para que la lámina intermedia de PVB (polivinil butiral) o SGP (SentryGlas Plus) se adhiera químicamente. La capacidad del autoclave es función del diámetro interior del cilindro y su longitud. Un autoclave estándar de 2.5 x 6 m sirve cómodamente al mundo del templado estándar, pero alcanza su límite antes del templado jumbo. Nuestra línea de Wuhan opera un autoclave de laminado en seco de 3 x 15 m, construido específicamente para complementar los hornos de templado jumbo ubicados aguas arriba.
         </p>
         <p>
-          <strong>Compuerta 3 - Línea de vidrio aislante.</strong> El ensamblaje de UVA (Unidad de Vidrio Aislante) impone su propio límite. El perfil separador debe doblarse y cortarse, aplicarse el sello primario de butil, unirse las hojas de vidrio, introducirse el gas argón y aplicarse el sello secundario de silicona, todo en una máquina cuyo alcance de pórtico, radio de doblado del perfil separador y equipo de carga de desecante quedan fijados en el momento de fabricación. Las líneas de vidrio aislante estándar manejan 2.5 x 4 m. Las líneas de vidrio aislante jumbo alcanzan 3 x 6 m, incluida nuestra unidad automática de llenado de gas de gran formato en Wuhan. El vidrio aislante ultra-jumbo de 3.5 x 12 m se produce en un reducido número de plantas especializadas a nivel mundial. Esta compuerta explica por qué muchos proyectos jumbo se especifican como vidrio templado laminado en lugar de UVA: el paso de vidrio aislante es el primer límite en colapsar.
+          <strong>Etapa 3 - Línea de vidrio insulado.</strong> El ensamblaje de DVH (Vidrio Insulado) añade su propio límite. El perfil separador debe curvarse y cortarse, aplicarse el sello primario de butilo, unirse las hojas de vidrio, introducirse el gas argón y aplicarse el sello secundario de silicona, todo en una máquina cuyo alcance de pórtico, radio de curvado del perfil separador y equipo de carga de desecante se definen en el momento de su fabricación. Las líneas estándar de vidrio insulado procesan 2.5 x 4 m. Las líneas jumbo de vidrio insulado llegan a 3 x 6 m, incluida nuestra unidad automática de llenado de gas de gran formato en Wuhan. El vidrio insulado ultra-jumbo de 3.5 x 12 m se produce en un puñado de plantas especializadas en todo el mundo. Esta etapa explica por qué muchos proyectos jumbo se especifican como vidrio templado laminado en lugar de DVH (Vidrio Insulado): el paso de vidrio insulado es el primer límite que se rompe.
         </p>
         <p>
           <strong>Compuerta 4 - Transporte.</strong> Un panel que la planta puede fabricar pero no puede desplazar no es un producto utilizable. La viabilidad del transporte depende del lado más largo más el ancho, mapeados a clases de contenedor: seco de 20 pies hasta 5,8 m de lado más largo, high-cube de 40 pies hasta 11,8 m, plataforma plana o techo abierto de 40 pies hasta 12 m con tolerancia de sobreancho de 2,9 m de ancho, y más allá de eso hacia carga fraccionada o carga de proyecto. Las tarifas de plataforma plana y carga fraccionada aumentan de forma significativa, y el manejo portuario más el acceso de grúa en obra a menudo colapsan los proyectos antes que el flete marítimo. Esta compuerta se cubre en detalle en nuestra{' '}
@@ -260,7 +238,7 @@ export default function Page() {
             para el cálculo de casos de carga.
           </li>
           <li>
-            <strong>Vanos de fachada residencial en edificios de gran altura.</strong> Vidrio de visión a altura de planta completa, 3 x 3,5 m por vano, UVA (Unidad de Vidrio Aislante) con recubrimiento de baja emisividad (Low-E) y hoja interior laminada. Impulsado por las vistas ininterrumpidas y el rendimiento térmico. El montaje del vidrio aislante es la restricción determinante, razón por la que estos proyectos frecuentemente dividen la cadena de producción: templado y laminado en una planta, y montaje del vidrio aislante en un taller jumbo-IG local próximo al destino.
+            <strong>Vanos de fachada residencial en edificios de gran altura.</strong> Vidrio de visión en toda la altura de la planta, de 3 x 3,5 m por módulo, DVH (Vidrio Insulado) con recubrimiento Low-E y hoja interior de vidrio laminado. Se rige por la vista ininterrumpida y el rendimiento térmico. El ensamblaje del DVH es la restricción determinante, por lo que estos proyectos suelen dividir la cadena de producción: templado y laminado en una planta, y ensamblaje del DVH en un taller local de DVH jumbo cercano al destino.
           </li>
           <li>
             <strong>Acristalamiento de fachada industrial y de sala limpia.</strong>
@@ -323,7 +301,7 @@ export default function Page() {
           el primer día.
         </p>
 
-        <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="Gratis: Comparativa Global de Códigos de Construcción para Vidrio Arquitectónico" description="Un PDF de 11 páginas que cubre los requisitos del IBC (Código Internacional de Construcción) de EE. UU., las normas EN de la UE, la normativa GB de China y las normas AS de Australia para vidrio templado, vidrio laminado y unidades de vidrio aislante en formatos jumbo y estándar. Gratuito para arquitectos, especificadores y equipos de compras." />
+        <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="Gratis: Comparativa Global de Códigos de Construcción para Vidrio Arquitectónico" description="Un PDF de 11 páginas que reúne los requisitos de IBC (Código Internacional de Construcción) de EE. UU., EN de la UE, GB de China y AS de Australia para vidrio templado, vidrio laminado y vidrio insulado, en tamaños jumbo y estándar. Gratuito para arquitectos, especificadores y equipos de compras." />
 
         <p className="text-sm text-[#8B95A5] mt-6">
           Para una visión global de cómo esta decisión a nivel de producto encaja en una especificación completa de vidrio arquitectónico, consulte nuestra <a href="/blog/architectural-glass-specification-guide" className="text-[#DAA745] hover:underline">guía de especificación de vidrio arquitectónico</a>.

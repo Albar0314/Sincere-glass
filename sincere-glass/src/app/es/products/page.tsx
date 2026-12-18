@@ -7,7 +7,7 @@ import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
 import VideoSchema from "@/_i18n/es/components/VideoSchema";
 export const metadata: Metadata = {
   title: "Productos de Vidrio — Templado, Aislante, Laminado y Esmaltado",
-  description: "Explore la gama completa de productos de Sincere Glass: vidrio templado, unidades de vidrio aislante, vidrio laminado de seguridad y vidrio esmaltado decorativo. Todos con certificación 3C.",
+  description: "Explore la gama completa de productos de Sincere Glass: vidrio templado, unidades de vidrio insulado (DVH), vidrio de seguridad laminado y vidrio esmaltado decorativo. Todos con certificación 3C.",
   openGraph: {
     title: "Productos de Vidrio Arquitectónico | Sincere Glass",
     description: "Gama completa de vidrio arquitectónico con certificación 3C fabricado en China.",

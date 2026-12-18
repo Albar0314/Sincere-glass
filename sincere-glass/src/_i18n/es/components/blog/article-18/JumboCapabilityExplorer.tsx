@@ -396,12 +396,12 @@ export default function JumboCapabilityExplorer() {
             <strong className="text-emerald-300">
               Sincere Wuhan puede fabricar este panel.
             </strong>{" "}
-            Está dentro de nuestra envolvente de horno de templado de 3 x 15 m y autoclave de laminado en seco (o envolvente de UVA (Unidad de Vidrio Aislante) sellada de 3 x 6 m para composiciones de UVA). Puede solicitar cotización directamente.
+            Está dentro de nuestra envolvente de horno de templado de 3 x 15 m y autoclave de laminado en seco (o envolvente de DVH sellado de 3 x 6 m para configuraciones de DVH). Puede solicitar cotización para esto directamente.
           </> : <>
             <strong className="text-[#F2F0ED]">
               Esto supera la envolvente de Sincere Wuhan.
             </strong>{" "}
-            Los paneles que superan 3 x 15 m (monolítico / laminado) o 3 x 6 m (UVA sellada) los derivamos a líneas especializadas asociadas. El plazo de entrega y el costo aumentan de forma significativa.
+            Los paneles superiores a 3 x 15 m (monolítico / laminado) o 3 x 6 m (DVH sellado) los derivamos a líneas especializadas de socios. Tanto el plazo de entrega como el costo aumentan de forma considerable.
           </>}
       </div>
     </div>;

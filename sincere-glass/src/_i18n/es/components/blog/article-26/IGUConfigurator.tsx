@@ -37,7 +37,7 @@ const COATING_OPTIONS: Array<{
 }> = [{
   id: "none",
   label: "Sin vidrio de baja emisividad (Low-E)",
-  note: "Solo UVA (Unidad de Vidrio Aislante) transparente"
+  note: "Solo DVH transparente"
 }, {
   id: "lowe-single",
   label: "Vidrio de baja emisividad (Low-E) superficie 2",
@@ -138,7 +138,7 @@ export default function IGUConfigurator({
   return <div className="my-10 rounded-xl border border-slate-200 bg-white shadow-sm overflow-hidden">
       <div className="border-b border-slate-200 bg-slate-50 px-6 py-4">
         <div className="text-xs uppercase tracking-wide text-slate-500">Interactive</div>
-        <h3 className="mt-1 text-lg font-semibold text-slate-900">Configurador de UVA (Unidad de Vidrio Aislante)</h3>
+        <h3 className="mt-1 text-lg font-semibold text-slate-900">Configurador de DVH</h3>
         <p className="mt-1 text-sm text-slate-600">
           Seleccione el espesor de vidrio, el ancho de cavidad, el relleno de gas y el vidrio de baja emisividad (Low-E) para obtener el valor U, STC (Clase de Transmisión Sonora), peso y espesor total de la unidad resultantes. Los valores toman como referencia las hojas de datos de control de calidad de fábrica para una composición estándar de cal-sosa 6-12-6 e interpolan a partir de factores de ajuste calibrados.
         </p>
@@ -185,7 +185,7 @@ export default function IGUConfigurator({
       </div>
 
       <div className="border-t border-slate-200 bg-slate-50 px-6 py-5">
-        <div className="text-xs uppercase tracking-wide text-slate-500">Rendimiento resultante de la UVA (Unidad de Vidrio Aislante)</div>
+        <div className="text-xs uppercase tracking-wide text-slate-500">Rendimiento resultante del DVH</div>
         <div className="mt-2 text-sm text-slate-700">
           Composición: {glass} mm transparente + {cavity} mm {gas} + {glass} mm {coating === "none" ? "clear" : coating === "lowe-single" ? "clear with Low-E on surface 2" : "clear with Low-E on surfaces 2 and 5"}. Espesor total de la unidad: {totalThickness} mm.
         </div>

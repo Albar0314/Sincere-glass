@@ -4,6 +4,8 @@ import CertificationsClient from "@/_i18n/es/components/certifications/Certifica
 import manifest from "@/lib/test-reports-manifest.json";
 const WITC_REPORT_COUNT = ["tempered", "laminated", "insulated", "lowE"].reduce((n, k) => n + ((manifest as any)[k]?.length || 0), 0);
 import { makeAlternates } from "@/lib/i18n";
+import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
+import VideoSchema from "@/_i18n/es/components/VideoSchema";
 export const metadata: Metadata = {
   title: "Certificaciones e Informes de Ensayo Independientes",
   description: `${WITC_REPORT_COUNT} independent test reports from WITC (CMA-accredited lab), covering every architectural glass specification Sincere Glass produces. Verified under GB 15763.2-2005.`,
@@ -74,7 +76,7 @@ export default function CertificationsPage() {
             <p className="text-sm uppercase tracking-widest text-[#8B95A5] mb-3">02 — Informes de Fábrica 3C</p>
             <h2 className="text-3xl md:text-4xl font-serif text-[#1C1F26] mb-4">Informes 3C por Línea de Producto</h2>
             <p className="text-[#3A4250] max-w-2xl mx-auto">
-              Informes de certificación 3C a nivel de fábrica que cubren nuestras líneas de producción de vidrio laminado y vidrio aislante.
+              Informes de certificación 3C a nivel de fábrica que abarcan nuestras líneas de producción de vidrio laminado y vidrio insulado.
             </p>
           </div>
           <div className="grid md:grid-cols-2 gap-4">
@@ -88,6 +90,41 @@ export default function CertificationsPage() {
       </section>
 
       <CertificationsClient />
+
+      {/* SG-QC-VIDEO-202612 */}
+      <section className="py-16 md:py-20 bg-[#1C1F26] text-[#F2F0ED] border-t border-white/10">
+        <div className="max-w-5xl mx-auto px-6 md:px-12">
+          <div className="mb-8 max-w-3xl">
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-2">
+              Evidencias de control de calidad en planta (Wuhan, China)
+            </p>
+            <h2 className="text-2xl md:text-3xl font-serif font-bold text-[#F2F0ED] mb-3">
+              Vea nuestra inspección interna y la documentación del laboratorio CMA
+            </h2>
+            <p className="text-sm text-[#8B95A5] leading-relaxed">
+              Los certificados solo cuentan cuando los respalda una disciplina diaria en planta. Vea cómo nuestro equipo de control de calidad de Wuhan revisa las hojas terminadas bajo luz de alta intensidad en busca de astillas en los bordes y rayaduras, verifica los parámetros del horno, registra los informes de ensayo acreditados por CMA y comprueba las tolerancias de espesor con calibres pie de rey antes del embalaje para exportación.
+            </p>
+          </div>
+          <div className="rounded-xl overflow-hidden border border-white/10 shadow-xl">
+            <YouTubeEmbed videoId="CyLI0Iascvo" title="Inspección interna de calidad del vidrio arquitectónico y ensayos CMA en Sincere Glass Wuhan" aspectRatio="16/9" />
+            <VideoSchema videoId="CyLI0Iascvo" name="In-House Architectural Glass Quality Inspection and Testing - Sincere Glass Wuhan" description="Control de calidad en planta en Sincere Glass, Wuhan, China: revisión con linterna de superficies y defectos de borde, monitoreo de los parámetros del horno, verificación del espesor con calibre pie de rey e informes de ensayo de laboratorio acreditado por CMA." uploadDate="2026-12-16" duration="PT27S" />
+          </div>
+          <div className="mt-4 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-[#8B95A5]">
+            <div className="rounded-lg border border-white/10 bg-white/5 p-3">
+              <strong className="text-[#F2F0ED] block mb-0.5">1. Detección de defectos</strong>
+              Inspección con linterna y guantes para detectar astillas en los bordes, rayaduras e inclusiones visibles.
+            </div>
+            <div className="rounded-lg border border-white/10 bg-white/5 p-3">
+              <strong className="text-[#F2F0ED] block mb-0.5">2. Precisión dimensional</strong>
+              Verificación del espesor con calibre pie de rey y registro de los parámetros del horno de templado.
+            </div>
+            <div className="rounded-lg border border-white/10 bg-white/5 p-3">
+              <strong className="text-[#F2F0ED] block mb-0.5">3. Informes verificados</strong>
+              Informes 3C de China + MTC de primer nivel + informes de laboratorio CMA; SGS / Intertek / TUV bajo pedido.
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section className="py-20 bg-[#1C1F26] text-white">
         <div className="max-w-4xl mx-auto px-6 text-center">

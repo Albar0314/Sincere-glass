@@ -40,7 +40,7 @@ const nodes: Node[] = [
   linkHref: '/blog/how-is-laminated-glass-made'
 }, {
   id: 'igu',
-  label: "Ensamblaje de UVA (Unidad de Vidrio Aislante)",
+  label: "Ensamblaje de DVH (Vidrio Insulado)",
   sub: 'Dual-seal + argon fill',
   x: 650,
   y: 170,
@@ -64,14 +64,14 @@ const nodes: Node[] = [
   linkHref: '/products/laminated-glass'
 }, {
   id: 'insulated',
-  label: "Aislante (UVA)",
+  label: "Insulado: DVH (Vidrio Insulado)",
   x: 400,
   y: 320,
   type: 'product',
   linkHref: '/products/insulated-glass'
 }, {
   id: 'lowe',
-  label: "UVA (Unidad de Vidrio Aislante) de baja emisividad (Low-E)",
+  label: "DVH (Vidrio Insulado) de baja emisividad (Low-E)",
   x: 570,
   y: 320,
   type: 'product',

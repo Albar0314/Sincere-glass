@@ -238,7 +238,7 @@ export default function ShgcClimateAdvisor() {
         fontWeight: 700,
         cursor: "pointer"
       }}>
-          Cotizar UVA (Unidad de Vidrio Aislante) de baja emisividad (Low-E) para zona {zone}
+          Cotizar DVH Low-E para Zona {zone}
         </button>
       </div>
     </div>;

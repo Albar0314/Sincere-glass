@@ -25,7 +25,7 @@ const ZONE_RULES: Record<AppZone, ZoneRule> = {
     vltAtRec: 91.2
   },
   "igu-vision": {
-    label: "Fachada / Ventana de Visión con UVA (Unidad de Vidrio Aislante) de Doble Acristalamiento",
+    label: "Fachada / Ventana de Visión con DVH de Doble Acristalamiento",
     minMm: 5,
     recMm: 6,
     heavyMm: 8,

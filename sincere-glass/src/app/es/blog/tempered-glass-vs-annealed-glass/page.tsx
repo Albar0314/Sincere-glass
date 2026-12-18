@@ -86,7 +86,7 @@ export default function Page() {
           Esta guía explica qué es cada producto, cómo fallan, cuándo la normativa impone una solución determinada y cuándo el vidrio recocido sigue siendo la opción correcta pese a ser "menos resistente". Si ya ha consultado nuestras comparativas de{' '}
           <a href="/blog/tempered-glass-vs-laminated-glass">vidrio templado vs vidrio laminado</a>{' '}
           or{' '}
-          <a href="/blog/insulated-glass-vs-laminated-glass">vidrio aislante vs vidrio laminado</a>, esta guía retrocede un paso — a la pregunta de si realmente necesita <em>any</em> vidrio de seguridad en
+          <a href="/blog/insulated-glass-vs-laminated-glass">vidrio insulado vs. vidrio laminado</a>, esta guía retrocede un paso — a la pregunta de si realmente necesita <em>any</em> vidrio de seguridad en
           absoluto.
         </p>
 
@@ -310,7 +310,7 @@ export default function Page() {
           </li>
           <li>
             <strong>Vidrio templado laminado</strong> — la combinación: resistencia del templado más retención de fragmentos del PVB (polivinil butiral). La especificación estándar para acristalamiento estructural de alta gama e instalaciones en altura. Consulte nuestro{' '}
-            <a href="/blog/insulated-glass-vs-laminated-glass">guía de vidrio aislante vs. vidrio laminado</a>{' '}
+            <a href="/blog/insulated-glass-vs-laminated-glass">guía de vidrio insulado vs vidrio laminado</a>{' '}
             para la configuración "ambos".
           </li>
         </ul>

@@ -28,9 +28,7 @@ mientras que nuestra instalación en Honghu (est. 2019) en el Parque Industrial 
 de gran formato y productos especializados como vidrio de baja emisividad (Low-E) y vidrio esmaltado.
             </p>
             <p>
-              Cada producto que enviamos — vidrio templado, vidrio aislante, vidrio laminado o vidrio esmaltado — cuenta con la certificación 3C
-obligatoria de China y ha superado la inspección técnica nacional. Esto no es un eslogan de marketing. Es el estándar mínimo
-que nos exigimos, porque nuestro vidrio se instala en hospitales, aeropuertos y viviendas donde la calidad no es negociable.
+              Cada producto que enviamos —vidrio templado, vidrio insulado, vidrio laminado o vidrio esmaltado— cuenta con la certificación 3C obligatoria de China y ha superado la inspección técnica nacional. No es un eslogan de marketing. Es el estándar mínimo que nos exigimos, porque nuestro vidrio se instala en hospitales, aeropuertos y viviendas donde la calidad no es negociable.
             </p>
           </div>
         </div>

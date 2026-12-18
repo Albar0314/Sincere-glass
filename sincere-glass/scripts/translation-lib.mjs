@@ -123,15 +123,25 @@ Return ONLY the translated text. No quotes around it, no "Here is the translatio
 // ============================================================
 export class Translator {
   constructor(config, systemPrompt) {
+    // SG-TRANSLATOR-RESILIENCE-V1
     this.primary = config.primary;
     this.backup = config.backup;
     this.systemPrompt = systemPrompt;
+    this.primaryFailCount = 0;
+    this.primaryCooldownUntil = 0;
     this.primaryClient = new Anthropic({
       apiKey: this.primary.apiKey,
       baseURL: this.primary.baseURL,
+      timeout: 120000,
+      maxRetries: 0,
     });
     this.backupClient = this.backup.apiKey && this.backup.baseURL
-      ? new Anthropic({ apiKey: this.backup.apiKey, baseURL: this.backup.baseURL })
+      ? new Anthropic({
+          apiKey: this.backup.apiKey,
+          baseURL: this.backup.baseURL,
+          timeout: 120000,
+          maxRetries: 0,
+        })
       : null;
   }
 
@@ -147,15 +157,94 @@ export class Translator {
     return block.text.trim();
   }
 
+  _isTransientError(err) {
+    const status = err && (err.status || err.statusCode);
+    if ([408, 429, 500, 502, 503, 504, 529].includes(status)) return true;
+    if (status && status >= 400 && status < 500) return false;
+    const msg = String((err && err.message) || err || '').toLowerCase();
+    return /connection|econnreset|etimedout|enotfound|eai_again|fetch failed|socket|timeout|rate limit|temporarily|overloaded|upstream|network/.test(msg);
+  }
+
+  _getRetryAfterMs(err) {
+    const h = err && err.headers;
+    const raw = h && (typeof h.get === 'function' ? h.get('retry-after') : h['retry-after']);
+    const sec = Number(raw);
+    if (Number.isFinite(sec) && sec > 0 && sec <= 60) return Math.round(sec * 1000);
+    return 0;
+  }
+
+  _sleep(ms) {
+    return new Promise((resolve) => setTimeout(resolve, ms));
+  }
+
+  async _callWithResilience(userMessage, maxTokens, label = 'Batch') {
+    const maxRounds = 5;
+    const backoffMs = [5000, 10000, 20000, 30000, 30000];
+    let lastErr = null;
+
+    for (let round = 1; round <= maxRounds; round++) {
+      const now = Date.now();
+      const primaryReady = now >= this.primaryCooldownUntil;
+      const tryPrimary = primaryReady || !this.backupClient || round >= 3;
+
+      if (tryPrimary) {
+        try {
+          const out = await this._call(this.primaryClient, this.primary.model, userMessage, maxTokens);
+          if (this.primaryFailCount > 0) {
+            console.log('  [primary] Recovered (' + label + ').');
+          }
+          this.primaryFailCount = 0;
+          this.primaryCooldownUntil = 0;
+          return out;
+        } catch (err) {
+          lastErr = err;
+          const shortMsg = String((err && err.message) || err).slice(0, 90);
+          const status = err && (err.status || err.statusCode);
+          this.primaryFailCount += 1;
+
+          if (this.backupClient) {
+            if ([401, 403, 404].includes(status)) {
+              this.primaryCooldownUntil = Date.now() + 600000;
+              console.warn('  [warn] ' + label + ' primary (' + shortMsg + '), cooling down 600s -> backup...');
+            } else if (this.primaryFailCount >= 2 && now >= this.primaryCooldownUntil) {
+              this.primaryCooldownUntil = Date.now() + 300000;
+              console.warn('  [warn] ' + label + ' primary (' + shortMsg + '), cooling down 300s -> backup...');
+            } else {
+              console.warn('  [warn] ' + label + ' failed on primary (' + shortMsg + '), trying backup...');
+            }
+          } else {
+            console.warn('  [warn] ' + label + ' failed on primary (round ' + round + '/' + maxRounds + '): ' + shortMsg);
+          }
+        }
+      }
+
+      if (this.backupClient) {
+        try {
+          return await this._call(this.backupClient, this.backup.model, userMessage, maxTokens);
+        } catch (err) {
+          lastErr = err;
+          const shortMsg = String((err && err.message) || err).slice(0, 90);
+          console.warn('  [warn] ' + label + ' failed on backup (round ' + round + '/' + maxRounds + '): ' + shortMsg);
+          if (!tryPrimary && !this._isTransientError(err) && round < maxRounds) {
+            this.primaryCooldownUntil = 0;
+            continue;
+          }
+        }
+      }
+
+      if (!this._isTransientError(lastErr) || round === maxRounds) {
+        throw lastErr;
+      }
+      const wait = Math.max(backoffMs[round - 1] || 30000, this._getRetryAfterMs(lastErr));
+      console.log('  [retry] Waiting ' + Math.round(wait / 1000) + 's before round ' + (round + 1) + '/' + maxRounds + '...');
+      await this._sleep(wait);
+    }
+    throw lastErr;
+  }
+
   async translateOne(text) {
     const prompt = `Translate the following text:\n\n${text}`;
-    try {
-      return await this._call(this.primaryClient, this.primary.model, prompt, 2048);
-    } catch (err) {
-      console.warn(`  ⚠️  Primary API failed (${err.message?.slice(0, 80)}), trying backup...`);
-      if (!this.backupClient) throw err;
-      return await this._call(this.backupClient, this.backup.model, prompt, 2048);
-    }
+    return await this._callWithResilience(prompt, 2048, 'Single');
   }
 
   async translateBatch(items) {
@@ -168,14 +257,7 @@ export class Translator {
         .join('\n\n---SEPARATOR---\n\n');
       const prompt = `Translate each of the following ${batch.length} numbered items independently. Keep the [N] prefix exactly. Separate your translations with the exact string "---SEPARATOR---" on its own line.\n\n${numbered}`;
 
-      let response;
-      try {
-        response = await this._call(this.primaryClient, this.primary.model, prompt, 8192);
-      } catch (err) {
-        console.warn(`  ⚠️  Batch failed on primary (${err.message?.slice(0, 80)}), trying backup...`);
-        if (!this.backupClient) throw err;
-        response = await this._call(this.backupClient, this.backup.model, prompt, 8192);
-      }
+      const response = await this._callWithResilience(prompt, 8192, 'Batch');
 
       const parts = response.split(/\n\s*-{3,}SEPARATOR-{3,}\s*\n/).map(s => s.trim());
       for (const part of parts) {

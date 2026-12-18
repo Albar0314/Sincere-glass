@@ -58,7 +58,7 @@ const STATIONS: Station[] = [{
   redFlag: 'No autoclave on site, or the "lamination room" is an open warehouse corner with ambient dust.'
 }, {
   id: 'igu',
-  title: "6. Línea de ensamblaje de UVA (Unidad de Vidrio Aislante) (si su pedido incluye vidrio aislante)",
+  title: "6. Línea de ensamblaje de DVH (Vidrio Insulado) (si su pedido incluye vidrio insulado)",
   duration: '~8 min',
   purpose: 'IGU durability depends on dual-seal + argon fill + warm-edge spacer. Shortcuts here cause early failure.',
   cameraRequests: ['Show the spacer-bar bending station. Warm-edge spacer (plastic composite) is better than aluminium for thermal; both are acceptable, but confirm the type.', 'Camera on the butyl primary seal application nozzle — this is the dark, sticky bead on the spacer edge.', 'Ask the operator to show the argon fill station and the argon concentration meter reading (target ≥ 90 %).', 'Finish on the robotic silicone secondary seal application.'],

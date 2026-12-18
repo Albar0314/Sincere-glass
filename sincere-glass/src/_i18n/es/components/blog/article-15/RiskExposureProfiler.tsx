@@ -88,7 +88,7 @@ const COMPLEXITIES: {
   note: "Proceso único"
 }, {
   value: 'standard',
-  label: "UVA (Unidad de Vidrio Aislante) de baja emisividad (Low-E) o laminado SGP (SentryGlas Plus)",
+  label: "DVH (Vidrio Insulado) Low-E o vidrio laminado con SGP (SentryGlas Plus)",
   note: "Multietapa, con recubrimiento"
 }, {
   value: 'complex',

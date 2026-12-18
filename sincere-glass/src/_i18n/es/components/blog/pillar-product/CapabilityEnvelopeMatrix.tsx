@@ -42,7 +42,7 @@ const METRICS: Metric[] = [{
   radarMax: 25
 }, {
   key: "igu-cavity",
-  label: "Cavidad máxima de UVA (Unidad de Vidrio Aislante)",
+  label: "Cámara máxima del DVH (Vidrio Insulado)",
   unit: "mm",
   industry: 16,
   sincereStd: 20,

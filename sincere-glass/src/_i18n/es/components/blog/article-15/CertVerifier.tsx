@@ -46,7 +46,7 @@ const CERTS: Cert[] = [{
   verificationUrlLabel: 'CQC 3C public registry'
 }, {
   id: 'gb-11944',
-  name: "GB/T 11944 — Unidad de vidrio aislante",
+  name: "GB/T 11944 — Unidad de vidrio insulado (DVH)",
   shortName: 'GB/T 11944 (IGU)',
   jurisdiction: 'China (recommended, not mandatory)',
   issuer: 'CNAS lab',

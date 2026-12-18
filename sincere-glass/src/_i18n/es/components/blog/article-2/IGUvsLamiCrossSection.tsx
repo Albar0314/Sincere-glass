@@ -7,7 +7,7 @@ export default function IGUvsLamiCrossSection() {
       {/* Toggle */}
       <div className="flex gap-2 mb-6 justify-center">
         <button onClick={() => setSide('igu')} className={`px-5 py-2 rounded-full text-sm font-medium transition-colors ${side === 'igu' ? 'bg-blue-500 text-white' : 'bg-[#1C1F26]/40 text-[#8B95A5] border border-[#3A4250]/40'}`}>
-          Sección Transversal de Vidrio Aislante
+          Sección transversal de vidrio insulado
         </button>
         <button onClick={() => setSide('lami')} className={`px-5 py-2 rounded-full text-sm font-medium transition-colors ${side === 'lami' ? 'bg-amber-500 text-[#1C1F26]' : 'bg-[#1C1F26]/40 text-[#8B95A5] border border-[#3A4250]/40'}`}>
           Sección Transversal de Vidrio Laminado

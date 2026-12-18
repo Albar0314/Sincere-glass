@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from 'next';
 import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
 import VideoSchema from "@/_i18n/es/components/VideoSchema";
@@ -217,7 +218,7 @@ export default function Page() {
       </p>
 
       <p>
-        Las normas de referencia para el vidrio arquitectónico son específicas por jurisdicción: China utiliza GB 15763 (acristalamiento de seguridad) y GB 11944 (UVA (Unidad de Vidrio Aislante)), la UE utiliza EN 12150 (templado), EN 14449 (laminado) y EN 1279 (UVA (Unidad de Vidrio Aislante)) bajo el marcado CE, EE. UU. hace referencia a ANSI Z97.1 y CPSC 16 CFR 1201, y Australia utiliza AS 1288. Cada sistema tiene una autoridad emisora distinta y un registro público diferente donde puede verificar un número de certificado. El CertVerifier a continuación analiza las ocho certificaciones más comunes que su proveedor le presentará, con el formato de cada número de certificado y la URL oficial donde puede confirmarlo.
+        Las normas de referencia para el vidrio arquitectónico dependen de cada jurisdicción: China utiliza GB 15763 (acristalamiento de seguridad) y GB 11944 (DVH (Vidrio Insulado)); la UE emplea EN 12150 (vidrio templado), EN 14449 (vidrio laminado) y EN 1279 (DVH (Vidrio Insulado)) bajo el marcado CE; EE. UU. remite a ANSI Z97.1 y CPSC 16 CFR 1201; Australia utiliza AS 1288. Cada sistema tiene una autoridad emisora distinta y un registro público distinto donde se puede verificar el número de un certificado. El CertVerifier que figura a continuación recorre las ocho certificaciones más comunes que presentará su proveedor, con el formato del número de cada certificación y la URL oficial donde confirmarla.
       </p>
 
       <h3>Tres preguntas que debe hacer sobre cualquier certificación</h3>
@@ -258,7 +259,7 @@ export default function Page() {
           <strong>Laminado con SGP (SentryGlas Plus):</strong> Requiere un autoclave dimensionado para el panel y stock de lámina intermedia SentryGlas en almacenamiento en frío. El PVB (polivinil butiral) y el SGP (SentryGlas Plus) utilizan el mismo autoclave, pero con una manipulación diferente de la lámina intermedia.
         </li>
         <li>
-          <strong>UVA (Unidad de Vidrio Aislante) de vidrio de baja emisividad (Low-E):</strong> Requiere una estación de relleno de argón con medidor de concentración, doble sello (sello primario de butil + sello secundario de silicona) y utillaje para perfil separador de borde cálido. Los tres elementos deben estar presentes para que la declaración de UVA (Unidad de Vidrio Aislante) de vidrio de baja emisividad (Low-E) sea defendible.
+          <strong>DVH (Vidrio Insulado) Low-E:</strong> Requiere una estación de relleno de argón con medidor de concentración, doble sello (sello primario de butilo + sello secundario de silicona) y equipos para perfil separador de borde cálido. Los tres elementos deben estar presentes para poder afirmar con fundamento que se trata de un DVH (Vidrio Insulado) Low-E.
         </li>
         <li>
           <strong>Vidrio con frita cerámica / vidrio esmaltado:</strong> Requiere una estación de serigrafía + horno de frita cerámica (diferente al horno de templado, con frecuencia en línea integrada). La selección de patrones que el proveedor pueda mostrarle es la prueba de ello.
@@ -285,11 +286,27 @@ export default function Page() {
         <li>Tamaño de la muestra y método de selección (aleatorio o dirigido).</li>
         <li>Precisión dimensional respecto a los planos de la orden de compra, medida en múltiples paneles.</li>
         <li>Defectos visuales por panel: rayaduras, inclusiones, astillas en bordes, defectos de recubrimiento.</li>
-        <li>Cuando aplique: ensayo de fragmentación de vidrio templado en un panel de sacrificio, ensayo de punto de rocío en UVA (Unidad de Vidrio Aislante), verificación de adhesión en bordes del laminado.</li>
+        <li>Cuando proceda: ensayo de fragmentación del vidrio templado en un panel de sacrificio, ensayo de punto de rocío del DVH (Vidrio Insulado) y comprobación de la adhesión de los bordes del laminado.</li>
         <li>Fotografías del método de embalaje en caja, número de contenedor y número de precinto.</li>
       </ul>
 
       {/* ─────────────────────────────────────────────────────────── */}
+      {/* SG-QC-VIDEO-202612 */}
+      <div className="my-8 rounded-2xl border border-[#3A4250]/60 bg-[#1B222C] p-5 md:p-6">
+        <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">
+          Cómo es un control de calidad real previo al envío (Wuhan, China)
+        </p>
+        <p className="text-sm text-[#F2F0ED] font-semibold mb-3">
+          Inspección en planta en vivo: detección de astillamientos en bordes, verificación de tolerancias con calibre e informes CMA
+        </p>
+        <div className="rounded-xl overflow-hidden border border-white/10">
+          <YouTubeEmbed videoId="CyLI0Iascvo" title="Inspección real de calidad de vidrio arquitectónico en la fábrica de Sincere Glass en Wuhan" aspectRatio="16/9" />
+          <VideoSchema videoId="CyLI0Iascvo" name="In-House Architectural Glass Quality Inspection and Testing - Sincere Glass Wuhan" description="Flujo de trabajo real de control de calidad en fábrica en Wuhan, China: revisión con linterna y guantes para detectar astillamientos y rayaduras en bordes, controles del horno, informes de ensayo del laboratorio CMA y verificación del espesor con calibre vernier." uploadDate="2026-12-16" duration="PT27S" />
+        </div>
+        <p className="mt-3 text-xs text-[#8B95A5] leading-relaxed m-0">
+          Observe cómo el inspector señala un defecto de borde con luz rasante, en lugar de mostrar únicamente muestras de exhibición preparadas. Al evaluar cualquier fábrica de vidrio en China, solicite ver hojas rechazadas, comprobaciones con calibre en pedidos apilados e informes de ensayo de lotes que coincidan con la razón social de la fábrica.
+        </p>
+      </div>
       <h2 id="risk-5-financial">Riesgo 5: Colapso financiero a mitad del pedido</h2>
 
       <p>
@@ -337,7 +354,7 @@ export default function Page() {
 
       {/* SSR shadow for C21 compliance */}
       <p>
-        El verificador que se muestra a continuación cubre las ocho certificaciones que los compradores encuentran con mayor frecuencia en el comercio de vidrio: las chinas GB 15763.2 (vidrio templado), GB 15763.3 (vidrio laminado), GB/T 11944 (UVA (Unidad de Vidrio Aislante)); las europeas EN 12150-2 y EN 14449; la estadounidense ANSI Z97.1; el marcado CE europeo; e ISO 9001. Para cada una se indica el organismo emisor, el formato de número que debe llevar el certificado, la URL del registro público donde verificarlo, un protocolo de verificación en tres pasos y los patrones fraudulentos que detectamos con mayor frecuencia (solo fotografías, alcance de producto no coincidente, fechas de vencimiento expiradas). Seleccione la certificación que le ha proporcionado su proveedor para ver su ruta de verificación.
+        El verificador que figura a continuación abarca las ocho certificaciones que los compradores encuentran con mayor frecuencia en el sector del vidrio: las chinas GB 15763.2 (vidrio templado), GB 15763.3 (vidrio laminado) y GB/T 11944 (DVH (Vidrio Insulado)); las europeas EN 12150-2 y EN 14449; la estadounidense ANSI Z97.1; el marcado CE de la UE; e ISO 9001. Para cada una muestra el organismo emisor, el formato de número que debe llevar el certificado, la URL del registro público donde se confirma, un protocolo de verificación en tres pasos y los patrones de falsificación que vemos con mayor frecuencia (solo fotografías, alcance de producto no coincidente, fechas de vencimiento caducadas). Seleccione la certificación que le entregó su proveedor para ver su ruta de verificación.
       </p>
 
       <CertVerifier />
@@ -351,7 +368,7 @@ export default function Page() {
 
       {/* SSR shadow for C21 compliance */}
       <p>
-        La lista de verificación que se presenta a continuación es un recorrido en directo por video de ocho estaciones: recepción / oficina (10 min), corte (8 min), canteado (6 min), templado (10 min), laminado (10 min), ensamblaje de UVA (Unidad de Vidrio Aislante) (8 min), laboratorio de control de calidad (8 min) y almacén / expedición (5 min). Para cada estación se detallan las tres solicitudes específicas que debe hacer al operador de cámara (qué mostrar, acercar el plano, abrir el plano), los criterios de aprobación que distinguen una línea real de una preparada, y las fotografías que debe guardar en su expediente. Cada estación incluye también una señal de abandono — la observación concreta que debe poner fin a la auditoría y a la relación. Despliegue cada estación para ver el detalle. Grabe la llamada; conserve las fotografías.
+        La lista de verificación que figura a continuación es un recorrido en vídeo en vivo por ocho estaciones: recepción / oficina (10 min), corte (8 min), canteado (6 min), templado (10 min), laminado (10 min), ensamblaje de DVH (Vidrio Insulado) (8 min), laboratorio de control de calidad (8 min) y almacén / envío (5 min). Para cada estación enumera las tres solicitudes específicas que se deben hacer al operador de la cámara (qué mostrar, qué acercar, qué abrir), los criterios de aprobación que distinguen una línea real de una montada para la ocasión y las fotografías que conviene guardar en su expediente. Cada estación incluye además una señal de abandono: la observación concreta que debería poner fin a la auditoría y a la relación comercial. Despliegue cada estación para ver el detalle. Grabe la llamada; conserve las fotografías.
       </p>
 
       <VideoAuditChecklist />
@@ -420,6 +437,20 @@ export default function Page() {
           <VideoSchema videoId="HIUzIrgjsyk" name="Sincere Glass Wuhan factory entrance" description="Entrada exterior de las instalaciones de fabricación de vidrio arquitectónico de Sincere Glass (Wuhan Xincheng Glass Co., Ltd.) en Wuhan, Hubei, China." uploadDate="2026-12-01" duration="PT8S" />
         </div>
       </div>
+      {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+      <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+        <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Herramienta interactiva de logística</div>
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div>
+            <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Verifique el peso del embalaje y el aprovechamiento del contenedor</h3>
+            <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Contraste las listas de embalaje del proveedor con los límites reales de carga útil de contenedores de 20 y 40 pies y con el número de cajas.</p>
+          </div>
+          <Link href="/tools/glass-container-load-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+            Abrir la calculadora de carga de contenedores →
+          </Link>
+        </div>
+      </div>
+
       <FAQ items={buyerFaq} title="Preguntas frecuentes del comprador" />
 
       {/* ─────────────────────────────────────────────────────────── */}
@@ -456,6 +487,6 @@ export default function Page() {
         </div>
       </section>
 
-      <LeadMagnetCTA variant="footer" articleSlug={SLUG} title="Mantenga los documentos de verificación en un solo lugar" description="Descargue la referencia global de códigos de vidrio y consérvela junto con sus archivos de auditoría de proveedores. El PDF cubre las cláusulas del IBC (Código Internacional de Construcción) de EE.UU., las normas EN de la UE, las GB de China y las AS de Australia más relevantes para la adquisición de vidrio templado, vidrio laminado, vidrio aislante y vidrio de baja emisividad (Low-E)." />
+      <LeadMagnetCTA variant="footer" articleSlug={SLUG} title="Mantenga los documentos de verificación en un solo lugar" description="Descargue la referencia global de normativas del vidrio y téngala junto a sus archivos de auditoría de proveedores. El PDF recoge las cláusulas de IBC (EE. UU.), EN (UE), GB (China) y AS (Australia) más relevantes para la adquisición de vidrio templado, vidrio laminado, vidrio insulado y vidrio de baja emisividad (Low-E)." />
     </BlogArticleLayout>;
 }

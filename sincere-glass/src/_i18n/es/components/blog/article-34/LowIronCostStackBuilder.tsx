@@ -75,7 +75,7 @@ const ASSEMBLY_META: Record<Assembly, {
     note: "Dos hojas de vidrio templado + lámina intermedia ionoplast SentryGlas de 1,52 mm."
   },
   "igu-both": {
-    label: "UVA (Unidad de Vidrio Aislante) de baja emisividad (Low-E) (ambas hojas extraclaro)",
+    label: "DVH Low-E (Ambas Hojas LI)",
     lites: 2,
     liLites: 2,
     fabUsd: 29.0,
@@ -83,7 +83,7 @@ const ASSEMBLY_META: Record<Assembly, {
     note: "Doble sello PIB+silicona, perfil separador de borde cálido, relleno de argón, capa blanda Low-E."
   },
   "igu-outboard": {
-    label: "UVA (Unidad de Vidrio Aislante) de baja emisividad (Low-E) (solo hoja exterior extraclaro)",
+    label: "DVH Low-E (Solo Hoja Exterior LI)",
     lites: 2,
     liLites: 1,
     fabUsd: 29.0,

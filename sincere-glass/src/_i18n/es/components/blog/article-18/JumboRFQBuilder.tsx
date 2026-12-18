@@ -175,7 +175,7 @@ export default function JumboRFQBuilder() {
           <select value={i.make} onChange={e => set("make", e.target.value as MakeUp)} className="w-full px-3 py-2 rounded-lg bg-[#3A4250]/20 border border-[#3A4250]/40 text-[#F2F0ED] text-sm focus:outline-none focus:border-[#DAA745]" aria-label="Make-up">
             <option value="mono">Vidrio templado monolítico</option>
             <option value="laminated">Laminated</option>
-            <option value="igu">Unidad de vidrio aislante (UVA)</option>
+            <option value="igu">Unidad de vidrio insulado (DVH)</option>
           </select>
         </div>
 

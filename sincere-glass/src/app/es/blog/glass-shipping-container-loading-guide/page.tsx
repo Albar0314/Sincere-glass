@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from 'next';
 import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
 import VideoSchema from "@/_i18n/es/components/VideoSchema";
@@ -86,7 +87,7 @@ export default function Page() {
     }} />
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["El encajonado vertical (soporte tipo A o tipo L) es el único método aceptable para vidrio arquitectónico de más de 1,5 m. El apilamiento horizontal en palés triplica las roturas.", "Un contenedor 40′HQ alcanza su límite de peso en ~28 t con vidrio monolítico, pero su límite de volumen en ~1.100 m² con UVA (Unidad de Vidrio Aislante) — elija el contenedor según la combinación de productos, no por costumbre.", "Cuatro kilogramos de desecante por contenedor 40′HQ más un revestimiento de barrera de vapor en el techo evitan el fallo por manchas de condensación que arruina los envíos transpacíficos de vidrio laminado.", "El seguro marítimo bajo cláusulas ICC A desde el precintado en fábrica hasta el desembalaje por el comprador es la única cobertura que realmente indemniza las reclamaciones por vidrio. Las cláusulas ICC C excluyen los daños por manipulación.", "Las fábricas que cotizan \"un 2–3 % de rotura es normal\" le están diciendo que no controlan las seis causas prevenibles identificadas en esta guía."]} />
+        <TLDRBox takeaways={["El encajonado vertical (soporte tipo A o tipo L) es el único método aceptable para vidrio arquitectónico de más de 1,5 m. El apilamiento horizontal en palés triplica las roturas.", "Un 40′HQ se llena por peso a ~28 t con vidrio monolítico, pero por volumen a ~1,100 m² con DVH (Vidrio Insulado): elija el contenedor según la mezcla de productos, no por costumbre.", "Cuatro kilogramos de desecante por contenedor 40′HQ más un revestimiento de barrera de vapor en el techo evitan el fallo por manchas de condensación que arruina los envíos transpacíficos de vidrio laminado.", "El seguro marítimo bajo cláusulas ICC A desde el precintado en fábrica hasta el desembalaje por el comprador es la única cobertura que realmente indemniza las reclamaciones por vidrio. Las cláusulas ICC C excluyen los daños por manipulación.", "Las fábricas que cotizan \"un 2–3 % de rotura es normal\" le están diciendo que no controlan las seis causas prevenibles identificadas en esta guía."]} />
 
         <p className="lead">
           Todo pedido de vidrio arquitectónico fabricado en China se enfrenta tarde o temprano a su prueba más exigente: una caja de acero sellada, entre dos y cinco semanas en alta mar, y entre seis y doce manipulaciones desde nuestro muelle de carga en Wuhan hasta el sitio de su proyecto. La mayoría de los casos de "vidrio chino llegó roto" no son historias sobre vidrio chino — son historias sobre contenedores embalados por alguien que trató el vidrio como si fueran baldosas. Esta guía es el manual operativo que entregamos a cada nuevo comprador: cómo embalamos, cómo cargamos, cómo aseguramos, y las cinco fotografías que enviamos antes de precintar el contenedor para que usted sepa exactamente qué hay dentro.
@@ -109,7 +110,7 @@ export default function Page() {
         </p>
 
         <p>
-          <strong>Cómo funciona el selector:</strong> se selecciona el tipo de producto, el tamaño del panel y el volumen del pedido; el sistema devuelve una de cuatro recomendaciones de embalaje. La regla subyacente es: los espejos y el vidrio con frita cerámica siempre van en cajas de madera cerradas (por su sensibilidad a daños superficiales); los paneles de gran formato superiores a 2,4 m × 6 m requieren bastidor en A porque ninguna caja de madera tiene las dimensiones necesarias; la UVA (Unidad de Vidrio Aislante) estándar utiliza por defecto el tipo L (referencia del sector para el tránsito marítimo con peso equilibrado); los envíos de muestras de menos de 10 m² pueden usar paleta plana. La relación peso del embalaje : peso del vidrio y el coste adicional por m² que se muestran con cada recomendación corresponden a lo que facturamos.
+          <strong>Cómo funciona el selector:</strong> usted selecciona el tipo de producto, el tamaño del panel y el volumen del pedido; el motor devuelve una de cuatro recomendaciones de embalaje. La regla subyacente es: el espejo y la frita cerámica siempre van en cajas de madera cerradas (sensibilidad a daños superficiales); los paneles jumbo de más de 2.4 m × 6 m obligan a usar un caballete en A porque no cabe ninguna caja de madera; el DVH (Vidrio Insulado) estándar usa por defecto el tipo L (referencia del sector para un tránsito marítimo con peso equilibrado); las cargas de muestras de menos de 10 m² pueden usar palets planos. La relación peso de caja : vidrio y el costo adicional por m² que se muestran con cada recomendación son los que realmente facturamos.
         </p>
 
         <CrateTypeSelector />
@@ -129,7 +130,7 @@ export default function Page() {
         </p>
 
         <p>
-          <strong>Cómo funciona la calculadora:</strong> se selecciona el tipo de contenedor (20′DC / 40′HQ / 40′OT), el espesor del producto (monolítico de 6/8/10/12 mm, UVA (Unidad de Vidrio Aislante) o vidrio laminado) y la estrategia de embalaje. La calculadora determina dos límites independientes — carga útil en peso y volumen de huella de embalaje — y devuelve el menor de los dos como cantidad realista de embarque, junto con los porcentajes de utilización en peso y volumen y un nivel de riesgo de rotura. El límite que se alcanza primero es sobre el que se debe optimizar: las cargas limitadas por peso requieren un contenedor más pequeño; las cargas limitadas por volumen requieren añadir paneles de mayor espesor o cambiar a un 40′HQ.
+          <strong>Cómo funciona la calculadora:</strong> seleccione el tipo de contenedor (20′DC / 40′HQ / 40′OT), el espesor del producto (6/8/10/12 mm monolítico, DVH (Vidrio Insulado) o vidrio laminado) y la estrategia de embalaje. El laboratorio calcula dos límites independientes —el límite de peso de carga útil y el límite de volumen de la huella de las cajas— y devuelve el menor de los dos como la cantidad de envío realista, junto con los porcentajes de utilización de peso y volumen y un nivel de riesgo de daños. El que se alcanza primero es contra el que debe optimizar: las cargas limitadas por peso requieren un contenedor más pequeño; las cargas limitadas por volumen requieren añadir paneles más gruesos o cambiar a un 40′HQ.
         </p>
 
         <ContainerLoadingLab />
@@ -141,7 +142,7 @@ export default function Page() {
         <h2 id="loading-protocol">El protocolo de carga de 7 pasos en nuestro almacén de Wuhan</h2>
 
         <p>
-          A continuación se describe la secuencia que seguimos en cada contenedor, en orden. Cuatro operarios tardan aproximadamente 90 minutos para un 40′HQ de UVA (Unidad de Vidrio Aislante) estándar y tres horas para una carga jumbo de vidrio laminado. Registramos la hora de cada paso y fotografiamos el marcado con (📸):
+          Esta es la secuencia que seguimos con cada contenedor, en orden. Cuatro operarios necesitan aproximadamente 90 minutos para un 40′HQ de DVH (Vidrio Insulado) estándar y tres horas para una carga jumbo de vidrio laminado. Registramos la hora de cada paso y fotografiamos el que está marcado con (📸):
         </p>
 
         <ol className="list-decimal pl-6 space-y-3 my-6 text-[#F2F0ED]">
@@ -224,7 +225,7 @@ export default function Page() {
                 <th scope="row" className="py-3 px-3 text-[#F2F0ED] font-medium align-top">ICC A</th>
                 <td className="py-3 px-3 align-top">Todo riesgo excepto guerra, huelgas, vicio propio, demora e insolvencia del transportista. Incluye daños por manipulación.</td>
                 <td className="py-3 px-3 align-top">0,3–0,6 % del valor CIF</td>
-                <td className="py-3 px-3 align-top text-[#F2F0ED]">La única cláusula que rutinariamente cubre la rotura de vidrio sin disputas. Obligatoria para cualquier envío de vidrio laminado o UVA (Unidad de Vidrio Aislante) de alto valor.</td>
+                <td className="py-3 px-3 align-top text-[#F2F0ED]">La única cláusula que cubre habitualmente la rotura de vidrio sin disputas. Obligatoria para cualquier envío de alto valor de vidrio laminado o DVH (Vidrio Insulado).</td>
               </tr>
               <tr className="border-b border-[#3A4250]/40">
                 <th scope="row" className="py-3 px-3 text-[#F2F0ED] font-medium align-top">ICC B</th>
@@ -278,7 +279,7 @@ export default function Page() {
                 <td className="py-3 px-3 align-top">Informe de ensayo EN 14449 o ANSI Z97.1; tipo de lámina intermedia en la factura comercial (PVB (polivinil butiral) / SGP (SentryGlas Plus) / EVA (etileno vinil acetato)).</td>
               </tr>
               <tr className="border-b border-[#3A4250]/40">
-                <th scope="row" className="py-3 px-3 text-[#F2F0ED] font-medium align-top">UVA (Unidad de Vidrio Aislante) / vidrio aislante</th>
+                <th scope="row" className="py-3 px-3 text-[#F2F0ED] font-medium align-top">DVH (Vidrio Insulado) / vidrio insulado</th>
                 <td className="py-3 px-3 align-top font-mono text-xs">7008.00</td>
                 <td className="py-3 px-3 align-top">Declaración del perfil separador y relleno de gas en la factura; valor U según EN 673 si se especifica; emisividad del vidrio de baja emisividad (Low-E) si lleva recubrimiento.</td>
               </tr>
@@ -323,12 +324,26 @@ export default function Page() {
         <div className="not-prose my-10 rounded-xl border border-slate-700/60 bg-[#1C1F26] p-6 text-[#F2F0ED]">
           <p className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1">Imágenes de la Fábrica de Wuhan</p>
           <h3 className="text-lg font-bold text-[#F2F0ED] mb-2">Imágenes de Fábrica: Carga de Paneles Terminados en Bastidores de Acero Tipo A</h3>
-          <p className="text-sm text-[#8B95A5] mb-4">Ventosa elevadora cenital transfiriendo unidades de vidrio aislante terminadas a bastidores de transporte de acero tipo A.</p>
+          <p className="text-sm text-[#8B95A5] mb-4">Elevador de vacío aéreo que transfiere unidades de vidrio insulado (DVH) terminadas a caballetes de transporte de acero en forma de A.</p>
           <div className="rounded-lg overflow-hidden">
-            <YouTubeEmbed videoId="aKs0cPhugtk" title="Ventosa elevadora manipulando vidrio aislante sobre bastidor de transporte tipo A" aspectRatio="16/9" />
-            <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Ventosa elevadora cenital transfiriendo unidades de vidrio aislante de gran formato terminadas a bastidores de transporte de acero tipo A en Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
+            <YouTubeEmbed videoId="aKs0cPhugtk" title="Elevador de vacío que manipula vidrio insulado hacia caballete de transporte en forma de A" aspectRatio="16/9" />
+            <VideoSchema videoId="aKs0cPhugtk" name="Vacuum lifter handling insulated glass onto transport A-frame" description="Elevador de vacío aéreo que transfiere unidades de vidrio insulado (DVH) terminadas de gran formato a caballetes de transporte de acero en forma de A en Sincere Glass Wuhan." uploadDate="2026-12-01" duration="PT22S" />
           </div>
         </div>
+        {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Herramienta interactiva de logística</div>
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+              <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Calcule la capacidad exacta de contenedores de 20 y 40 pies y de caballetes en A</h3>
+              <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Ingrese las dimensiones de sus paneles, el espesor y la cantidad de cajones para estimar el peso del vidrio, la distribución de los cajones y el aprovechamiento del contenedor, con precarga de cotización.</p>
+            </div>
+            <Link href="/tools/glass-container-load-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+              Abrir calculadora de carga de contenedores →
+            </Link>
+          </div>
+        </div>
+
         <FAQ items={faqItems} />
 
         <section className="my-14">

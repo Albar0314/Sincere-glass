@@ -196,6 +196,7 @@ async function main() {
   if (toTranslate.length > 0) {
     const sysPrompt = buildGlossarySystemPrompt(locale, glossary);
     const translator = new Translator(config, sysPrompt);
+    const CHUNK_SIZE = 15; // SG-TRANSLATOR-RESILIENCE-V1: save cache every 15 strings
     const totalChunks = Math.ceil(toTranslate.length / CHUNK_SIZE);
 
     console.log(`\n🔄 Translating ${toTranslate.length} strings in ${totalChunks} chunks of ${CHUNK_SIZE}...`);

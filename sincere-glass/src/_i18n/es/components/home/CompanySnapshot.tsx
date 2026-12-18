@@ -1,3 +1,4 @@
+import Link from "next/link";
 import FactoryBrollLoop from "@/_i18n/es/components/FactoryBrollLoop";
 import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
 import VideoSchema from "@/_i18n/es/components/VideoSchema";
@@ -23,13 +24,23 @@ export default function CompanySnapshot() {
             <div className="text-xs md:text-sm text-[#F2F0ED]/80">m² de instalaciones</div>
           </div>
           <div>
-            <div className="text-3xl md:text-5xl font-bold text-[#DAA745] mb-1">3×15</div>
+            <div className="text-3xl md:text-5xl font-bold text-[#DAA745] mb-1">3.3&times;15</div>
             <div className="text-xs md:text-sm text-[#F2F0ED]/80">m de capacidad para grandes formatos</div>
           </div>
           <div>
             <div className="text-3xl md:text-5xl font-bold text-[#DAA745] mb-1">15+</div>
             <div className="text-xs md:text-sm text-[#F2F0ED]/80">años en producción</div>
           </div>
+        </div>
+                {/* SG-EEAT-ENTITY-V1: Homepage verified entity & disambiguation strip */}
+        <div className="mt-8 rounded-xl border border-white/10 bg-[#0F1115]/80 px-5 py-4 flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div className="text-xs text-[#C5CCD6] leading-relaxed">
+            <span className="font-semibold text-[#DAA745]">Fabricante chino verificado:</span>{" "}
+            Wuhan Xincheng Glass Co., Ltd. y Hubei Xinzhicheng Glass Co., Ltd. (Wuhan y Honghu, Hubei, China) · Certificación 3C de China · Compatible con MTC e inspección SGS / Intertek / TUV.
+          </div>
+          <Link href="/about#entity-dossier" className="shrink-0 text-xs font-semibold text-[#DAA745] hover:underline">
+            Dossier de auditoría de fábrica →
+          </Link>
         </div>
         {/* SG-FACTORY-VIDEOS-202612 */}
         <div className="mt-10 max-w-2xl">

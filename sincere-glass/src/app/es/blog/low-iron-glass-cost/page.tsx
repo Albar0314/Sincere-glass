@@ -76,11 +76,11 @@ export default function Page() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc}>
-        <TLDRBox takeaways={["El vidrio flotado extraclaro en bruto (Fe2O3 < 0,01%) cuesta entre un 60% y un 90% más que el vidrio flotado transparente estándar, pero la mano de obra fija de fabricación reduce la prima del producto terminado a entre un 30% y un 60% en paneles de vidrio templado y laminado, y a entre un 18% y un 25% en unidades de vidrio aislante (UVA) con vidrio de baja emisividad (Low-E) únicamente en la hoja exterior.", "Criterio de decisión: Si el espesor es >= 10 mm, los bordes quedan expuestos a menos de 1,5 m, o hay pantallas blancas o de color fiel detrás del vidrio, especifique vidrio extraclaro. Si se trata de acristalamiento de fachadas vision con vidrio de baja emisividad (Low-E) de 6-8 mm en plantas superiores o de vidrio spandrel oscuro, el vidrio flotado transparente estándar ofrece un rendimiento estructural y térmico idéntico.", "Los factores ocultos que elevan las cotizaciones incluyen el desperdicio de corte por lote dedicado (+8% a 15% en anchos no modulares), los ensayos HST (ensayo Heat Soak) según EN 14179-1 (+$8 a $12/m² por hoja) y los requisitos de vidrio flotado de marca (+20% a 40% sobre el vidrio extraclaro de Nivel 1 chino).", "El flete marítimo fijo, el embalaje de exportación y el despacho portuario comprimen la diferencia porcentual en otros 6 a 14 puntos porcentuales sobre la base del costo en destino, en comparación con los precios FOB Wuhan.", "En nuestra fábrica de 20.000 m² en Wuhan, el vidrio extraclaro se procesa en los mismos hornos de templado y autoclaves de 3,3 m x 15 m que el vidrio transparente estándar: no se aplica ningún cargo por utillaje especial."]} />
+        <TLDRBox takeaways={["El vidrio flotado extraclaro en bruto (Fe2O3 < 0.01%) cuesta de 60% a 90% más que el vidrio flotado transparente estándar, pero la mano de obra fija de fabricación diluye el sobreprecio del producto terminado a entre 30% y 60% en paneles templados y laminados, y a entre 18% y 25% en DVH (Vidrio Insulado) con vidrio de baja emisividad (Low-E) y extraclaro solo en la hoja exterior.", "Criterio de decisión: Si el espesor es >= 10 mm, los bordes quedan expuestos a menos de 1,5 m, o hay pantallas blancas o de color fiel detrás del vidrio, especifique vidrio extraclaro. Si se trata de acristalamiento de fachadas vision con vidrio de baja emisividad (Low-E) de 6-8 mm en plantas superiores o de vidrio spandrel oscuro, el vidrio flotado transparente estándar ofrece un rendimiento estructural y térmico idéntico.", "Los factores ocultos que elevan las cotizaciones incluyen el desperdicio de corte por lote dedicado (+8% a 15% en anchos no modulares), los ensayos HST (ensayo Heat Soak) según EN 14179-1 (+$8 a $12/m² por hoja) y los requisitos de vidrio flotado de marca (+20% a 40% sobre el vidrio extraclaro de Nivel 1 chino).", "El flete marítimo fijo, el embalaje de exportación y el despacho portuario comprimen la diferencia porcentual en otros 6 a 14 puntos porcentuales sobre la base del costo en destino, en comparación con los precios FOB Wuhan.", "En nuestra fábrica de 20.000 m² en Wuhan, el vidrio extraclaro se procesa en los mismos hornos de templado y autoclaves de 3,3 m x 15 m que el vidrio transparente estándar: no se aplica ningún cargo por utillaje especial."]} />
 
         <div className="my-8 rounded-xl border-l-4 border-[#DAA745] bg-[#3A4250]/20 p-5">
           <p className="text-sm text-[#F2F0ED] leading-relaxed m-0">
-            <strong>Veredicto Ejecutivo:</strong> El vidrio extraclaro no implica un recargo porcentual fijo — es un incremento sobre el sustrato base cuyo impacto porcentual se reduce con cada etapa adicional de fabricación y logística. <strong>If</strong> su panel tiene 10 mm de espesor o más, es sin marco a corta distancia de observación, o está lacado en blanco puro por la cara posterior, <strong>then</strong> pagar el diferencial de $8 a $29/m² FOB evita rechazos por tonalidad verdosa visible. <strong>If</strong> su BOQ contempla UVA (Unidad de Vidrio Aislante) estándar de 6 mm u 8 mm para muro cortina en plantas superiores, o vidrio spandrel oscuro con frita cerámica, <strong>then</strong> dividir por zonas los cortes estándar transparentes reduce el incremento total por vidrio extraclaro entre un 45% y un 65% sin ningún compromiso visual apreciable.
+            <strong>Veredicto Ejecutivo:</strong> El vidrio extraclaro no implica un recargo porcentual fijo — es un incremento sobre el sustrato base cuyo impacto porcentual se reduce con cada etapa adicional de fabricación y logística. <strong>If</strong> su panel tiene 10 mm de espesor o más, es sin marco a corta distancia de observación, o está lacado en blanco puro por la cara posterior, <strong>then</strong> pagar el diferencial de $8 a $29/m² FOB evita rechazos por tonalidad verdosa visible. <strong>If</strong> su BOQ cubre DVH (Vidrio Insulado) estándar de 6 mm u 8 mm para muro cortina en plantas superiores o vidrio spandrel oscuro con frita cerámica, <strong>then</strong> dividir por zonas los cortes estándar transparentes reduce el incremento total por vidrio extraclaro entre un 45% y un 65% sin ningún compromiso visual apreciable.
           </p>
         </div>
 
@@ -120,7 +120,7 @@ export default function Page() {
         <h2 id="pricing-matrix-2026">Matriz de Precios FOB Wuhan 2026 y Dilución por Procesamiento</h2>
 
         <p>
-          La dilución por procesamiento es la dinámica más incomprendida en la estimación de costos de vidrio arquitectónico. El corte, el pulido de bordes CNC, el templado en horno, el autoclaveado con PVB (polivinil butiral)/SGP (SentryGlas Plus) y el sellado doble de UVA (Unidad de Vidrio Aislante) consumen la misma mano de obra, energía y consumibles independientemente de si el vidrio contiene 0,12% o 0,008% de Fe₂O₃. Matemáticamente, la prima efectiva en el producto terminado responde a:
+          La dilución del procesamiento es la dinámica peor comprendida en la estimación de vidrio arquitectónico. El corte, el pulido de bordes por CNC, el templado en horno, el autoclave de PVB (polivinil butiral)/SGP (SentryGlas Plus) y el doble sellado de DVH (Vidrio Insulado) consumen la misma mano de obra, energía e insumos, ya sea que el vidrio contenga 0.12% o 0.008% de Fe2O3. Matemáticamente, el sobreprecio final efectivo se calcula así:
         </p>
 
         <p className="font-mono text-sm bg-[#111419] border border-[#3A4250]/40 rounded-lg p-4 text-[#DAA745]">
@@ -128,7 +128,7 @@ export default function Page() {
         </p>
 
         <p>
-          A medida que el costo fijo de fabricación (<code>C_Fabrication</code>) crece en el denominador —desde $2/m² en vidrio flotado recocido en bruto hasta $52+/m² en un laminado estructural con SGP (SentryGlas Plus) o una UVA (Unidad de Vidrio Aislante) con vidrio de baja emisividad (Low-E) y relleno de argón— el incremento absoluto en dólares permanece vinculado a las hojas de vidrio, mientras que la prima porcentual cae de forma pronunciada.
+          A medida que el costo fijo de fabricación (<code>C_Fabrication</code>) crece en el denominador, desde $2/m2 en vidrio flotado recocido sin procesar hasta $52+/m2 en un laminado estructural con SGP (SentryGlas Plus) o en un DVH (Vidrio Insulado) Low-E con relleno de argón, el incremento absoluto en dólares sigue vinculado a las hojas de vidrio, mientras que el sobreprecio porcentual disminuye drásticamente.
         </p>
 
         <div className="my-8 overflow-x-auto">
@@ -229,7 +229,7 @@ export default function Page() {
                 <th scope="row" className="py-3 pr-3 text-left font-medium">
                   6T+12Ar+6T{" "}
                   <Link href="/products/insulated-glass" className="text-[#DAA745] underline">
-                    Vidrio Aislante
+                    Vidrio insulado
                   </Link>{" "}
                   (Solo hoja exterior LI +{" "}
                   <Link href="/products/low-e-glass" className="text-[#DAA745] underline">
@@ -245,7 +245,7 @@ export default function Page() {
               </tr>
               <tr>
                 <th scope="row" className="py-3 pr-3 text-left font-medium">
-                  6T+12Ar+6T vidrio de baja emisividad (Low-E) UVA (Unidad de Vidrio Aislante) (Ambas Hojas EX)
+                  DVH (Vidrio Insulado) Low-E 6T+12Ar+6T (ambas hojas extraclaras)
                 </th>
                 <td className="py-3 px-3 font-mono">$48 - $56</td>
                 <td className="py-3 px-3 font-mono">$66 - $78</td>
@@ -262,8 +262,7 @@ export default function Page() {
         <h2 id="cost-stack-simulator">Calculadora Interactiva de Estructura de Costos y Dilución</h2>
 
         <p>
-          <strong>Cómo funciona el calculador de costos:</strong> Seleccione el espesor de hoja simple (6 a 19 mm), el tipo de fabricación (vidrio recocido, vidrio templado, laminado con PVB (polivinil butiral) de 1,52 mm o SGP (SentryGlas Plus), o doble UVA (Unidad de Vidrio Aislante) con vidrio de baja emisividad (Low-E) con una o ambas hojas en vidrio extraclaro), el nivel de vidrio flotado (Nivel 1 chino a 1,0x frente a Starphire/Optiwhite de marca a 1,30x), el rendimiento de corte (70% a 88%, comparado con el 86% de anidamiento continuo en vidrio transparente), el volumen del pedido (que aplica un recargo del +14% por lote pequeño por debajo de 100 m²) y el ensayo de choque térmico opcional según EN 14179-1 (+$10/m² por hoja). Los ensamblajes con incremento efectivo ≤ 28% se clasifican como Alta Dilución; del 29% al 54%, como Equilibrado; ≥ 55%, como Dominado por el Sustrato.
-        </p>
+          <strong>Cómo funciona el calculador de costos:</strong>{"Seleccione el espesor de la hoja individual (de 6 a 19 mm), el ensamblaje de fabricación (vidrio recocido, vidrio templado, vidrio laminado con PVB o SGP de 1.52 mm, o DVH (Vidrio Insulado) doble Low-E con una o ambas hojas en vidrio extraclaro), el nivel de vidrio flotado (Tier-1 chino a 1.0x frente a Starphire/Optiwhite de marca a 1.30x), el rendimiento de corte (de 70% a 88%, comparado con 86% de anidado continuo de vidrio transparente), el volumen del pedido (que activa un recargo de +14% por lote pequeño por debajo de 100 m2) y el ensayo opcional de choque térmico según EN 14179-1 (+$10/m2 por hoja). Los ensamblajes con un incremento efectivo <= 28% obtienen la calificación Alta Dilución; de 29% a 54%, Equilibrado; >= 55%, Dominado por el Sustrato."}</p>
 
         <LowIronCostStackBuilder />
 
@@ -308,7 +307,7 @@ export default function Page() {
 
         <h3>5. Reposición por Rotura y Riesgo en el Cronograma</h3>
         <p>
-          En nuestra fábrica de Wuhan, los pedidos de vidrio extraclaro requieren <strong>15 a 20 días hábiles</strong> para vidrio templado y <strong>20 a 25 días hábiles</strong> para laminado o ensamblajes UVA (Unidad de Vidrio Aislante), dado que los espesores fuera de stock (15 mm, 19 mm o placas vidrio jumbo sobredimensionadas de 3,3 m) se solicitan a las plantas de vidrio flotado tras la confirmación del depósito. Pedir un panel de reposición individual tras una rotura en obra conlleva cargos por preparación de lote pequeño y un costoso envío en LCL (Carga Consolidada) o por vía aérea. Incluir entre un 2 % y un 3 % de hojas de repuesto en el contenedor inicial supone un coste mínimo en comparación con un retraso de 6 semanas en la entrega.
+          En nuestra fábrica de Wuhan, los pedidos de vidrio extraclaro requieren <strong>15 a 20 días hábiles</strong> para vidrio templado y <strong>20 a 25 días hábiles</strong> para ensamblajes de vidrio laminado o DVH (Vidrio Insulado), porque los espesores fuera de stock (15 mm, 19 mm o placas jumbo sobredimensionadas de 3.3 m) se solicitan a las plantas de vidrio flotado tras la confirmación del depósito. Pedir un único panel de reposición tras una rotura en obra implica cargos de preparación por lote pequeño y costosos fletes LCL (Carga Consolidada) o aéreos. Incluir de 2% a 3% de hojas de repuesto en el contenedor inicial cuesta una fracción mínima comparado con un retraso de 6 semanas en la entrega.
         </p>
 
         <TechNote type="warning" title="La Trampa Más Común en las Especificaciones Técnicas">
@@ -334,7 +333,7 @@ export default function Page() {
 
         <ol>
           <li>
-            <strong>UVA (Unidad de Vidrio Aislante) con hoja exterior extraclara en podios:</strong> En un escaparate o muro cortina de podio con doble acristalamiento (<code>6T + 12Ar + 6T Low-E#2</code>), utilizar vidrio extraclaro en la hoja exterior y vidrio flotado transparente estándar en la hoja interior elimina la mayor parte del reflejo verde exterior, al tiempo que reduce el sobrecosto del sustrato extraclaro en un 50% (de aproximadamente un 40% a aproximadamente un 20%).
+            <strong>DVH (Vidrio Insulado) con solo la hoja exterior extraclara en basamentos:</strong> En un escaparate o muro cortina de podio con doble acristalamiento (<code>6T + 12Ar + 6T Low-E#2</code>), utilizar vidrio extraclaro en la hoja exterior y vidrio flotado transparente estándar en la hoja interior elimina la mayor parte del reflejo verde exterior, al tiempo que reduce el sobrecosto del sustrato extraclaro en un 50% (de aproximadamente un 40% a aproximadamente un 20%).
           </li>
           <li>
             <strong>Límite por Altura de Planta (Planta Baja y Planta 2 vs. Plantas 3 en adelante):</strong> Reserve el vidrio extraclaro completo para los vestíbulos de planta baja, vitrinas comerciales, acristalamientos sin marco{" "}
@@ -350,7 +349,7 @@ export default function Page() {
         </ol>
 
         <p>
-          <strong>Cómo funciona el simulador de ingeniería de valor para el BOQ:</strong> El modelo simula un edificio comercial de 1.200 m² distribuido en cinco zonas de acristalamiento diferenciadas: Lobby en Planta Baja (220 m², $48 estándar vs. $74 extraclaro), Barandillas/Mamparas sin Marco (140 m², $62 vs. $88), UVA (Unidad de Vidrio Aislante) de Visión en Podio (240 m², $52 estándar / $62 extraclaro exterior / $72 extraclaro total), UVA (Unidad de Vidrio Aislante) en Plantas Superiores de Torre (450 m², $52 / $62 / $72) y vidrio spandrel Oscuro (150 m², $26 vs. $38). Pasar del 100% extraclaro ($79.660) a la División VE Recomendada ($65.160) genera un ahorro de $14.500 FOB (reduciendo el 59% de la prima total del vidrio extraclaro) sin ningún riesgo estético.
+          <strong>Cómo funciona el simulador de ingeniería de valor para el BOQ:</strong> El modelo simula un edificio comercial de 1,200 m2 con cinco zonas de acristalamiento diferenciadas: vestíbulo de planta baja (220 m2, $48 transparente vs. $74 extraclaro), barandillas de vidrio y mamparas de ducha sin marco (140 m2, $62 vs. $88), DVH (Vidrio Insulado) de visión en basamento (240 m2, $52 transparente / $62 hoja exterior extraclara / $72 ambas hojas extraclaras), DVH (Vidrio Insulado) de torre en plantas superiores (450 m2, $52 / $62 / $72) y vidrio spandrel oscuro (150 m2, $26 vs. $38). Pasar de 100% vidrio extraclaro ($79,660) a la división VE recomendada ($65,160) ahorra $14,500 FOB (eliminando 59% del sobreprecio total del vidrio extraclaro) sin ninguna alerta de riesgo estético.
         </p>
 
         <LowIronValueEngineeringLab />
@@ -472,7 +471,7 @@ export default function Page() {
             <strong>Diferencie Claramente las Marcas de Vidrio Extraclaro y Vidrio Transparente Estándar:</strong> Divida su listado de acristalamiento en marcas explícitas (p. ej., GL-01 Lobby Vidrio Extraclaro vs. GL-02 Torre Transparente con vidrio de baja emisividad (Low-E)) para capturar los ahorros por división de zonas en un único contenedor consolidado.
           </li>
           <li>
-            <strong>Solicite Cotizaciones con Doble Opción para UVA (Unidades de Vidrio Aislante):</strong> Solicite siempre el precio tanto para "Ambas Hojas en Vidrio Extraclaro" como para "Solo la Hoja Exterior en Vidrio Extraclaro" en elevaciones de doble acristalamiento — la diferencia de precio lado a lado agiliza las aprobaciones de ingeniería de valor por parte del propietario.
+            <strong>Solicite cotizaciones con dos opciones para DVH (Vidrio Insulado):</strong> Solicite siempre el precio tanto para "Ambas Hojas en Vidrio Extraclaro" como para "Solo la Hoja Exterior en Vidrio Extraclaro" en elevaciones de doble acristalamiento — la diferencia de precio lado a lado agiliza las aprobaciones de ingeniería de valor por parte del propietario.
           </li>
         </ol>
 

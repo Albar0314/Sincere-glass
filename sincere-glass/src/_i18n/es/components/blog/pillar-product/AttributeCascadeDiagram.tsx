@@ -39,7 +39,7 @@ const NODES: NodeDef[] = [
   type: "input",
   x: 90,
   y: 280,
-  desc: "Monolítico, doble UVA (Unidad de Vidrio Aislante) o triple UVA. Rige el rendimiento térmico y el espesor total del conjunto."
+  desc: "Monolítico, DVH (Vidrio Insulado) doble o DVH (Vidrio Insulado) triple. Determina el desempeño térmico y el espesor total del conjunto."
 }, {
   key: "coating",
   label: "Coating",
@@ -62,7 +62,7 @@ const NODES: NodeDef[] = [
   type: "derived",
   x: 460,
   y: 70,
-  desc: "Determinado por el espesor y el conjunto. Densidad 2.500 kg/m³; monolítico 12 mm = 30 kg/m²; triple UVA 6+12A+6+12A+6 = ~45 kg/m²."
+  desc: "Depende del espesor y del ensamblaje. Densidad de 2,500 kg/m³; monolítico de 12mm = 30 kg/m²; DVH (Vidrio Insulado) triple 6+12A+6+12A+6 = ~45 kg/m²."
 }, {
   key: "strength",
   label: "Carga de rotura",
@@ -76,7 +76,7 @@ const NODES: NodeDef[] = [
   type: "derived",
   x: 460,
   y: 210,
-  desc: "Determinado por el conjunto y el recubrimiento. Monolítico 12 mm = 5,6 W/m²K. Doble UVA con vidrio de baja emisividad (Low-E) y relleno de argón = 1,1-1,6 W/m²K."
+  desc: "Depende del ensamblaje y del recubrimiento. Monolítico de 12mm = 5.6 W/m²K. DVH (Vidrio Insulado) doble con Low-E y relleno de argón = 1.1-1.6 W/m²K."
 }, {
   key: "cost",
   label: "Costo / m²",
@@ -97,7 +97,7 @@ const NODES: NodeDef[] = [
   type: "derived",
   x: 460,
   y: 420,
-  desc: "Determinado por tamaño, peso y configuración. Los paneles jumbo requieren plataforma plana (flat-rack); las UVA (Unidad de Vidrio Aislante) triple reducen el número de paneles por contenedor en ~40%."
+  desc: "Depende del tamaño, el peso y el ensamblaje. Los paneles jumbo requieren flat rack; los DVH (Vidrio Insulado) triples reducen los paneles por contenedor en ~40%."
 }];
 
 // edges: {from, to}

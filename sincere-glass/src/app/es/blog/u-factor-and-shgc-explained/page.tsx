@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
@@ -115,7 +116,7 @@ export default function Page() {
               Si solo lee dos números en una ventana, lea el factor U y el FS (Factor Solar): el factor U es el calor que se pierde a través del vidrio (cuanto más bajo, mejor en cualquier clima) y el FS (Factor Solar) es el calor solar que entra (bajo para climas cálidos, más alto para climas fríos).
             </strong>{" "}
             El factor U determina el importe de su factura de calefacción en invierno. El FS (Factor Solar) determina si una habitación orientada al sur se recalienta en verano o se mantiene confortable. Ambos parámetros se controlan de forma independiente mediante el recubrimiento de vidrio de baja emisividad (Low-E), de modo que una buena{" "}
-            <a href="/blog/insulated-glass-complete-guide">unidad de vidrio aislante</a> puede ofrecerle un factor U bajo y el FS (Factor Solar) que su clima requiera al mismo tiempo.
+            <a href="/blog/insulated-glass-complete-guide">unidad de vidrio insulado (DVH)</a> puede ofrecerle un factor U bajo y el FS (Factor Solar) que su clima requiera al mismo tiempo.
           </p>
         </section>
 
@@ -218,7 +219,11 @@ export default function Page() {
         <section id="cog-vs-window">
           <h2>Valores en el centro del vidrio frente a valores del conjunto de la ventana</h2>
           <p>
-            Un proveedor de vidrio cotiza el valor del centro del vidrio; la etiqueta de la ventana cotiza el valor de la ventana completa, y no son lo mismo. El factor U del centro del vidrio describe la unidad de vidrio aislante en sí misma. El factor U de la ventana completa incorpora el marco y el canto del vidrio, que generalmente tienen peores prestaciones, por lo que el valor de la ventana completa es algo más alto (menos favorable).
+            Un proveedor de vidrio cotiza el valor del centro del vidrio; la etiqueta de una ventana indica el
+            valor de la ventana completa, y no son lo mismo. El factor U del centro del vidrio describe
+            la propia unidad de vidrio insulado (DVH). El factor U de la ventana completa incorpora el marco y el
+            borde del vidrio, que normalmente rinden peor, por lo que la cifra de la ventana completa es algo más alta
+            (menos favorable).
           </p>
           <p>
             Esto importa al comparar cotizaciones. Si su fabricante cotiza un factor U del centro del vidrio de 0,24 y la ventana terminada tiene una calificación de 0,30, nadie está mintiendo: el marco modificó el valor. Cuando nos compra vidrio, está adquiriendo según la especificación del centro del vidrio; el resultado de la ventana completa depende de quién fabrique el marco.
@@ -287,7 +292,11 @@ export default function Page() {
         <section id="how-we-spec">
           <h2>Cómo especificamos el vidrio en fábrica</h2>
           <p>
-            En nuestra línea de Wuhan fabricamos la UVA (Unidad de Vidrio Aislante) según un valor U de centro de vidrio y un FS declarados, respaldados por datos de ensayo. Seleccionamos el recubrimiento de vidrio de baja emisividad (Low-E) en función del FS que requiere el clima, ajustamos el ancho de la cámara y el relleno de gas para el valor U, y verificamos ambos parámetros conforme a EN 673 (valor U) y EN 410 (solar y lumínico). Si nos envía los valores objetivo y la zona climática, le devolvemos la composición que los alcanza.
+            En nuestra línea de Wuhan fabricamos el DVH (Vidrio Insulado) conforme a un factor U del centro del vidrio y un FS (Factor Solar) determinados, y
+            lo respaldamos con datos de ensayo. Seleccionamos el recubrimiento de vidrio de baja emisividad (Low-E) según el FS que requiera el clima, definimos el
+            ancho de la cámara y el relleno de gas para el factor U, y verificamos ambos conforme a EN 673 (valor U) y
+            EN 410 (radiación solar y luminosa). Si nos envía los valores objetivo y la zona climática, le devolvemos
+            la composición que los cumple.
           </p>
           <InlineQuoteCTA variant="default" />
         </section>
@@ -304,6 +313,29 @@ export default function Page() {
         </aside>
         <section id="faq">
           <h2>FAQ</h2>
+          {/* SG-INTERNAL-LINKS-TRIANGLE-V1:blog-to-tool */}
+          <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1C1F26] p-6 text-[#F2F0ED] shadow-sm">
+            <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745] mb-1.5">Herramienta interactiva de ROI</div>
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+              <div>
+                <h3 className="text-lg font-bold text-[#F2F0ED] m-0">Convierta las mejoras del factor U en retorno energético real</h3>
+                <p className="mt-1.5 text-sm text-[#8B95A5] leading-relaxed m-0">Convierta los conjuntos de acristalamiento con menor factor U en ahorro en dólares por metro cuadrado y períodos de retorno simples para su zona climática.</p>
+              </div>
+              <Link href="/tools/triple-pane-roi-calculator" className="shrink-0 inline-flex items-center justify-center rounded-lg bg-[#DAA745] px-5 py-2.5 text-sm font-semibold text-[#1C1F26] hover:bg-[#e5b85c] transition-colors no-underline">
+                Abrir calculadora de ROI térmico →
+              </Link>
+            </div>
+          </div>
+
+          {/* SG-ART43-RECIP-V1 */}
+          <div className="my-6 rounded-xl border border-[#3A4250]/50 bg-[#1C1F26] p-4 text-sm text-[#CBD5E1]">
+            <strong className="text-[#DAA745]">Guía relacionada sobre recubrimientos de baja emisividad (Low-E): </strong>
+            ¿Duda entre recubrimientos pirolíticos de óxido de estaño y de plata por pulverización catódica para alcanzar su FS (Factor Solar) y valor U objetivo? Consulte nuestra{" "}
+            <Link href="/blog/hard-coat-vs-soft-coat-low-e-glass" className="text-[#DAA745] underline hover:text-[#F2F0ED]">
+              comparativa de vidrio de baja emisividad (Low-E) de capa dura vs. capa blanda (control solar, eliminación de borde y precios FOB)
+            </Link>.
+          </div>
+
           <FAQ items={faqItems} />
         </section>
 

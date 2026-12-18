@@ -130,7 +130,7 @@ export default function GasCostROICalculator() {
         {/* Cavity width */}
         <label className="block">
           <span className="text-xs font-medium uppercase tracking-wide text-slate-600">
-            Ancho de cámara de UVA (Unidad de Vidrio Aislante) (mm)
+            Ancho de cámara del DVH (Vidrio Insulado) (mm)
           </span>
           <select value={cavity} onChange={e => setCavity(Number(e.target.value))} className="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900">
             {[6, 8, 10, 12, 14, 16].map(w => <option key={w} value={w}>{w}mm</option>)}

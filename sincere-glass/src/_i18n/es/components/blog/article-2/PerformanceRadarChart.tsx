@@ -8,7 +8,7 @@ interface Product {
   values: Record<Metric, number>; // 0-100
 }
 const products: Product[] = [{
-  name: "Vidrio Aislante (UVA (Unidad de Vidrio Aislante))",
+  name: "Vidrio Insulado (DVH)",
   color: '#60A5FA',
   values: {
     thermal: 90,
@@ -28,7 +28,7 @@ const products: Product[] = [{
     cost: 65
   }
 }, {
-  name: "UVA (Unidad de Vidrio Aislante) laminada (combinada)",
+  name: "DVH laminado (combinado)",
   color: '#34D399',
   values: {
     thermal: 90,

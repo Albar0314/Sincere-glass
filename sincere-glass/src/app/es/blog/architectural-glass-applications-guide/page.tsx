@@ -103,7 +103,7 @@ export default function Page() {
         <GlazingScheduleReader />
 
         <p>
-          Dos símbolos que los compradores malinterpretan con frecuencia: el número de superficie (del #1 al #4 para una UVA (Unidad de Vidrio Aislante); la posición del recubrimiento de vidrio de baja emisividad (Low-E) modifica el FS (Factor Solar) entre un 10 y un 15% según la superficie en que se aplique), y la designación de la lámina intermedia (PVB (polivinil butiral) y SGP (SentryGlas Plus) son indistinguibles en una línea de pedido, pero su comportamiento difiere 100 veces en una aplicación en voladizo). Cuando reciba un programa de un arquitecto, verifique estos dos puntos con el fabricante de vidrio antes de realizar el pedido — un "SGP" ausente o un "#3" en lugar de "#2" puede hacer descarrilar un proyecto en la fase de presentación de documentación.
+          Dos símbolos que los compradores interpretan mal con frecuencia: el número de superficie (#1 a #4 en un DVH (Vidrio Insulado); la posición del recubrimiento de baja emisividad (Low-E) modifica el FS (Factor Solar) entre un 10–15% según la superficie en que se encuentre) y la designación de la lámina intermedia (PVB (polivinil butiral) y SGP (SentryGlas Plus) se ven iguales en una partida, pero se comportan 100× de forma distinta en una aplicación en voladizo). Cuando reciba un cuadro de especificaciones de un arquitecto, verifique estos dos puntos con el fabricante del vidrio antes de hacer el pedido: un "SGP" omitido o un "#3" escrito en lugar de "#2" puede hacer fracasar un proyecto en la fase de presentación de documentación técnica.
         </p>
 
         <h2 id="framework">Aplicación → Vidrio → Marco Normativo</h2>
@@ -152,16 +152,7 @@ export default function Page() {
         <ApplicationGlassMatrix />
 
         <p>
-          Vale la pena señalar dos patrones. Primero, el vidrio templado monolítico está restringido o prohibido
-          en la mayoría de las aplicaciones de "seguridad de vida" (barandilla de vidrio, claraboya, suelo) porque
-          al romperse desaparece — no hay retención de fragmentos. La única zona donde
-          predomina es la mampara de ducha, porque esta se encuentra por debajo de la altura de la cabeza y
-          está delimitada por impermeabilización, lo que acota las consecuencias de la rotura. Segundo, la UVA (Unidad de Vidrio Aislante) y la
-          UVA (Unidad de Vidrio Aislante) de baja emisividad (Low-E) dominan las zonas de fachada y cubiertas, pero son explícitamente inapropiadas para
-          barandilla de vidrio, mampara de ducha y suelo, aplicaciones donde el vidrio debe ser laminado por su
-          comportamiento tras la rotura. El producto "UVA (Unidad de Vidrio Aislante)" y la zona "fachada"
-          son casi sinónimos en la práctica comercial moderna; fuera de esas zonas, la UVA (Unidad de Vidrio Aislante) suele
-          indicar un error de especificación.
+          Conviene destacar dos patrones. Primero, el vidrio templado monolítico está restringido o prohibido en la mayoría de las aplicaciones de "seguridad de las personas" (barandilla de vidrio, claraboya, piso), porque cuando se rompe desaparece: no retiene fragmentos. La única zona donde predomina es la ducha. La mampara de ducha queda por debajo de la altura de la cabeza y está cerrada por la impermeabilización, lo que limita las consecuencias de una rotura. Segundo, el DVH (Vidrio Insulado) y el DVH (Vidrio Insulado) con vidrio de baja emisividad (Low-E) dominan las zonas de fachada y de cubierta. Sin embargo, no son apropiados para barandillas de vidrio, mamparas de ducha ni pisos, donde el vidrio debe ser vidrio laminado para garantizar su comportamiento tras la rotura. En la práctica comercial moderna, el producto "DVH (Vidrio Insulado)" y la zona "fachada" son casi sinónimos. Fuera de esas zonas, el DVH (Vidrio Insulado) suele indicar un error de especificación.
         </p>
 
         <div className="my-10 bg-gradient-to-r from-[#3A4250]/40 to-[#1C1F26] rounded-xl p-6 border border-[#DAA745]/30">
@@ -251,7 +242,7 @@ export default function Page() {
           <Link href="/blog/architectural-glass-manufacturing-guide">
             guía de fabricación de vidrio arquitectónico
           </Link>{' '}
-          recorre los tres procesos de fabricación (templado, laminado y ensamblaje de UVA (Unidad de Vidrio Aislante)) que dan lugar a todos los productos de esta matriz.
+          recorre los tres procesos de fabricación (templado, laminado, ensamblaje de DVH (Vidrio Insulado)) que dan origen a todos los productos de esta matriz.
         </p>
 
         <LeadMagnetCTA title="PDF de Comparación Global de Normativas de Construcción con Vidrio" description="Una referencia comparativa de 20 páginas en formato paralelo que compara los requisitos normativos de vidrio arquitectónico según IBC (Código Internacional de Construcción), EN, GB y AS, organizada por zona de aplicación." />

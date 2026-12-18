@@ -13,25 +13,25 @@ const info: Record<Part, PartInfo> = {
   outer: {
     title: "Hoja Exterior",
     function: 'Faces the exterior environment. Takes the primary thermal and solar load. Low-E coating is typically applied here on surface #2 (interior-facing side of outer lite).',
-    options: "Transparente, tintado (bronce/gris/azul/verde), reflectante, o con recubrimiento de vidrio de baja emisividad (Low-E). Generalmente 6mm de espesor mínimo para UVA (Unidad de Vidrio Aislante) arquitectónicas; 8-10mm para acristalamiento estructural.",
+    options: "Transparente, tintado (bronce/gris/azul/verde), reflectante, o con recubrimiento Low-E. Generalmente 6mm mínimo para DVH arquitectónicos; 8-10mm para acristalamiento estructural.",
     color: '#60A5FA'
   },
   spacer: {
     title: "Perfil Separador",
     function: 'Maintains constant gap distance between the two lites. Also forms the structural perimeter that holds the sealant system. Thermal performance of the edge is dominated by spacer choice.',
-    options: "Aluminio (más económico, mayor puente térmico), acero inoxidable (solución intermedia), perfiles separadores compuestos de borde cálido como TPS, Super Spacer o Swiggle (menor puente térmico — recomendado para UVA (Unidad de Vidrio Aislante) con vidrio de baja emisividad (Low-E)).",
+    options: "Aluminio (el más económico, mayor puente térmico), acero inoxidable (punto intermedio), perfiles separadores compuestos de borde cálido como TPS, Super Spacer o Swiggle (menor puente térmico; recomendado para DVH con Low-E).",
     color: '#64748B'
   },
   desiccant: {
     title: 'Desiccant',
     function: 'Molecular sieve material inside the hollow spacer bar. Absorbs any moisture that penetrates the seal over time, preventing internal condensation. Also absorbs organic vapors from sealants during curing.',
-    options: "Tamiz molecular 3A (estándar para UVA (Unidad de Vidrio Aislante)), gel de sílice (opción económica) o 4A/13X para aplicaciones específicas. Debe estar fresco en el momento del ensamblaje — el desecante expuesto pierde capacidad rápidamente.",
+    options: "Tamiz molecular 3A (estándar para DVH), gel de sílice (opción económica), o 4A/13X para aplicaciones específicas. Debe estar fresco al momento del ensamblaje: el desecante expuesto pierde capacidad rápidamente.",
     color: '#FBBF24'
   },
   inner: {
     title: "Hoja Interior",
     function: 'Faces the interior environment. Can be a different thickness or type than the outer lite. For laminated-IGU, this is often the laminated side for safety against falling-outward scenarios.',
-    options: "Generalmente vidrio transparente de 6mm para UVA (Unidad de Vidrio Aislante) estándar. Para mayor rendimiento acústico, especifique hoja interior de vidrio laminado (6+1.52+6). Para mayor rendimiento térmico, aplique un segundo recubrimiento de vidrio de baja emisividad (Low-E) en la superficie n.º 3 (cara interior de la hoja interior).",
+    options: "Generalmente vidrio transparente de 6mm para DVH estándar. Para mayor rendimiento acústico, especifique hoja interior laminada (6+1.52+6). Para mayor rendimiento térmico, aplique un segundo recubrimiento Low-E en la superficie #3 (cara interior de la hoja interior).",
     color: '#A5F3FC'
   },
   seal: {
@@ -77,7 +77,7 @@ export default function IGUAnatomyExplorer() {
   };
   return <div className="my-10 bg-[#3A4250]/10 border border-[#3A4250]/20 rounded-xl p-6 md:p-8">
       <p className="text-xs uppercase tracking-wider text-[#DAA745] font-medium mb-5">
-        Anatomía de la UVA (Unidad de Vidrio Aislante) — Haga clic en cualquier componente
+        Anatomía del DVH — Haga clic en cualquier componente
       </p>
 
       <div className="grid md:grid-cols-[1fr_1fr] gap-6 items-start">
@@ -209,7 +209,7 @@ export default function IGUAnatomyExplorer() {
       <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">
         <span className="text-xs text-[#8B95A5]">¿Necesita precios de fábrica para esta configuración?</span>
         <button type="button" onClick={() => openQuote("Insulated Glass", `Insulated Glass (IGU) Quote Request | Component: ${current.title} - requesting custom double/triple-glazed IGU quote.`)} className="rounded-lg bg-[#DAA745] px-4 py-2 text-xs font-bold text-[#1C1F26] transition hover:bg-[#e5b85c] cursor-pointer">
-          Solicitar Cotización de Fábrica para UVA (Unidad de Vidrio Aislante) a Medida
+          Solicitar Cotización de Fábrica para DVH Personalizado
         </button>
       </div>
     </div>;

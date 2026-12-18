@@ -203,7 +203,7 @@ export default function CurvedPremiumCalculator() {
       </div>
 
       <p className="mt-5 text-[11px] text-white/40 leading-relaxed">
-        Estimación de planificación basada en el historial de cotizaciones de exportación de Sincere Glass. El precio contractual real depende de los planos específicos, las configuraciones de laminado/UVA (Unidad de Vidrio Aislante) y los mercados actuales de vidrio flotado. Datos verificados: 2026-10-26.
+        Estimación de planificación basada en el historial de cotizaciones de exportación de Sincere Glass. El precio final del contrato depende de los planos específicos, de las composiciones de vidrio laminado y DVH (Vidrio Insulado), y de los mercados vigentes de vidrio flotado. Datos verificados: 2026-10-26.
       </p>
       {/* SG-C23-TOP10-V1 */}
       <div className="mt-5 pt-4 border-t border-[#3A4250]/40 flex flex-wrap items-center justify-between gap-3">

@@ -52,11 +52,11 @@ const flow: Record<string, Question> = {
         cost: '~$42-50/m² FOB Wuhan',
         productLink: {
           href: '/products/insulated-glass',
-          label: "Vidrio Aislante"
+          label: "Vidrio insulado"
         },
         deepLink: {
           href: '/blog/insulated-glass-vs-laminated-glass',
-          label: "Detalle: vidrio aislante vs. vidrio laminado →"
+          label: "Detalle de vidrio insulado vs. vidrio laminado →"
         }
       }
     }, {
@@ -73,7 +73,7 @@ const flow: Record<string, Question> = {
         },
         deepLink: {
           href: '/blog/how-is-insulated-glass-made',
-          label: "Cómo se fabrican las UVA (Unidad de Vidrio Aislante) →"
+          label: "Cómo se fabrican los DVH (Vidrio Insulado) →"
         }
       }
     }]
@@ -91,7 +91,7 @@ const flow: Record<string, Question> = {
         cost: '~$60-72/m² FOB Wuhan',
         productLink: {
           href: '/products/insulated-glass',
-          label: "Vidrio Aislante"
+          label: "Vidrio insulado"
         },
         deepLink: {
           href: '/blog/architectural-glass-manufacturing-guide',
@@ -108,7 +108,7 @@ const flow: Record<string, Question> = {
         cost: '~$95-120/m² FOB Wuhan',
         productLink: {
           href: '/products/insulated-glass',
-          label: "UVA Laminada"
+          label: "DVH (Vidrio Insulado) laminado"
         },
         deepLink: {
           href: '/blog/insulated-glass-vs-laminated-glass',

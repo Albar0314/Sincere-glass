@@ -10,7 +10,7 @@ const products = [{
   image: "/images/products/tempered.jpg"
 }, {
   slug: "insulated-glass",
-  name: "Vidrio Aislante",
+  name: "Vidrio insulado",
   summary: "Aislamiento térmico y acústico superior con tecnología de perfil separador de doble sellado. Resistencia a la presión del viento 1.5×.",
   image: "/images/products/insulated.jpg"
 }, {

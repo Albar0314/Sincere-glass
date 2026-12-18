@@ -140,7 +140,7 @@ export default function LowIronGlassSuppliersPage() {
             Veredicto de Aprovisionamiento Resumido (2026)
           </p>
           <p className="mt-2 text-sm leading-relaxed text-slate-100">
-            <strong>If</strong> usted está adquiriendo paneles terminados cortados a medida de vidrio extraclaro templado, vidrio laminado o UVA (Unidad de Vidrio Aislante) (de 100 m² a más de 10.000 m²), <strong>then</strong>{"compre directamente a un fabricante integrado de procesamiento profundo que documente la trazabilidad de la planta de vidrio flotado de Nivel 1 (Fe2O3 <= 0,010% conforme a GB 11614-2022) y disponga de líneas propias de templado y autoclave."}{" "}
+            <strong>If</strong> si usted adquiere paneles terminados cortados a medida de vidrio extraclaro templado, laminado o DVH (Vidrio Insulado) (de 100 m2 a más de 10,000 m2), <strong>then</strong>{"compre directamente a un fabricante integrado de procesamiento profundo que documente la trazabilidad de la planta de vidrio flotado de Nivel 1 (Fe2O3 <= 0,010% conforme a GB 11614-2022) y disponga de líneas propias de templado y autoclave."}{" "}
             <strong>If</strong> usted opera su propia planta de acristalamiento y solicita más de 20 toneladas métricas por espesor de hojas jumbo recocidas en bruto, <strong>then</strong> contrate directamente con una planta de vidrio flotado de Nivel 1. Nunca transfiera un depósito a un proveedor que se niegue a identificar la planta de vidrio flotado upstream o que cotice con una prima inferior al 25% sobre los paneles de vidrio transparente estándar.
           </p>
         </div>
@@ -155,7 +155,7 @@ export default function LowIronGlassSuppliersPage() {
           El vidrio extraclaro arquitectónico se produce en una cadena de suministro estrictamente bipartita: las plantas de vidrio flotado upstream funden hojas jumbo de vidrio extraclaro en bruto, y los fabricantes de transformación downstream convierten esos blancos en paneles acabados de vidrio de seguridad. Confundir estos dos niveles genera la mayoría de los retrasos en la adquisición B2B: las plantas de vidrio flotado raramente aceptan pedidos de vidrio templado o vidrio laminado cortado a medida por debajo de las 20 toneladas métricas por espesor, mientras que las empresas comercializadoras sin activos propios frecuentemente se presentan como fábricas y distribuyen los pedidos entre múltiples talleres.
         </p>
         <p>
-          En nuestra instalación de 20.000 m² en Wuhan, operamos exclusivamente como fabricante integrado de transformación, respaldado por más de 15 años de producción de vidrio arquitectónico nacional. Adquirimos stock jumbo de vidrio extraclaro verificado (3.300 x 6.000 mm y blancos sobredimensionados a medida) de líneas de vidrio flotado de primer nivel chinas, y ejecutamos todo el corte CNC, rectificado de bordes, templado, laminado y ensamblaje de UVA (Unidad de Vidrio Aislante) bajo un mismo techo. (Si todavía está evaluando si se requiere vidrio flotado de marca frente al vidrio flotado de primer nivel chino, consulte nuestra comparación de{" "}
+          En nuestra planta de 20,000 m2 en Wuhan, operamos exclusivamente como fabricante integrado de procesamiento profundo, respaldado por más de 15 años de producción nacional de vidrio arquitectónico. Adquirimos vidrio extraclaro jumbo verificado (3,300 x 6,000 mm y formatos sobredimensionados a medida) de líneas de vidrio flotado Tier-1 de China, y realizamos todo el corte CNC, el rectificado de bordes, el templado, el laminado y el ensamblaje de DVH (Vidrio Insulado) en una sola instalación. (Si aún está evaluando si es necesario el vidrio flotado de marca frente al vidrio flotado Tier-1 chino, consulte nuestra comparación de{" "}
           <Link href="/blog/starphire-vs-low-iron">
             Claridad y coste: Starphire frente a vidrio extraclaro de primer nivel chino
           </Link>
@@ -192,7 +192,7 @@ export default function LowIronGlassSuppliersPage() {
               NIVEL 2: FABRICANTE DE TRANSFORMACIÓN
             </text>
             <text x="336" y="74" fill="#FFFFFF" fontSize="14" fontWeight="700">
-              Corte, Templado, Laminado y UVA (Unidad de Vidrio Aislante)
+              Corte, templado, laminado y DVH (Vidrio Insulado)
             </text>
             <text x="336" y="96" fill="#CBD5E1" fontSize="11">
               Corte CNC + pulido de bordes en 4 cantos
@@ -348,7 +348,7 @@ export default function LowIronGlassSuppliersPage() {
           Capacidad de equipamiento y estándares de calidad: cómo distinguir fabricantes reales de intermediarios
         </h2>
         <p>
-          Un fabricante genuino de vidrio extraclaro arquitectónico puede demostrar equipamiento propio en las cinco etapas fundamentales: corte CNC, rectificado de cantos con diamante en cuatro lados, templado por convección (con capacidad para gestionar la menor absorción infrarroja del vidrio extraclaro), laminado en autoclave de alta presión y sellado automatizado de UVA (Unidad de Vidrio Aislante). Dado que el vidrio extraclaro transmite más radiación térmica dentro de un horno de templado que el vidrio flotado transparente estándar, los hornos más antiguos de radiación exclusiva tienen dificultades para calentar de manera uniforme placas gruesas de vidrio extraclaro de 12 a 19 mm, lo que provoca distorsión de onda de rodillo y anisotropía óptica.
+          Un auténtico fabricante de vidrio arquitectónico extraclaro puede demostrar que posee equipos propios en las cinco etapas fundamentales: corte CNC, rectificado de bordes con diamante en los cuatro lados, templado por convección (capaz de manejar la menor absorción infrarroja del vidrio extraclaro), laminado en autoclave de alta presión y sellado automatizado de DVH (Vidrio Insulado). Dado que el vidrio extraclaro transmite más radiación térmica dentro de un horno de templado que el vidrio flotado transparente estándar, los hornos antiguos de solo radiación tienen dificultades para calentar de manera uniforme placas gruesas de vidrio extraclaro de 12 a 19 mm, lo que provoca distorsión por ondulación de rodillos y anisotropía óptica.
         </p>
 
         {/* C16 Real Factory Photo */}
@@ -357,7 +357,7 @@ export default function LowIronGlassSuppliersPage() {
             <Image src="/images/hero-factory.jpg" alt="Instalación de fabricación de vidrio arquitectónico de 20.000 m2 de Sincere Glass en Wuhan, China" fill sizes="(max-width: 768px) 100vw, 800px" className="object-cover" />
           </div>
           <figcaption className="border-t border-slate-200 bg-slate-50 px-4 py-3 text-xs text-slate-600">
-            Instalación de fabricación Sincere Glass de 20.000 m2 en Wuhan: 4 líneas de corte inteligente, 4 líneas de rectificado de cantos, 2 hornos de templado (máx. 3,3 m x 15 m), 2 autoclaves de laminado (máx. 3,3 m x 15 m) y 2 líneas de vidrio aislante.
+            Instalación de fabricación de Sincere Glass de 20,000 m2 en Wuhan: 4 líneas de corte inteligente, 4 líneas de rectificado de bordes, 2 hornos de templado (máx. 3.3 m x 15 m), 2 autoclaves de laminado (máx. 3.3 m x 15 m) y 2 líneas de vidrio insulado.
           </figcaption>
         </figure>
 
@@ -440,7 +440,7 @@ Antes de emitir una RFQ para vanos de gran altura, verifique la deflexión por c
               <tr className="bg-slate-50/70">
                 <th scope="row" className="px-4 py-3 font-semibold">Composición del Vidrio</th>
                 <td className="px-4 py-3">Espesor exacto, lámina intermedia (PVB/SGP (SentryGlas Plus)), perfil separador y superficie Low-E (vidrio de baja emisividad (Low-E))</td>
-                <td className="px-4 py-3">Determina el tiempo de ciclo en autoclave/UVA (Unidad de Vidrio Aislante) y el límite de peso por contenedor</td>
+                <td className="px-4 py-3">Determina el tiempo de ciclo del autoclave/DVH (Vidrio Insulado) y el límite de peso del contenedor</td>
               </tr>
               <tr>
                 <th scope="row" className="px-4 py-3 font-semibold">Planilla de Paneles</th>

@@ -21,7 +21,7 @@ const ROWS: Row[] = [{
   stc: 31
 }, {
   id: "double-air",
-  label: "UVA (Unidad de Vidrio Aislante) doble, aire",
+  label: "DVH doble, aire",
   buildup: "6-12A-6 clear",
   u: 2.7,
   shgc: 0.76,
@@ -29,7 +29,7 @@ const ROWS: Row[] = [{
   stc: 32
 }, {
   id: "double-argon-lowe",
-  label: "UVA (Unidad de Vidrio Aislante) doble, argón + vidrio de baja emisividad (Low-E)",
+  label: "DVH doble, argón + Low-E",
   buildup: "6-16Ar-6 with soft-coat Low-E on surface 2",
   u: 1.3,
   shgc: 0.42,
@@ -37,7 +37,7 @@ const ROWS: Row[] = [{
   stc: 33
 }, {
   id: "triple-air",
-  label: "UVA (Unidad de Vidrio Aislante) triple, aire",
+  label: "DVH triple, aire",
   buildup: "4-12A-4-12A-4 clear",
   u: 1.9,
   shgc: 0.72,
@@ -45,7 +45,7 @@ const ROWS: Row[] = [{
   stc: 34
 }, {
   id: "triple-argon-lowe",
-  label: "UVA (Unidad de Vidrio Aislante) triple, argón + doble vidrio de baja emisividad (Low-E)",
+  label: "DVH triple, argón + Low-E dual",
   buildup: "4-14Ar-4-14Ar-4 with Low-E on surfaces 2 and 5",
   u: 0.8,
   shgc: 0.37,
@@ -53,7 +53,7 @@ const ROWS: Row[] = [{
   stc: 36
 }, {
   id: "triple-krypton-lowe",
-  label: "UVA (Unidad de Vidrio Aislante) triple, criptón + doble vidrio de baja emisividad (Low-E)",
+  label: "DVH triple, criptón + Low-E dual",
   buildup: "4-9Kr-4-9Kr-4 with Low-E on surfaces 2 and 5",
   u: 0.6,
   shgc: 0.35,
@@ -109,7 +109,7 @@ export default function ThermalPerformanceChart() {
         <div className="text-xs uppercase tracking-wide text-slate-500">Interactive</div>
         <h3 className="mt-1 text-lg font-semibold text-slate-900">Desempeño Térmico y Acústico por Composición</h3>
         <p className="mt-1 text-sm text-slate-600">
-          Seis composiciones representativas de UVA (Unidad de Vidrio Aislante) y hojas monolíticas, con cuatro métricas de desempeño. Alterne entre valor U, FS (Factor Solar), VLT (Transmitancia de Luz Visible) y STC (Clase de Transmisión Sonora) para visualizar cómo las decisiones constructivas afectan los compromisos de rendimiento. Los valores son referencia de las fichas de control de calidad de fábrica para composiciones estándar de vidrio sodo-cálcico.
+          Seis configuraciones representativas de DVH y monolíticas, cuatro métricas de desempeño. Alterne entre valor U, FS, VLT y STC para ver cómo las decisiones constructivas desplazan las compensaciones. Los valores remiten a las fichas técnicas de control de calidad de fábrica para configuraciones estándar de sosa-cal.
         </p>
       </div>
 

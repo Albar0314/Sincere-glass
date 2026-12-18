@@ -11,15 +11,15 @@ const BUILDUP_U: Record<Buildup, {
     u: 5.7
   },
   "double-air": {
-    label: "Doble acristalamiento UVA, aire (6-12A-6)",
+    label: "DVH doble, aire (6-12A-6)",
     u: 2.7
   },
   "double-argon-lowe": {
-    label: "UVA (Unidad de Vidrio Aislante) doble, argón + vidrio de baja emisividad (Low-E)",
+    label: "DVH doble, argón + Low-E",
     u: 1.3
   },
   "triple-argon-lowe": {
-    label: "UVA (Unidad de Vidrio Aislante) triple, argón + doble vidrio de baja emisividad (Low-E)",
+    label: "DVH triple, argón + Low-E dual",
     u: 0.8
   }
 };
@@ -78,7 +78,7 @@ export default function CondensationRiskSimulator() {
         <div className="text-xs uppercase tracking-wide text-slate-500">Interactive</div>
         <h3 className="mt-1 text-lg font-semibold text-slate-900">Simulador de Riesgo de Condensación</h3>
         <p className="mt-1 text-sm text-slate-600">
-          Introduzca la temperatura interior, la temperatura exterior, la humedad relativa interior y la composición de la UVA (Unidad de Vidrio Aislante). El simulador calcula la temperatura de la superficie interior de la hoja cálida mediante un balance térmico en régimen estacionario y la compara con el punto de rocío utilizando la aproximación de Magnus-Tetens. Si la superficie interior del vidrio cae por debajo del punto de rocío, se produce condensación.
+          Ingrese la temperatura interior, la temperatura exterior, la humedad relativa interior y la configuración del DVH. El simulador calcula la temperatura de la superficie interior de la hoja cálida mediante un balance de calor en estado estacionario y la compara con el punto de rocío usando la aproximación de Magnus-Tetens. Si la superficie interior del vidrio cae por debajo del punto de rocío, se forma condensación.
         </p>
       </div>
 
@@ -102,7 +102,7 @@ export default function CondensationRiskSimulator() {
         </div>
 
         <div>
-          <label className="block text-sm font-medium text-slate-700">Composición de la UVA</label>
+          <label className="block text-sm font-medium text-slate-700">Configuración del DVH</label>
           <div className="mt-2 space-y-2">
             {(Object.keys(BUILDUP_U) as Buildup[]).map(b => <button key={b} type="button" onClick={() => setBuildup(b)} className={`w-full text-left px-3 py-2 rounded-md border text-sm ${buildup === b ? "bg-slate-900 text-white border-slate-900" : "bg-white text-slate-700 border-slate-300 hover:border-slate-500"}`}>
                 {BUILDUP_U[b].label}

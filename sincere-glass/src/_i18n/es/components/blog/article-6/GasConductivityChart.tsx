@@ -32,7 +32,7 @@ const gases: Gas[] = [{
   conductivity: 0.0094,
   cost: '~$30-50/m² added',
   uValue: 1.1,
-  description: "Gas premium. ~2,7× más aislante que el aire. Se utiliza principalmente en cámaras estrechas (6-10 mm) donde el argón pierde rendimiento por convección. Habitual en UVA (Unidad de Vidrio Aislante) de triple acristalamiento y en construcción Passive House.",
+  description: "Gas premium. Aproximadamente 2.7 veces más aislante que el aire. Se usa principalmente en cámaras estrechas (6-10mm) donde el argón pierde rendimiento por convección. Común en DVH de triple hoja y construcción Passive House.",
   color: '#A78BFA'
 }, {
   key: 'xenon',
@@ -97,7 +97,7 @@ export default function GasConductivityChart() {
         <div>
           <div className="flex justify-between items-baseline mb-2">
             <span className="text-sm font-medium text-[#F2F0ED]">
-              Valor U resultante de la UVA (Unidad de Vidrio Aislante) <span className="text-xs text-[#8B95A5]">(6+12G+6, vidrio de baja emisividad (Low-E))</span>
+              Valor U resultante del DVH <span className="text-xs text-[#8B95A5]">(6+12G+6, vidrio de baja emisividad (Low-E))</span>
             </span>
             <span className="text-sm font-mono text-[#DAA745]">
               {current.uValue.toFixed(1)} W/m²·K

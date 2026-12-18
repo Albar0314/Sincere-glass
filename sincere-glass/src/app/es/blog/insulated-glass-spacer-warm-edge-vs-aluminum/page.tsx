@@ -100,7 +100,7 @@ export default function Page() {
           <strong>
             Elija un perfil separador de borde cálido cuando el clima sea predominantemente frío o el edificio tenga alta humedad interior; reserve el aluminio solo para climas templados donde el coste inicial sea el único criterio.
           </strong>{" "}
-          El perfil separador es el marco metálico o polimérico que mantiene las dos hojas separadas en el borde de una unidad de vidrio aislante. El aluminio conduce el calor, generando una franja fría en el perímetro del vidrio por donde se pierde energía y aparece primero la condensación. Los perfiles separadores de borde cálido sustituyen esa barra conductora por un material de baja conductividad, elevando la temperatura del borde unos pocos grados. Esa es, en esencia, la decisión.
+          El perfil separador es el marco metálico o polimérico que mantiene separadas las dos hojas en el borde de una unidad de vidrio insulado (DVH). El aluminio conduce el calor, por lo que crea una franja fría en el perímetro del vidrio por donde se escapa el calor y donde se forma primero la condensación. Los perfiles separadores de borde cálido sustituyen esa barra conductora por un material de baja conductividad, lo que eleva unos grados la temperatura del borde. Esa es toda la decisión.
         </p>
         <TLDRBox takeaways={["El perfil separador mantiene las hojas de vidrio a distancia en el canto; el aluminio conduce el calor y genera un borde frío, mientras que los perfiles separadores de borde cálido no lo hacen.", "El perfil separador de borde cálido eleva la temperatura en el canto del vidrio unos pocos grados Celsius, lo que reduce la condensación en el borde y mejora moderadamente el factor U de la ventana completa.", "El valor Psi es el número a comparar: el aluminio ronda los 0,08 W/mK, un buen perfil separador de borde cálido ronda los 0,03.", "Si el clima es frío o el interior es húmedo, especifique borde cálido. Si el clima es templado y el presupuesto es determinante, el aluminio es aceptable.", "La espuma y el TPS son los más cálidos; el acero inoxidable es la opción de perfil separador de borde cálido más económica por encima del aluminio."]} />
 
@@ -160,20 +160,20 @@ export default function Page() {
           El borde cálido añade una pequeña prima por unidad, no una grande. El acero inoxidable es el primer escalón más económico respecto al aluminio; la espuma y el TPS se sitúan por encima. Frente al coste del vidrio, el recubrimiento y el relleno de gas, la partida del perfil separador es menor, razón por la cual los prescriptores en proyectos de climas fríos o húmedos suelen tratar el borde cálido como estándar en lugar de como mejora opcional.
         </p>
         <CostDisclaimer variant="compact" />
-        <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="Comparativa global de códigos de construcción en vidrio" description="Descargue la comparativa gratuita de los requisitos de EE. UU., la UE, China y Australia para vidrio aislante y vidrio con recubrimiento." />
+        <LeadMagnetCTA variant="inline" articleSlug={SLUG} title="Comparativa global de códigos de construcción en vidrio" description="Descargue gratis la comparativa de requisitos de EE. UU., la UE, China y Australia para vidrio insulado y vidrio con recubrimiento." />
 
         <h2 id="which-spacer">Qué perfil separador elegir para su proyecto</h2>
         <p>
           El perfil separador adecuado depende del clima y la humedad interior, no de una única respuesta universal. El selector a continuación asigna su clima y prioridad a una familia de perfiles separadores recomendada. ¿Está considerando también una mejora térmica más importante al mismo tiempo? Compárelo con{" "}
           <Link href="/blog/double-pane-vs-triple-pane-glass">pasar al triple acristalamiento</Link>, y consulte{" "}
-          <Link href="/blog/insulated-glass-complete-guide">la guía completa de especificación de UVA (Unidad de Vidrio Aislante)</Link> para conocer toda la
+          <Link href="/blog/insulated-glass-complete-guide">la guía completa de especificación de DVH (Vidrio Insulado)</Link> para conocer toda la
           composición.
         </p>
         <SpacerSelectorMatrix />
 
         <h2 id="supply">Lo que suministramos</h2>
         <p>
-          Nuestras líneas de vidrio aislante trabajan con opciones de perfil separador de aluminio y de borde cálido en las mismas unidades, incluidos tamaños jumbo de hasta 3,3 m x 15 m dentro de los límites estructurales de cada sistema de perfil separador. Indíquenos el clima, las condiciones interiores y el objetivo de rendimiento, y le recomendaremos un perfil separador y una composición completa, en lugar de dejarlo como una simple línea en su pedido.
+          Nuestras líneas de vidrio insulado producen opciones de perfil separador de aluminio y de borde cálido en las mismas unidades, incluidos tamaños de vidrio jumbo de hasta 3.3 m x 15 m, dentro de los límites estructurales de cada sistema de perfil separador. Indíquenos el clima, las condiciones interiores y el objetivo de desempeño, y le recomendaremos un perfil separador y una composición completa, en lugar de dejarlo como una simple línea en su pedido.
         </p>
         <InlineQuoteCTA variant="default" />
         <RelatedProductsCards slugs={["insulated-glass", "low-e-glass"]} heading="Productos relacionados" />

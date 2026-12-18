@@ -3,6 +3,7 @@ import BlogArticleLayout, { generateArticleMetadata, articleJsonLd } from "@/_i1
 import type { TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
 import CostDisclaimer from "@/_i18n/es/components/blog/CostDisclaimer";
+import InlineQuoteCTA from "@/_i18n/es/components/products/InlineQuoteCTA";
 import RelatedProductsCards from "@/_i18n/es/components/blog/RelatedProductsCards";
 import LeadMagnetCTA from "@/_i18n/es/components/blog/LeadMagnetCTA";
 import BreakagePatternSVG from './BreakagePatternSVG';
@@ -93,6 +94,11 @@ export default function TemperedVsLaminatedPage() {
       <BlogArticleLayout article={article} toc={toc}>
         {/* C9: Key Takeaways */}
         <TLDRBox takeaways={["El vidrio templado es entre 4 y 5 veces más resistente que el vidrio recocido, pero se fragmenta por completo al recibir un impacto — ideal para puertas interiores, mamparas de ducha y tabiques.", "El vidrio laminado permanece unido tras la rotura gracias a su lámina intermedia de PVB (polivinil butiral)/SGP (SentryGlas Plus) — exigido por la mayoría de los códigos de construcción para acristalamiento en altura y zonas de huracanes.", "El vidrio laminado bloquea hasta el 99% de la radiación UV y alcanza valores de reducción acústica STC (Clase de Transmisión Sonora) de 35–40+, superando al vidrio templado en ambos indicadores.", "El vidrio templado laminado combina ambas tecnologías y se ha convertido en el estándar para muros cortina en edificios de gran altura, suelos de vidrio estructural y acristalamiento resistente a explosiones.", "Precios de referencia FOB fábrica: vidrio templado $8–25/m², vidrio laminado $18–50/m², vidrio templado laminado $30–80/m² (2026, variable según especificaciones y volumen)."]} />
+
+        {/* SG-BLOG1-FOB-CTA-V1: FOB pricing click-intent capture under TLDRBox */}
+        <div className="not-prose my-6">
+          <InlineQuoteCTA variant="dark" product="Tempered Glass" text="¿Necesita precios FOB exactos 2026 de la fábrica de Wuhan para vidrio templado o vidrio laminado?" prefillMessage="Requesting 2026 FOB Wuhan factory reference pricing for tempered vs. laminated glass (from comparison guide)." />
+        </div>
 
         {/* ---- INTRO (C5: internal product links) ---- */}
         <p>
@@ -204,12 +210,16 @@ export default function TemperedVsLaminatedPage() {
             </tbody>
           </table>
         </div>
+        {/* SG-BLOG1-FOB-CTA-V1: Compact FOB quote trigger below comparison table */}
+        <div className="not-prose -mt-4 mb-6 flex justify-end">
+          <InlineQuoteCTA variant="compact" product="Tempered Glass" text="Obtenga una cotización FOB Wuhan comparativa para sus especificaciones" prefillMessage="Requesting a side-by-side FOB Wuhan quote comparing tempered vs. laminated glass for my project." />
+        </div>
 
         <p>
           El vidrio templado supera en resistencia mecánica bruta y resistencia al choque térmico: tolera diferenciales de temperatura de aproximadamente 250 °C sin agrietarse. El vidrio laminado supera en cada métrica relacionada con lo que sucede <em>after</em> cuando el vidrio se daña: mantenerse unido, bloquear los rayos UV, reducir el ruido y resistir impactos repetidos.
         </p>
         <p>
-          Ninguno de los dos tipos de vidrio mejora inherentemente el aislamiento térmico (valor U). Para el desempeño energético, ambos se incorporan típicamente en unidades de vidrio aislante (UVA (Unidad de Vidrio Aislante)) con cámaras de aire o relleno de argón, y se combinan con{' '}
+          Ningún tipo de vidrio mejora por sí mismo el aislamiento térmico (valor U). Para el rendimiento energético, ambos se incorporan normalmente en unidades de vidrio insulado (DVH) con cámaras de aire o argón y se combinan con{' '}
           <a href="/products/low-e-glass">recubrimientos de vidrio de baja emisividad (Low-E)</a> para el control solar.
         </p>
 
@@ -302,6 +312,11 @@ export default function TemperedVsLaminatedPage() {
 
         <CostDisclaimer />
 
+        {/* SG-BLOG1-FOB-CTA-V1: Section 7 FOB pricing cards conversion CTA */}
+        <div className="not-prose my-6">
+          <InlineQuoteCTA variant="dark" product="Laminated Glass" text="Envíenos sus dimensiones y volumen para recibir una cotización vinculante FOB Wuhan o CIF en un plazo de 24 horas." prefillMessage="Requesting a binding FOB Wuhan / CIF quotation (tempered, laminated, or tempered-laminated hybrid)." />
+        </div>
+
         <p>
           Los precios aumentan con los recubrimientos de vidrio de baja emisividad (Low-E), paneles de mayor tamaño, sustratos tintados y tipos de lámina intermedia premium (SGP (SentryGlas Plus) en lugar de PVB (polivinil butiral)). El volumen importa — la mayoría de los procesadores de vidrio chinos ofrecen descuentos significativos a partir de 500 m².
         </p>
@@ -361,10 +376,10 @@ export default function TemperedVsLaminatedPage() {
 
         {/* C6: Related Products */}
         <p>
-          ¿Ya optó por el vidrio laminado por razones de seguridad? La siguiente pregunta es si también necesita
-          vidrio aislante para el rendimiento térmico — consulte nuestra{' '}
+          ¿Ya ha elegido vidrio laminado por seguridad? La siguiente cuestión es si también necesita
+          vidrio insulado para el rendimiento térmico: consulte nuestra{' '}
           <a href="/blog/insulated-glass-vs-laminated-glass">
-            guía de selección entre vidrio aislante y vidrio laminado
+            guía de selección de vidrio insulado vs vidrio laminado
           </a>{' '}
           con los cinco escenarios de compra en los que tiene sentido uno, el otro o ambos.
         </p>

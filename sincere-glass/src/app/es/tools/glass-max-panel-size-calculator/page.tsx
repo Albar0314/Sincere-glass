@@ -160,5 +160,28 @@ export default function Page() {
           </div>
         </div>
       </section>
+      {/* SG-INTERNAL-LINKS-TRIANGLE-V1:tool-to-blog */}
+      <section className="border-t border-[#3A4250]/30 py-10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-lg font-bold text-[#F2F0ED] mb-4">Guías Técnicas y de Especificación Relacionadas</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <Link href="/blog/architectural-glass-specification-guide" className="rounded-lg border border-[#3A4250]/40 bg-[#3A4250]/15 p-4 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs text-[#DAA745] uppercase tracking-wider mb-1">Guía principal</div>
+              <div className="text-base font-semibold text-[#F2F0ED]">Guía de Especificación de Vidrio Arquitectónico</div>
+              <p className="mt-1 text-xs text-[#8B95A5] leading-relaxed">Marco completo de 6 atributos para espesor, recubrimiento y tamaño.</p>
+            </Link>
+            <Link href="/blog/12mm-tempered-glass-specifications" className="rounded-lg border border-[#3A4250]/40 bg-[#3A4250]/15 p-4 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs text-[#DAA745] uppercase tracking-wider mb-1">Guía de especificaciones</div>
+              <div className="text-base font-semibold text-[#F2F0ED]">Especificaciones del vidrio templado de 12mm</div>
+              <p className="mt-1 text-xs text-[#8B95A5] leading-relaxed">Peso por m2, límites de carga de viento y tolerancias de los marcos.</p>
+            </Link>
+            <Link href="/blog/low-iron-glass-thickness" className="rounded-lg border border-[#3A4250]/40 bg-[#3A4250]/15 p-4 hover:border-[#DAA745]/60 transition-colors">
+              <div className="text-xs text-[#DAA745] uppercase tracking-wider mb-1">Thickness</div>
+              <div className="text-base font-semibold text-[#F2F0ED]">Espesor del vidrio extraclaro de 4mm a 19mm</div>
+              <p className="mt-1 text-xs text-[#8B95A5] leading-relaxed">Claridad óptica frente a luz estructural en paneles de vidrio extraclaro.</p>
+            </Link>
+          </div>
+        </div>
+      </section>
     </main>;
 }

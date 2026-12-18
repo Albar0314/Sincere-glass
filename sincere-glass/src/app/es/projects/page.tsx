@@ -4,7 +4,7 @@ import { makeAlternates } from "@/lib/i18n";
 import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
 export const metadata: Metadata = {
   title: "Casos de Proyecto — Más de 2.600 Proyectos de Referencia",
-  description: "Vea nuestro vidrio en acción: Estación de Wuhan, Terminal T3 del Aeropuerto Tianhe, Centro de Exposiciones y más de 2.600 proyectos adicionales. Vidrio templado, vidrio aislante, vidrio laminado y vidrio esmaltado para los edificios emblemáticos de China.",
+  description: "Vea nuestro vidrio en acción: Estación de Wuhan, Terminal T3 del Aeropuerto de Tianhe, Centro de Exposiciones y más de 2,600 proyectos adicionales. Vidrio templado, vidrio insulado, vidrio laminado y vidrio esmaltado para los edificios emblemáticos de China.",
   openGraph: {
     title: "Casos de Proyectos de Ingeniería | Sincere Glass",
     description: "Más de 2.600 proyectos de vidrio en toda China. Vea nuestro trabajo en aeropuertos, hospitales, torres comerciales y desarrollos residenciales.",
@@ -28,7 +28,7 @@ export default function ProjectsPage() {
                 Cada panel de esta página fue fabricado aquí
               </h2>
               <p className="text-sm md:text-base text-brand-muted leading-relaxed">
-                Nuestra planta de Wuhan de 20.000 m² produce cada pieza de vidrio entregada en los proyectos anteriores. Corte, templado, laminado y ensamblaje de UVA (Unidad de Vidrio Aislante), todo en instalaciones propias.
+                Nuestra planta de Wuhan de 20,000 m² produce todo el vidrio suministrado a los proyectos mencionados. Corte, templado, laminado y ensamblaje de DVH (Vidrio Insulado), todo en nuestras propias instalaciones.
               </p>
             </div>
             <YouTubeEmbed videoId="TDjYxiRUZOM" title="Dentro de Sincere Glass — fábrica de Wuhan" aspectRatio="16/9" />

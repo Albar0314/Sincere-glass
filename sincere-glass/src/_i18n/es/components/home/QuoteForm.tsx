@@ -83,7 +83,7 @@ export default function QuoteForm() {
                     <select className="w-full px-4 py-2.5 bg-white/5 border border-white/15 rounded-md text-white/70 focus:outline-none focus:border-brand-accent/50 focus:ring-1 focus:ring-brand-accent/30 transition-colors" aria-label="Tipo de Vidrio Requerido">
                       <option value="">Seleccione el tipo</option>
                       <option value="tempered">Vidrio templado</option>
-                      <option value="insulated">Vidrio Aislante</option>
+                      <option value="insulated">Vidrio insulado</option>
                       <option value="laminated">Vidrio laminado</option>
                       <option value="enameled">Vidrio esmaltado</option>
                       <option value="low-e">Vidrio de baja emisividad (Low-E)</option>
