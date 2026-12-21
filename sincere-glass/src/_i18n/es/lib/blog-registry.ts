@@ -302,8 +302,8 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'how-is-insulated-glass-made',
-  title: "¿Cómo se fabrica el vidrio insulado? El sistema sellado de 25 años que reduce la pérdida de calor en un 70%",
-  excerpt: "Un DVH (Vidrio Insulado) no es solo dos hojas con una cámara. Cinco componentes, 8 estaciones de ensamblaje, química de doble sello, mecánica del relleno de argón y los ensayos de control de calidad que distinguen una unidad de 30 años de una falla a los 10. Recorrido por la fábrica en Wuhan.",
+  title: "Cómo se Fabrica el Vidrio Insulado (DVH): Proceso 25 Años",
+  excerpt: "Proceso real en fábrica de Wuhan para fabricar vidrio insulado (DVH): 5 componentes, relleno de argón 90%, doble sello PIB+silicona y control de punto de rocío.",
   targetKeyword: 'how is insulated glass made',
   secondaryKeywords: ['insulated glass manufacturing', 'IGU production process', 'how insulated glass is made', 'double glazing production', 'insulated glass assembly'],
   searchKeywords: ['how is insulated glass made', 'insulated glass manufacturing', 'IGU production', 'double glazing production', 'IGU assembly', 'insulated glass unit production', 'how to make IGU', 'argon fill IGU', 'warm edge spacer', 'IGU dual seal', 'IGU', 'DGU', 'spacer bar', 'desiccant', 'PIB', 'silicone secondary seal', '中空玻璃生产', '中空玻璃工艺', '中空玻璃组装', '氩气填充'],
@@ -984,8 +984,8 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'insulated-glass-complete-guide',
-  title: "Guía de Vidrio Insulado (DVH): FS, Especificaciones y 25 Años de Vida Útil",
-  excerpt: "Guía completa de especificaciones de vidrio insulado (DVH) de nuestra fábrica de Wuhan: configuraciones doble vs. triple, control solar con FS bajo, relleno de argón, límites de 3.3x15m y control de calidad 3C.",
+  title: "Vidrio Insulado y Doble Acristalamiento (DVH): Guía Técnica",
+  excerpt: "Guía de fábrica sobre vidrio insulado (DVH/IGU): control solar (SHGC), argón 90%, doble sello, formatos hasta 3.3x15m y calidad 3C desde Wuhan, China.",
   targetKeyword: 'insulated glass complete guide',
   secondaryKeywords: ["insulated glazing", 'insulated glass unit guide', 'igu specification', 'double glazing complete guide', 'insulated glass performance'],
   searchKeywords: ['insulated glass', 'insulated glass unit', 'IGU', 'double glazed unit', 'DGU', 'insulated glazing guide', 'igu specification guide', 'double pane glass guide', 'triple pane igu', 'argon filled igu', 'low-e igu', 'igu u-value', 'igu shgc', 'warm edge spacer', 'dual seal igu', 'IGU', 'DGU', 'U-value', 'SHGC', 'STC', '中空玻璃', '中空玻璃规格', '中空玻璃完整指南'],

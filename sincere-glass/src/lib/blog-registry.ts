@@ -2161,6 +2161,49 @@ export const blogArticles: BlogArticle[] = [
     ],
     readingTime: 14,
   },
+  {
+    slug: "tempered-low-e-glass",
+    title: "Tempered Low-E Glass: Forced-Convection Processing, HST & Spec Guide",
+    excerpt: "How temperable soft-coat and hard-coat Low-E glass are processed in forced-convection furnaces. Learn Delta-E color control, 10-15mm edge deletion, thermal breakage prevention, and 2026 FOB Wuhan pricing.",
+    targetKeyword: "tempered low e glass",
+    secondaryKeywords: [
+      "low-e tempered glass",
+      "low-e glass tempering",
+      "can low-e glass be tempered",
+      "temperable low-e glass",
+      "forced convection tempering low-e"
+    ],
+    searchKeywords: [
+      "tempered low e glass",
+      "low-e tempered glass",
+      "low-e glass tempering",
+      "temperable low-e",
+      "forced convection furnace",
+      "heat soak test low-e",
+      "edge deletion",
+      "Delta-E",
+      "ASTM C1048",
+      "EN 14179",
+      "\u94a2\u5316Low-E\u73bb\u7483",
+      "\u53ef\u94a2\u5316\u4f4e\u8f90\u5c04\u73bb\u7483"
+    ],
+    publishDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    category: "Product Knowledge" as const,
+    tags: ["low-e glass", "tempered glass", "convection furnace", "heat soak test", "thermal stress", "IGU"],
+    heroImage: "/images/blog/tempered-low-e-glass-hero.webp",
+    heroImageAlt: "Large Low-E coated architectural glass sheet emerging on ceramic rollers from a horizontal forced-convection glass tempering furnace",
+    heroImagePrompt: "Wide-angle industrial documentary photograph inside a modern architectural glass factory showing a large flat sheet of Low-E coated architectural glass with a subtle cool silver-blue metallic sheen emerging on white ceramic rollers from a horizontal forced-convection glass tempering furnace, warm amber furnace glow inside the dark steel heating chamber contrasting with cool blue-slate overhead factory lighting, 16:9, no text, no logos, no watermarks.",
+    author: DEFAULT_AUTHOR,
+    reviewedBy: { name: "Albar", title: "Technical Lead" },
+    articleType: "technical" as const,
+    cluster: "product" as const,
+    relatedProductSlugs: ["low-e-glass", "tempered-glass", "insulated-glass"],
+    readingTime: 12,
+    changelog: [
+      { date: "2026-12-21", note: "Initial publication with Temperable Low-E Spec Calculator, Forced-Convection SVG diagram, and 5-Stage QC Matrix." },
+    ],
+  },
 ];
 
 // ---- Utility functions ----

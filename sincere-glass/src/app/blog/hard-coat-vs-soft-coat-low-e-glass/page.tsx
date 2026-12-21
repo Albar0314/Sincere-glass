@@ -638,6 +638,9 @@ export default function HardCoatVsSoftCoatLowEPage() {
 
         {/* SECTION 7: FAQ */}
         <h2 id="faq">Low-E Coating Selection, Edge Deletion &amp; Export FAQ</h2>
+        <div className="my-6 rounded-xl border border-[#3A4250]/40 bg-[#1B212C]/70 p-4 text-sm text-[#CBD5E1]">
+          Need to temper soft-coat Low-E for a high-sun curtain wall? Read our engineering breakdown of <Link href="/blog/tempered-low-e-glass" className="text-[#DAA745] underline">tempered Low-E glass forced-convection processing, Delta-E color control, and HST rules</Link>.
+        </div>
         <FAQ items={faqItems} title="Buyer & Engineering FAQ: Hard-Coat vs. Soft-Coat Low-E" />
 
         <RelatedProductsCards slugs={["low-e-glass", "insulated-glass", "tempered-glass"]} />

@@ -375,6 +375,9 @@ export default function Page() {
             </Link>.
           </div>
 
+        <div className="my-6 rounded-xl border border-[#3A4250]/40 bg-[#1B212C]/70 p-4 text-sm text-[#CBD5E1]">
+          Combining solar-control Low-E coatings with safety glazing? Review our processing guide on <Link href="/blog/tempered-low-e-glass" className="text-[#DAA745] underline">tempered Low-E glass, edge deletion, and forced-convection furnace tolerances</Link>.
+        </div>
           <FAQ items={faqItems} />
         </section>
 

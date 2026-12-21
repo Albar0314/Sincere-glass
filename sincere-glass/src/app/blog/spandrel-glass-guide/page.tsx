@@ -232,6 +232,9 @@ export default function SpandrelGlassGuidePage() {
             for dot coverage %, VLT/SHGC shading math, surface #2 vs. #3 rules, and bird-safe 2x4 patterns.
           </p>
         </div>
+        <div className="my-6 rounded-xl border border-[#3A4250]/40 bg-[#1B212C]/70 p-4 text-sm text-[#CBD5E1]">
+          Specifying heat-treated Low-E in high-irradiance spandrel zones? See our factory guide to <Link href="/blog/tempered-low-e-glass" className="text-[#DAA745] underline">tempered Low-E glass thermal stress resistance and EN 14179 heat-soak testing</Link>.
+        </div>
         <FAQ items={faqItems} />
 
         <LeadMagnetCTA
