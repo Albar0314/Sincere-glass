@@ -251,6 +251,43 @@ export default function LowEGlassPage() {
         </section>
 
         {/* 6. Applications + Buyer-Intent FAQ */}
+        {/* SG-QC-VIDEOS-20261221-V1 */}
+        <section className="py-16 md:py-20 bg-[#12161F] border-t border-white/10">
+          <div className="max-w-5xl mx-auto px-6 md:px-12">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-5">
+                <p className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold mb-2">Wuhan Factory QC Proof</p>
+                <h2 className="font-display text-2xl md:text-3xl font-bold text-[#F2F0ED] tracking-tight">
+                  Pre-Shipment Low-E IGU Edge &amp; Seal Inspection
+                </h2>
+                <p className="mt-3 text-sm text-[#8B95A5] leading-relaxed">
+                  Before export crating in Wuhan, China, our QC inspectors scan every soft-coat Low-E insulated unit under high-intensity light to verify clean 10-15 mm edge deletion, uniform dual-seal silicone continuity, and zero surface blemishes.
+                </p>
+                <ul className="mt-4 space-y-2 text-xs text-[#CBD5E1]">
+                  <li><strong className="text-[#DAA745]">1.</strong> White-glove flashlight scan along the full dual-seal perimeter</li>
+                  <li><strong className="text-[#DAA745]">2.</strong> Batch traceability tied to Tier-1 float MTC &amp; China 3C records</li>
+                  <li><strong className="text-[#DAA745]">3.</strong> Optional CNAS / SGS / Intertek / TUV witness inspection on request</li>
+                </ul>
+              </div>
+              <div className="lg:col-span-7">
+                <div className="rounded-xl overflow-hidden border border-[#3A4250]/60 shadow-lg">
+                  <YouTubeEmbed
+                    videoId="qV2tcI5b4EY"
+                    title="Pre-Shipment Tempered and Insulated Glass QC Check - Sincere Glass Wuhan"
+                    aspectRatio="16/9"
+                  />
+                  <VideoSchema
+                    videoId="qV2tcI5b4EY"
+                    name="Pre-Shipment Tempered & Insulated Glass QC Check - Sincere Glass Wuhan"
+                    description="Close-up factory quality control inspection at Sincere Glass in Wuhan, China: white-glove flashlight scan along the dual-seal edge of tempered Low-E insulated glass before export crating."
+                    uploadDate="2026-12-22"
+                    duration="PT14S"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
         <LowEApps />
         <LowEFAQ faqItems={faqItems} />
 

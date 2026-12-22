@@ -13,6 +13,8 @@ import LeadMagnetCTA from "@/components/blog/LeadMagnetCTA";
 import InlineQuoteCTA from "@/components/products/InlineQuoteCTA";
 import FAQ from "@/components/blog/blocks/FAQ";
 import TechNote from "@/components/blog/blocks/TechNote";
+import YouTubeEmbed from "@/components/YouTubeEmbed";
+import VideoSchema from "@/components/VideoSchema";
 import TemperableLowESpecCalculator from "@/components/blog/article-44/TemperableLowESpecCalculator";
 import ConvectionFurnaceHeatingSVG from "@/components/blog/article-44/ConvectionFurnaceHeatingSVG";
 import LowETemperingQCMatrix from "@/components/blog/article-44/LowETemperingQCMatrix";
@@ -284,6 +286,58 @@ export default function TemperedLowEGlassPage() {
         </p>
 
         <LowETemperingQCMatrix />
+        {/* SG-QC-VIDEOS-20261221-V1 */}
+        <div className="not-prose my-8 rounded-2xl border border-[#3A4250]/50 bg-[#1B212C] p-6">
+          <div className="mb-5">
+            <span className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">
+              Wuhan Inspection Floor Footage
+            </span>
+            <h3 className="mt-1 text-lg font-bold text-[#F2F0ED]">
+              Live Pre-Shipment QC: Dual-Seal Edge Scan &amp; Batch Sheet Audit
+            </h3>
+            <p className="mt-1 text-xs text-[#8B95A5]">
+              Filmed directly on our finished-goods inspection floor in Wuhan, China before export crating.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div>
+              <div className="overflow-hidden rounded-xl border border-[#3A4250]/60">
+                <YouTubeEmbed
+                  videoId="qV2tcI5b4EY"
+                  title="Pre-Shipment Tempered and Insulated Glass QC Check - Sincere Glass Wuhan"
+                  aspectRatio="16/9"
+                />
+                <VideoSchema
+                  videoId="qV2tcI5b4EY"
+                  name="Pre-Shipment Tempered & Insulated Glass QC Check - Sincere Glass Wuhan"
+                  description="White-glove flashlight inspection of dual-seal silicone edges and coated glass surfaces on tempered insulated glass units at Sincere Glass Wuhan."
+                  uploadDate="2026-12-22"
+                  duration="PT14S"
+                />
+              </div>
+              <p className="mt-2.5 text-xs font-semibold text-[#F2F0ED]">1. Flashlight Dual-Seal &amp; Edge Inspection</p>
+              <p className="mt-1 text-xs text-[#8B95A5]">White-glove light scan checking 10-15 mm edge deletion sightlines, secondary silicone continuity, and surface clarity.</p>
+            </div>
+            <div>
+              <div className="overflow-hidden rounded-xl border border-[#3A4250]/60">
+                <YouTubeEmbed
+                  videoId="W48ZuA9k2C8"
+                  title="Architectural Glass Surface and Edge Quality Inspection - Sincere Glass Wuhan"
+                  aspectRatio="16/9"
+                />
+                <VideoSchema
+                  videoId="W48ZuA9k2C8"
+                  name="Architectural Glass Surface & Edge Quality Inspection - Sincere Glass Wuhan"
+                  description="Batch QC sheet audit and panel-by-panel surface and edge verification on A-frame steel racks at Sincere Glass Wuhan before export packing."
+                  uploadDate="2026-12-22"
+                  duration="PT14S"
+                />
+              </div>
+              <p className="mt-2.5 text-xs font-semibold text-[#F2F0ED]">2. Batch QC Sheet &amp; A-Frame Panel Audit</p>
+              <p className="mt-1 text-xs text-[#8B95A5]">Piece-by-piece dimensional, labeling, and batch traceability verification against float MTC and order schedules.</p>
+            </div>
+          </div>
+        </div>
 
         <div className="my-8 overflow-x-auto rounded-xl border border-[#3A4250]/50 bg-[#1B212C]">
           <table className="w-full min-w-[640px] text-left text-sm" aria-label="2026 FOB Wuhan Tempered Low-E Pricing and Lead Time Reference">
