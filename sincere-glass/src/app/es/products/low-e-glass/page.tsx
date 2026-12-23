@@ -194,6 +194,33 @@ export default function LowEGlassPage() {
         </section>
 
         {/* 6. Applications + Buyer-Intent FAQ */}
+        {/* SG-QC-VIDEOS-20261221-V1 */}
+        <section className="py-16 md:py-20 bg-[#12161F] border-t border-white/10">
+          <div className="max-w-5xl mx-auto px-6 md:px-12">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-5">
+                <p className="text-xs uppercase tracking-wider text-[#DAA745] font-semibold mb-2">Prueba de control de calidad de la fábrica de Wuhan</p>
+                <h2 className="font-display text-2xl md:text-3xl font-bold text-[#F2F0ED] tracking-tight">
+                  Inspección previa al envío de bordes y sellos de DVH (Vidrio Insulado) de baja emisividad (Low-E)
+                </h2>
+                <p className="mt-3 text-sm text-[#8B95A5] leading-relaxed">
+                  Antes del embalaje para exportación en Wuhan, China, nuestros inspectores de control de calidad examinan cada unidad de vidrio insulado (DVH) de baja emisividad (Low-E) con capa blanda bajo luz de alta intensidad, para verificar que el borde sin recubrimiento sea limpio y de 10-15 mm, que la continuidad de la silicona del doble sello sea uniforme y que no haya imperfecciones superficiales.
+                </p>
+                <ul className="mt-4 space-y-2 text-xs text-[#CBD5E1]">
+                  <li><strong className="text-[#DAA745]">1.</strong> Inspección con linterna y guantes blancos a lo largo de todo el perímetro del doble sello</li>
+                  <li><strong className="text-[#DAA745]">2.</strong> Trazabilidad por lote vinculada al certificado de ensayo de fábrica (MTC) del vidrio flotado Tier-1 y a los registros de la certificación 3C de China</li>
+                  <li><strong className="text-[#DAA745]">3.</strong> Inspección presencial opcional por CNAS / SGS / Intertek / TUV a solicitud</li>
+                </ul>
+              </div>
+              <div className="lg:col-span-7">
+                <div className="rounded-xl overflow-hidden border border-[#3A4250]/60 shadow-lg">
+                  <YouTubeEmbed videoId="qV2tcI5b4EY" title="Control de Calidad Previo al Envío de Vidrio Templado e Insulado - Sincere Glass Wuhan" aspectRatio="16/9" />
+                  <VideoSchema videoId="qV2tcI5b4EY" name="Pre-Shipment Tempered & Insulated Glass QC Check - Sincere Glass Wuhan" description="Inspección de control de calidad en primer plano en la fábrica de Sincere Glass en Wuhan, China: inspección con linterna y guantes blancos a lo largo del borde del doble sello de vidrio insulado templado de baja emisividad (Low-E) antes del embalaje para exportación." uploadDate="2026-12-22" duration="PT14S" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
         <LowEApps />
         <LowEFAQ faqItems={faqItems} />
 

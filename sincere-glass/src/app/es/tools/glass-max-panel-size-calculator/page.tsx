@@ -67,7 +67,7 @@ export default function Page() {
             Calculadora de tamaño máximo de panel de vidrio templado de 12 mm
           </h1>
           <p className="text-sm md:text-base text-[#8B95A5] max-w-2xl leading-relaxed">
-            Encuentre las dimensiones máximas producibles para vidrio templado de 12 mm según la condición de apoyo y la clase de carga de viento. Los resultados se validan frente a nuestra envolvente de producción jumbo de 3.000 x 15.000 mm.
+            Encuentre las dimensiones máximas fabricables de vidrio templado de 12mm según la condición de apoyo y la clase de carga de viento. Los resultados se validan frente a nuestro rango de producción de vidrio jumbo de 3,000 x 15,000 mm (consulte nuestra página específica <Link href="/products/jumbo-glass" className="text-brand-accent underline hover:opacity-80">Vidrio jumbo de hasta 3.3 m x 15 m</Link> del producto para el embalaje Open-Top y los precios FOB).
           </p>
         </div>
       </section>

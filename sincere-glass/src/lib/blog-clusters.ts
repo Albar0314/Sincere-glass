@@ -32,6 +32,18 @@ export const TOPIC_CLUSTERS: Record<string, string[]> = {
     "insulated-glass-vs-laminated-glass",           // existing, patched into cluster
     "how-is-insulated-glass-made",                  // existing #6, patched into cluster
   ],
+
+  // ---- Laminated Glass cluster (Pillar = article #45, SG-ART45-LAMINATED-PILLAR-V1) ----
+  "laminated-glass-complete-guide": [
+    "how-is-laminated-glass-made",
+    "laminated-glass-thickness",
+    "sgp-vs-pvb-interlayer-cost",
+    "acoustic-laminated-glass-guide",
+    "laminated-glass-cost",
+    "curved-laminated-glass-guide",
+    "tempered-glass-vs-laminated-glass",
+    "insulated-glass-vs-laminated-glass",
+  ],
 };
 
 /** Returns the published spoke articles for a pillar, in map order. */

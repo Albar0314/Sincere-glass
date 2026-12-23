@@ -336,6 +336,9 @@ export default function Page() {
             </Link>.
           </div>
 
+        <div className="my-6 rounded-xl border border-[#3A4250]/40 bg-[#1B212C]/70 p-4 text-sm text-[#CBD5E1]">
+          ¿Combina recubrimientos Low-E de control solar con acristalamiento de seguridad? Consulte nuestra guía de procesamiento sobre <Link href="/blog/tempered-low-e-glass" className="text-[#DAA745] underline">vidrio templado de baja emisividad (Low-E), eliminación de recubrimiento en bordes y tolerancias de hornos de convección forzada</Link>.
+        </div>
           <FAQ items={faqItems} />
         </section>
 

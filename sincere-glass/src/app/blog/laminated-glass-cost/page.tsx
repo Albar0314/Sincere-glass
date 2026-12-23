@@ -542,6 +542,17 @@ export default function Page() {
           </p>
         </div>
 
+        {/* SG-ART45-LAMINATED-PILLAR-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Laminated Glass Topic Pillar</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            Comparing technical performance, SGP vs. PVB edge durability, and building codes alongside budget? Read our{" "}
+            <Link href="/blog/laminated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Complete Guide to Architectural Laminated Glass
+            </Link>{" "}
+            for interactive interlayer sizing, climate rules, and export compliance.
+          </p>
+        </div>
         <FAQ items={faqItems} title="Frequently Asked Questions About Laminated Glass Cost" />
 
         <RelatedProductsCards slugs={["laminated-glass", "insulated-glass", "tempered-glass"]} />

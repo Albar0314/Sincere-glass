@@ -302,8 +302,8 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'how-is-insulated-glass-made',
-  title: "Cómo se Fabrica el Vidrio Insulado (DVH): Proceso 25 Años",
-  excerpt: "Proceso real en fábrica de Wuhan para fabricar vidrio insulado (DVH): 5 componentes, relleno de argón 90%, doble sello PIB+silicona y control de punto de rocío.",
+  title: "¿Cómo se fabrica el vidrio insulado? El sistema sellado de 25 años que reduce la pérdida de calor en un 70%",
+  excerpt: "Un DVH (Vidrio Insulado) no es solo dos hojas con una cámara. Cinco componentes, 8 estaciones de ensamblaje, química de doble sello, mecánica del relleno de argón y los ensayos de control de calidad que distinguen una unidad de 30 años de una falla a los 10. Recorrido por la fábrica en Wuhan.",
   targetKeyword: 'how is insulated glass made',
   secondaryKeywords: ['insulated glass manufacturing', 'IGU production process', 'how insulated glass is made', 'double glazing production', 'insulated glass assembly'],
   searchKeywords: ['how is insulated glass made', 'insulated glass manufacturing', 'IGU production', 'double glazing production', 'IGU assembly', 'insulated glass unit production', 'how to make IGU', 'argon fill IGU', 'warm edge spacer', 'IGU dual seal', 'IGU', 'DGU', 'spacer bar', 'desiccant', 'PIB', 'silicone secondary seal', '中空玻璃生产', '中空玻璃工艺', '中空玻璃组装', '氩气填充'],
@@ -984,8 +984,8 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'insulated-glass-complete-guide',
-  title: "Vidrio Insulado y Doble Acristalamiento (DVH): Guía Técnica",
-  excerpt: "Guía de fábrica sobre vidrio insulado (DVH/IGU): control solar (SHGC), argón 90%, doble sello, formatos hasta 3.3x15m y calidad 3C desde Wuhan, China.",
+  title: "Guía de Vidrio Insulado (DVH): FS, Especificaciones y 25 Años de Vida Útil",
+  excerpt: "Guía completa de especificaciones de vidrio insulado (DVH) de nuestra fábrica de Wuhan: configuraciones doble vs. triple, control solar con FS bajo, relleno de argón, límites de 3.3x15m y control de calidad 3C.",
   targetKeyword: 'insulated glass complete guide',
   secondaryKeywords: ["insulated glazing", 'insulated glass unit guide', 'igu specification', 'double glazing complete guide', 'insulated glass performance'],
   searchKeywords: ['insulated glass', 'insulated glass unit', 'IGU', 'double glazed unit', 'DGU', 'insulated glazing guide', 'igu specification guide', 'double pane glass guide', 'triple pane igu', 'argon filled igu', 'low-e igu', 'igu u-value', 'igu shgc', 'warm edge spacer', 'dual seal igu', 'IGU', 'DGU', 'U-value', 'SHGC', 'STC', '中空玻璃', '中空玻璃规格', '中空玻璃完整指南'],
@@ -1503,6 +1503,33 @@ export const blogArticles: BlogArticle[] = [
     note: "Publicación inicial con precios FOB Wuhan del Q4 2026, selector de Low-E según clima, y auditoría de fallas por eliminación de borde."
   }],
   readingTime: 14
+}, {
+  slug: "tempered-low-e-glass",
+  title: "Vidrio templado de baja emisividad (Low-E): procesamiento por convección forzada, HST (ensayo Heat Soak) y guía de especificaciones",
+  excerpt: "Cómo se procesa el vidrio de baja emisividad (Low-E) templable con capa blanda y capa dura en hornos de convección forzada. Conozca el control de color Delta-E, el borde sin recubrimiento de 10-15mm, la prevención de roturas térmicas y los precios FOB Wuhan 2026.",
+  targetKeyword: "tempered low e glass",
+  secondaryKeywords: ["low-e tempered glass", "low-e glass tempering", "can low-e glass be tempered", "temperable low-e glass", "forced convection tempering low-e"],
+  searchKeywords: ["tempered low e glass", "low-e tempered glass", "low-e glass tempering", "temperable low-e", "forced convection furnace", "heat soak test low-e", "edge deletion", "Delta-E", "ASTM C1048", "EN 14179", "\u94a2\u5316Low-E\u73bb\u7483", "\u53ef\u94a2\u5316\u4f4e\u8f90\u5c04\u73bb\u7483"],
+  publishDate: "2026-12-21",
+  updatedDate: "2026-12-21",
+  category: "Product Knowledge" as const,
+  tags: ["vidrio de baja emisividad (Low-E)", "vidrio templado", "horno de convección", "ensayo de choque térmico", "tensión térmica", "IGU"],
+  heroImage: "/images/blog/tempered-low-e-glass-hero.webp",
+  heroImageAlt: "Lámina grande de vidrio arquitectónico con recubrimiento Low-E saliendo sobre rodillos cerámicos de un horno de templado horizontal de convección forzada",
+  heroImagePrompt: "Wide-angle industrial documentary photograph inside a modern architectural glass factory showing a large flat sheet of Low-E coated architectural glass with a subtle cool silver-blue metallic sheen emerging on white ceramic rollers from a horizontal forced-convection glass tempering furnace, warm amber furnace glow inside the dark steel heating chamber contrasting with cool blue-slate overhead factory lighting, 16:9, no text, no logos, no watermarks.",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  articleType: "technical" as const,
+  cluster: "product" as const,
+  relatedProductSlugs: ["low-e-glass", "tempered-glass", "insulated-glass"],
+  readingTime: 12,
+  changelog: [{
+    date: "2026-12-21",
+    note: "Publicación inicial con Calculadora de Especificaciones de Low-E Templable, diagrama SVG de convección forzada y Matriz de Control de Calidad en 5 Etapas."
+  }]
 }];
 
 // ---- Utility functions ----

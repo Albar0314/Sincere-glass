@@ -225,6 +225,9 @@ export default function SpandrelGlassGuidePage() {
             para conocer el porcentaje de cobertura de puntos, el cálculo de sombreado VLT (Transmitancia de Luz Visible)/FS (Factor Solar), las reglas de superficie n.º 2 vs. n.º 3 y los patrones 2x4 seguros para aves.
           </p>
         </div>
+        <div className="my-6 rounded-xl border border-[#3A4250]/40 bg-[#1B212C]/70 p-4 text-sm text-[#CBD5E1]">
+          ¿Especifica vidrio de baja emisividad (Low-E) tratado térmicamente en zonas de vidrio spandrel de alta irradiancia? Consulte la guía de nuestra fábrica sobre <Link href="/blog/tempered-low-e-glass" className="text-[#DAA745] underline">la resistencia a tensiones térmicas del vidrio templado de baja emisividad (Low-E) y el ensayo de choque térmico (Heat Soak) según EN 14179</Link>.
+        </div>
         <FAQ items={faqItems} />
 
         <LeadMagnetCTA variant="footer" articleSlug={SLUG} title="Descarga: Comparativa Global de Normativas de Vidrio Arquitectónico en Edificación" description="PDF de 11 páginas que compara los requisitos de IBC (Código Internacional de Construcción)/ASTM (EE. UU.), EN (UE), GB (China) y AS (Australia) para vidrio templado, laminado, insulado y de baja emisividad (Low-E), incluidas las cláusulas de fractura térmica relevantes para spandrel." />

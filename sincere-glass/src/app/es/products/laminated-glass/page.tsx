@@ -229,7 +229,7 @@ export default function LaminatedGlassPage() {
                   Calculadora de tamaño máximo de panel
                 </h3>
                 <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">
-                  Verifique el tamaño del panel de vidrio laminado según nuestro autoclave de 3.3m x 15m.
+                  Verifique el tamaño del panel de vidrio laminado frente a nuestro autoclave de 3.3m x 15m. ¿Necesita paneles sobredimensionados de más de 2.4m x 3.6m? Consulte nuestra página dedicada de <Link href="/products/jumbo-glass" className="text-brand-accent underline hover:opacity-80">Vidrio jumbo (3.3 m x 15 m)</Link> .
                 </p>
               </Link>
               <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter/60 p-5 hover:border-brand-accent/60 hover:bg-white transition-all">

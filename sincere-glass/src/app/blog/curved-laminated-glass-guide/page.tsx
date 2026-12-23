@@ -557,6 +557,17 @@ export default function CurvedLaminatedGlassGuidePage() {
           </p>
         </div>
 
+        {/* SG-ART45-LAMINATED-PILLAR-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Laminated Glass Topic Pillar</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            Coordinating curved feature glass with flat laminated facades and skylights? Check our{" "}
+            <Link href="/blog/laminated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Architectural Laminated Glass Pillar Guide
+            </Link>{" "}
+            for interactive interlayer sizing, climate rules, and export compliance.
+          </p>
+        </div>
         <FAQ items={faqItems} title="Curved Laminated Glass Technical & Sourcing FAQ" />
 
         <div className="mt-10">

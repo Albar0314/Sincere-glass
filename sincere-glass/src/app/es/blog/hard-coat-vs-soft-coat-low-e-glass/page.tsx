@@ -491,6 +491,9 @@ export default function HardCoatVsSoftCoatLowEPage() {
 
         {/* SECTION 7: FAQ */}
         <h2 id="faq">Selección de recubrimiento Low-E, eliminación de bordes y preguntas frecuentes sobre exportación</h2>
+        <div className="my-6 rounded-xl border border-[#3A4250]/40 bg-[#1B212C]/70 p-4 text-sm text-[#CBD5E1]">
+          ¿Necesita templar vidrio de baja emisividad (Low-E) con capa blanda para un muro cortina de alta radiación solar? Lea nuestro análisis técnico sobre <Link href="/blog/tempered-low-e-glass" className="text-[#DAA745] underline">el procesamiento por convección forzada del vidrio templado de baja emisividad (Low-E), el control de color Delta-E y las reglas del HST (ensayo Heat Soak)</Link>.
+        </div>
         <FAQ items={faqItems} title="Preguntas frecuentes de compradores e ingeniería: vidrio de baja emisividad (Low-E) de capa dura frente a capa blanda" />
 
         <RelatedProductsCards slugs={["low-e-glass", "insulated-glass", "tempered-glass"]} />

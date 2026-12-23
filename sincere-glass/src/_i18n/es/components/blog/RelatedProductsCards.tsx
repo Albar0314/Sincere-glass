@@ -38,6 +38,11 @@ const PRODUCT_MAP: Record<string, {
     title: "Vidrio Extraclaro",
     tagline: "Vidrio extraclaro flotado (<0,01 % Fe₂O₃) hasta 3,3 m × 15 m",
     image: "/images/products/low-iron.jpg"
+  },
+  "jumbo-glass": {
+    title: "Vidrio jumbo (hasta 3,3 m x 15 m)",
+    tagline: "Paneles de vidrio templado, laminado con SGP (SentryGlas Plus) y Low-E de gran formato en caballetes de acero en A.",
+    image: "/images/products/jumbo.jpg"
   }
 };
 interface Props {

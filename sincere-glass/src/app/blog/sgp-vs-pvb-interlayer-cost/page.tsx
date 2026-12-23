@@ -501,6 +501,17 @@ export default function Page() {
         </div>
 
 
+        {/* SG-ART45-LAMINATED-PILLAR-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Laminated Glass Topic Pillar</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            Need the full engineering picture across interlayers, acoustic ratings, and 3.3 m x 15 m autoclave limits? See our{" "}
+            <Link href="/blog/laminated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Complete Architectural Laminated Glass Guide
+            </Link>{" "}
+            for interactive interlayer sizing, climate rules, and export compliance.
+          </p>
+        </div>
         <FAQ items={faqItems} />
 
         <RelatedProductsCards
