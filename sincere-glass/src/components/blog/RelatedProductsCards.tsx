@@ -1,3 +1,4 @@
+// SG-ART45-GROK-POLISH-V1
 /**
  * Hard-coded product map keeps this component decoupled from products.ts shape.
  * Edit this map if product slugs or taglines change.
@@ -72,7 +73,7 @@ export default function RelatedProductsCards({
             <div className="aspect-[16/10] overflow-hidden bg-[#3A4250]/40">
               <img
                 src={p.image}
-                alt={p.title}
+                alt={`${p.title} architectural glass manufactured by Sincere Glass Wuhan - ${p.tagline}`}
                 width={400}
                 height={250}
                 loading="lazy"

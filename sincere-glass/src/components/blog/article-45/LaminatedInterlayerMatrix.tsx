@@ -90,8 +90,9 @@ export default function LaminatedInterlayerMatrix() {
           className="w-full min-w-[660px] text-left text-xs border-collapse"
           aria-label="Architectural laminated glass interlayer comparison matrix"
         >
-          <caption className="sr-only">
-            Comparison of Standard PVB, Acoustic PVB, SGP Ionoplast, and EVA interlayers for architectural laminated glass
+          <caption className="caption-bottom text-left text-[11px] text-[#8B95A5] pt-3">
+            {/* SG-ART45-GROK-POLISH-V1 */}
+            Architectural laminated glass interlayer comparison (Standard PVB, Acoustic PVB, SGP Ionoplast, EVA). Source: Sincere Glass Wuhan factory data (2026). Data verified: 2026-12-22.
           </caption>
           <thead>
             <tr className="border-b border-white/15 text-[#DAA745] uppercase tracking-wider text-[11px]">
