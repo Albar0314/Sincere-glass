@@ -116,5 +116,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.3,
   });
 
+  // SG-JUMBO-GLASS-V1: EN-only until /es/products/jumbo-glass is generated via translate-all.mjs es
+  entries.push({ url: SITE + "/products/jumbo-glass", lastModified: now, changeFrequency: "monthly", priority: 0.85 });
   return entries;
 }

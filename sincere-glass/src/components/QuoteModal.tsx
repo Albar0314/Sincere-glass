@@ -20,6 +20,8 @@ export default function QuoteModal() {
     "low-e": "Low-E Glass",
     "low-iron": "Low Iron Glass",
     "curved-tempered": "Curved Tempered Glass",
+  "jumbo": "Jumbo Glass",
+  "jumbo-glass": "Jumbo Glass",
   };
   const normalizedProduct = PRODUCT_ALIAS[(preselectedProduct || "").toLowerCase()] || preselectedProduct || "";
   const [status, setStatus] = useState<FormStatus>("idle");
@@ -202,6 +204,7 @@ export default function QuoteModal() {
                   <option value="Low-E Glass">{t("product.lowE.name")}</option>
                   <option value="Low Iron Glass">{t("product.lowIron.name")}</option>
                   <option value="Curved Tempered Glass">{t("product.curvedTempered.name")}</option>
+                  <option value="Jumbo Glass">Jumbo Glass (Up to 3.3m x 15m)</option>
                   <option value="Other">{t("quote.form.productOther")}</option>
                 </select>
               </div>

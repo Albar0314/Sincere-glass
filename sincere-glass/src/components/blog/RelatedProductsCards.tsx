@@ -35,6 +35,11 @@ const PRODUCT_MAP: Record<string, { title: string; tagline: string; image: strin
     tagline: "Ultra-clear float (<0.01% Fe2O3) up to 3.3m x 15m",
     image: "/images/products/low-iron.jpg",
   },
+  "jumbo-glass": {
+    title: "Jumbo Glass (Up to 3.3m x 15m)",
+    tagline: "Oversized tempered, SGP laminated & Low-E panels in steel A-frames.",
+    image: "/images/products/jumbo.jpg",
+  },
 };
 
 interface Props {

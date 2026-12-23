@@ -61,7 +61,7 @@ export default function Page() {
             Glass max panel size calculator (12mm tempered)
           </h1>
           <p className="text-sm md:text-base text-[#8B95A5] max-w-2xl leading-relaxed">
-            Find the max producible dimensions for 12mm tempered glass by support condition and wind-load class. Results are validated against our 3,000 x 15,000 mm jumbo production envelope.
+            Find the max producible dimensions for 12mm tempered glass by support condition and wind-load class. Results are validated against our 3,000 x 15,000 mm jumbo production envelope (see our dedicated <Link href="/products/jumbo-glass" className="text-brand-accent underline hover:opacity-80">Jumbo Glass up to 3.3 m x 15 m</Link> product page for Open-Top crating &amp; FOB pricing).
           </p>
         </div>
       </section>

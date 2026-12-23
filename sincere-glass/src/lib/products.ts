@@ -298,6 +298,46 @@ export const products: Product[] = [
       "低铁玻璃"
     ]
   },
+  {
+    slug: "jumbo-glass",
+    name: "Jumbo Glass",
+    tagline: "Oversized tempered, SGP laminated & Low-E panels up to 3.3 m x 15 m",
+    description: [
+      "Factory-direct oversized architectural glass up to 3,300 x 15,000 mm manufactured in-house at our Wuhan and Honghu plants.",
+      "Engineered for commercial lobbies, airports, and flagship curtain walls with EN 14179 Heat Soak Testing and Open-Top welded steel A-frame export crating."
+    ],
+    image: "/images/products/jumbo.jpg",
+    specs: [
+      { label: "Max Panel Size", value: "3,300 x 15,000 mm" },
+      { label: "Thickness Range", value: "8-19 mm monolithic; 13.52-60+ mm laminated" },
+      { label: "Interlayer", value: "PVB, Acoustic PVB, SGP Structural" },
+      { label: "Export Crating", value: "40'HQ or 40' Open-Top welded steel A-frames" }
+    ],
+    features: [
+      { title: "3.3 m x 15 m In-House Envelope", desc: "Forced-convection tempering furnaces and jumbo autoclave eliminate extra facade mullions." },
+      { title: "EN 14179 Heat Soak Tested", desc: "Minimizes spontaneous NiS breakage risk on high-cost oversized lobby and facade panels." },
+      { title: "Heavy Steel A-Frame Crating", desc: "Floor-mapped export racks built for Open-Top and Flat-Rack ocean transit." },
+      { title: "Transparent Export Compliance", desc: "China 3C, Tier-1 float MTC, optional SGS/Intertek/TUV witness inspection, SABER & FORM E." }
+    ],
+    applications: [
+      "Double-height commercial mall storefronts and lobbies",
+      "Airport concourses and transit hubs",
+      "Structural glass fins and spider-fitted curtain walls",
+      "Oversized solar Low-E IGUs for GCC & Southeast Asia towers"
+    ],
+    standard: "GB 15763 / ASTM C1048 / EN 12150 / EN 14179 - Oversized Safety Glass",
+    searchKeywords: [
+      "jumbo glass",
+      "oversized glass",
+      "jumbo tempered glass",
+      "jumbo laminated glass",
+      "3.3m x 15m glass",
+      "structural glass fin",
+      "super jumbo glass china",
+      "\u8d85\u5927\u677f\u73bb\u7483",
+      "\u8d85\u5927\u73bb\u7483"
+    ]
+  },
 ];
 
 export function getProduct(slug: string) {

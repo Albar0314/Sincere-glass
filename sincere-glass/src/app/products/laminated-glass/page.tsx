@@ -285,7 +285,7 @@ export default function LaminatedGlassPage() {
                   Max Panel Size Calculator
                 </h3>
                 <p className="mt-1.5 text-xs text-brand-muted leading-relaxed">
-                  Verify laminated panel size against our 3.3m x 15m autoclave.
+                  Verify laminated panel size against our 3.3m x 15m autoclave. Need oversized panels over 2.4m x 3.6m? See our dedicated <Link href="/products/jumbo-glass" className="text-brand-accent underline hover:opacity-80">Jumbo Glass (3.3 m x 15 m)</Link> page.
                 </p>
               </Link>
               <Link
