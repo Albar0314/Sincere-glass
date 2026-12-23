@@ -59,7 +59,8 @@ export const CATEGORY_DESCRIPTIONS: Record<ToolCategory, string> = {
 export type ToolComponent =
   | "MaxPanelSize"
   | "TriplePaneROI"
-  | "ContainerLoad";
+  | "ContainerLoad"
+  | "GlassWeight";
 
 export const tools: Tool[] = [
   {
@@ -311,6 +312,58 @@ export const tools: Tool[] = [
       "how-to-import-glass-from-china",
     ],
     publishDate: "2026-11-18",
+    featured: true,
+  },
+  {
+    slug: "glass-weight-calculator",
+    title: "Glass Weight Calculator (Monolithic, Laminated & IGU) | Sincere Glass",
+    shortTitle: "Glass Weight Calculator",
+    description: "Calculate exact architectural glass weight in kg/m2, lb/ft2, single-panel rigging load, and export crate tonnage across monolithic, PVB/SGP laminated, and double/triple IGU builds.",
+    metaDescription: "Free architectural glass weight calculator for monolithic, PVB/SGP laminated, and double/triple IGU panels. Get kg/m2, lb/ft2, crane rigging tier, and 20ft/Open-Top container load estimates.",
+    targetKeyword: "glass weight calculator",
+    secondaryKeywords: ["laminated glass weight per m2", "insulated glass weight calculator", "glass panel weight chart", "tempered glass weight kg m2"],
+    searchKeywords: [
+      "glass weight calculator",
+      "glass weight per m2",
+      "laminated glass weight",
+      "IGU weight",
+      "panel weight",
+      "2.5 kg m2 mm",
+      "crate gross weight",
+      "jumbo glass weight",
+      "\u73bb\u7483\u91cd\u91cf\u8ba1\u7b97\u5668",
+      "\u5939\u80f6\u73bb\u7483\u91cd\u91cf",
+    ],
+    category: "specification",
+    component: "GlassWeight",
+    howToName: "How to calculate architectural glass panel and crate weight",
+    howToSteps: [
+      { name: "Choose glass construction", text: "Select monolithic, laminated (PVB or SGP), double/triple IGU, or laminated IGU." },
+      { name: "Enter thicknesses and panel size", text: "Pick lite thicknesses in mm, interlayer gauge, panel width, height, and panel count." },
+      { name: "Check rigging tier and container limit", text: "Review single-panel kg/lbs for crane planning, plus gross tonnage with export crates against 21t road limits and 40ft HQ vs Open-Top thresholds." },
+    ],
+    faq: [
+      {
+        q: "How much does architectural glass weigh per square meter?",
+        a: "Standard soda-lime float and tempered glass weighs 2.50 kg/m2 per millimeter of thickness (density 2,500 kg/m3, or ~0.512 lb/ft2 per mm). For example, 10 mm glass weighs 25.0 kg/m2 and 12 mm glass weighs 30.0 kg/m2.",
+      },
+      {
+        q: "Does low-iron or tempered glass weigh differently from standard clear annealed glass?",
+        a: "No. Tempering and low-iron chemistry do not change soda-lime glass density. Annealed, heat-strengthened, tempered, and low-iron glass all share the same 2.50 kg/m2/mm baseline.",
+      },
+      {
+        q: "How much extra weight do PVB and SGP interlayers add to laminated glass?",
+        a: "Standard PVB has a density of ~1,070 kg/m3 (~1.07 kg/m2 per mm), so a 1.52 mm PVB interlayer adds 1.63 kg/m2. SGP ionoplast (~950 kg/m3) adds ~1.44 kg/m2 at 1.52 mm. Ignoring interlayer and crate weight can underestimate a 3,000 m2 laminated order by over 10 metric tons.",
+      },
+      {
+        q: "When do oversized glass panels require a vacuum crane and Open-Top container?",
+        a: "Panels over 100 kg generally require a mechanical vacuum lifter or mini-crane on site. For ocean export, panels exceeding 2,400 mm in width or 3,660 mm in length exceed standard 40ft HQ door height and must ship on welded steel A-frames inside 40ft Open-Top or Flat-Rack containers.",
+      },
+    ],
+    relatedProductSlugs: ["jumbo-glass", "laminated-glass", "insulated-glass", "tempered-glass"],
+    relatedArticleSlugs: ["laminated-glass-complete-guide", "glass-shipping-container-loading-guide"],
+    publishDate: "2026-12-22",
+    updatedDate: "2026-12-22",
     featured: true,
   },
 ];
