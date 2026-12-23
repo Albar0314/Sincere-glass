@@ -415,6 +415,17 @@ export default function CurvedLaminatedGlassGuidePage() {
           </p>
         </div>
 
+        {/* SG-ART45-LAMINATED-PILLAR-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Pilar Temático de Vidrio Laminado</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            ¿Está coordinando vidrio curvado decorativo con fachadas laminadas planas y claraboyas? Consulte nuestra{" "}
+            <Link href="/blog/laminated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Guía Pilar de Vidrio Laminado Arquitectónico
+            </Link>{" "}
+            para dimensionamiento interactivo de láminas intermedias, normativas climáticas y cumplimiento de exportación.
+          </p>
+        </div>
         <FAQ items={faqItems} title="Preguntas frecuentes técnicas y de abastecimiento sobre vidrio laminado curvado" />
 
         <div className="mt-10">

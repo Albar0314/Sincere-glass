@@ -338,6 +338,17 @@ export default function Page() {
         </div>
 
 
+        {/* SG-ART45-LAMINATED-PILLAR-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Pilar Temático de Vidrio Laminado</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            ¿Necesita el panorama técnico completo sobre láminas intermedias, clasificaciones acústicas y los límites de autoclave de 3.3 m x 15 m? Consulte nuestra{" "}
+            <Link href="/blog/laminated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Guía Completa de Vidrio Laminado Arquitectónico
+            </Link>{" "}
+            para dimensionamiento interactivo de láminas intermedias, normativas climáticas y cumplimiento de exportación.
+          </p>
+        </div>
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={article.relatedProductSlugs || ['laminated-glass', 'tempered-glass', 'insulated-glass']} />

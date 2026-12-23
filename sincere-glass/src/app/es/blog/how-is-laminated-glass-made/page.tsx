@@ -291,6 +291,17 @@ export default function Page() {
           <strong>¿Listo para convertir las especificaciones de laminado en autoclave en un cuadro de acristalamiento del proyecto?</strong> Ingrese las dimensiones de sus paneles en nuestra <Link href="/blog/laminated-glass-thickness" className="font-semibold text-[#DAA745] underline">tabla de espesores de vidrio laminado y calculadora PVB (polivinil butiral) vs. EVA (etileno vinil acetato)</Link>.
         </div>
 
+        {/* SG-ART45-LAMINATED-PILLAR-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Pilar Temático de Vidrio Laminado</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            ¿Está planificando una presentación de proyecto completa más allá de la fabricación en autoclave? Comience con nuestra guía pilar{" "}
+            <Link href="/blog/laminated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Guía Completa de Especificación de Vidrio Laminado (PVB, SGP, Normas y Especificaciones 2026)
+            </Link>{" "}
+            para dimensionamiento interactivo de láminas intermedias, normativas climáticas y cumplimiento de exportación.
+          </p>
+        </div>
         <FAQ items={buyerFaqItems} />
 
         

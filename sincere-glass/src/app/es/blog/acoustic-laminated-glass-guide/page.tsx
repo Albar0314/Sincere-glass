@@ -388,6 +388,17 @@ export default function Page() {
         </div>
 
 
+        {/* SG-ART45-LAMINATED-PILLAR-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Pilar Temático de Vidrio Laminado</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            ¿Está especificando acristalamiento laminado en múltiples zonas más allá del control acústico? Consulte nuestra{" "}
+            <Link href="/blog/laminated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Guía Completa de Vidrio Laminado (Láminas Intermedias, Normas y Límites de Vidrio Jumbo)
+            </Link>{" "}
+            para dimensionamiento interactivo de láminas intermedias, normativas climáticas y cumplimiento de exportación.
+          </p>
+        </div>
         <FAQ items={faqItems} title="Preguntas frecuentes sobre vidrio laminado acústico" />
 
         <RelatedProductsCards slugs={["laminated-glass", "insulated-glass", "tempered-glass"]} />

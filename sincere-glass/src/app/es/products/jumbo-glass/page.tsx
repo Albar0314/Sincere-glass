@@ -181,6 +181,18 @@ export default function JumboGlassPage() {
                   Verifique los límites de deflexión y valide dimensiones sobredimensionadas frente a nuestro límite de 3.3 m x 15 m.
                 </p>
               </Link>
+                            {/* SG-TOOL-GLASS-WEIGHT-V1 */}
+              <Link href="/tools/glass-weight-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter p-5 hover:border-brand-accent transition-colors">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-brand-accent">
+                  Herramienta gratuita
+                </span>
+                <h3 className="font-display font-bold text-brand-dark mt-1 group-hover:text-brand-accent transition-colors">
+                  Calculadora de Peso de Vidrio y Aparejo
+                </h3>
+                <p className="text-xs text-brand-muted mt-1.5">
+                  Calcule el kg/lbs exacto por hoja individual, el nivel de aparejo de grúa y el tonelaje para contenedor Open-Top.
+                </p>
+              </Link>
               <Link href="/tools/glass-container-load-calculator" className="group rounded-xl border border-black/10 bg-brand-lighter p-5 hover:border-brand-accent transition-colors">
                 <span className="text-[11px] font-bold uppercase tracking-wider text-brand-accent">
                   Herramienta gratuita

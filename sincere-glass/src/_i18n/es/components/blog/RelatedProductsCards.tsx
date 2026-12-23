@@ -1,3 +1,4 @@
+// SG-ART45-GROK-POLISH-V1
 /**
  * Hard-coded product map keeps this component decoupled from products.ts shape.
  * Edit this map if product slugs or taglines change.
@@ -70,7 +71,7 @@ export default function RelatedProductsCards({
       <div className={`grid gap-4 ${products.length === 1 ? 'sm:grid-cols-1' : products.length === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3'}`}>
         {products.map(p => <a key={p.slug} href={`/products/${p.slug}`} className="group block rounded-xl overflow-hidden bg-[#3A4250]/20 border border-[#3A4250]/40 hover:border-[#DAA745]/60 transition-colors no-underline">
             <div className="aspect-[16/10] overflow-hidden bg-[#3A4250]/40">
-              <img src={p.image} alt={p.title} width={400} height={250} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <img src={p.image} alt={`${p.title} architectural glass manufactured by Sincere Glass Wuhan - ${p.tagline}`} width={400} height={250} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
             </div>
             <div className="p-4">
               <h3 className="text-base font-semibold text-[#F2F0ED] mb-1 m-0 group-hover:text-[#DAA745] transition-colors">

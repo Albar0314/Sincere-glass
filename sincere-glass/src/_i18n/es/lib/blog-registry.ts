@@ -302,8 +302,8 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'how-is-insulated-glass-made',
-  title: "¿Cómo se fabrica el vidrio insulado? El sistema sellado de 25 años que reduce la pérdida de calor en un 70%",
-  excerpt: "Un DVH (Vidrio Insulado) no es solo dos hojas con una cámara. Cinco componentes, 8 estaciones de ensamblaje, química de doble sello, mecánica del relleno de argón y los ensayos de control de calidad que distinguen una unidad de 30 años de una falla a los 10. Recorrido por la fábrica en Wuhan.",
+  title: "Cómo se Fabrica el Vidrio Insulado (DVH): Proceso 25 Años",
+  excerpt: "Proceso real en fábrica de Wuhan para fabricar vidrio insulado (DVH): 5 componentes, relleno de argón 90%, doble sello PIB+silicona y control de punto de rocío.",
   targetKeyword: 'how is insulated glass made',
   secondaryKeywords: ['insulated glass manufacturing', 'IGU production process', 'how insulated glass is made', 'double glazing production', 'insulated glass assembly'],
   searchKeywords: ['how is insulated glass made', 'insulated glass manufacturing', 'IGU production', 'double glazing production', 'IGU assembly', 'insulated glass unit production', 'how to make IGU', 'argon fill IGU', 'warm edge spacer', 'IGU dual seal', 'IGU', 'DGU', 'spacer bar', 'desiccant', 'PIB', 'silicone secondary seal', '中空玻璃生产', '中空玻璃工艺', '中空玻璃组装', '氩气填充'],
@@ -984,8 +984,8 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'insulated-glass-complete-guide',
-  title: "Guía de Vidrio Insulado (DVH): FS, Especificaciones y 25 Años de Vida Útil",
-  excerpt: "Guía completa de especificaciones de vidrio insulado (DVH) de nuestra fábrica de Wuhan: configuraciones doble vs. triple, control solar con FS bajo, relleno de argón, límites de 3.3x15m y control de calidad 3C.",
+  title: "Vidrio Insulado y Doble Acristalamiento (DVH): Guía Técnica",
+  excerpt: "Guía de fábrica sobre vidrio insulado (DVH/IGU): control solar (SHGC), argón 90%, doble sello, formatos hasta 3.3x15m y calidad 3C desde Wuhan, China.",
   targetKeyword: 'insulated glass complete guide',
   secondaryKeywords: ["insulated glazing", 'insulated glass unit guide', 'igu specification', 'double glazing complete guide', 'insulated glass performance'],
   searchKeywords: ['insulated glass', 'insulated glass unit', 'IGU', 'double glazed unit', 'DGU', 'insulated glazing guide', 'igu specification guide', 'double pane glass guide', 'triple pane igu', 'argon filled igu', 'low-e igu', 'igu u-value', 'igu shgc', 'warm edge spacer', 'dual seal igu', 'IGU', 'DGU', 'U-value', 'SHGC', 'STC', '中空玻璃', '中空玻璃规格', '中空玻璃完整指南'],
@@ -1530,6 +1530,31 @@ export const blogArticles: BlogArticle[] = [
     date: "2026-12-21",
     note: "Publicación inicial con Calculadora de Especificaciones de Low-E Templable, diagrama SVG de convección forzada y Matriz de Control de Calidad en 5 Etapas."
   }]
+}, {
+  slug: "laminated-glass-complete-guide",
+  title: "Guía Completa de Vidrio Laminado: Láminas Intermedias, Normas y Especificaciones 2026",
+  excerpt: "Guía arquitectónica completa sobre vidrio laminado de seguridad: PVB (polivinil butiral) vs. PVB Acústico vs. SGP (SentryGlas Plus) vs. láminas intermedias de EVA (etileno vinil acetato), normas de comportamiento post-rotura, límites de autoclave de 3.3 m x 15 m en Wuhan, y precios FOB 2026.",
+  targetKeyword: "laminated glass",
+  secondaryKeywords: ["architectural laminated glass", "laminated safety glass guide", "pvb vs sgp laminated glass", "laminated glass specifications"],
+  searchKeywords: ["laminated glass", "laminated safety glass", "architectural laminated glass", "PVB laminated glass", "SGP structural glass", "acoustic laminated glass", "PVB", "SGP", "EVA", "EN 14449", "GB 15763.3", "\u5939\u80f6\u73bb\u7483", "\u5939\u5c42\u5b89\u5168\u73bb\u7483"],
+  publishDate: "2026-12-22",
+  updatedDate: "2026-12-22",
+  category: "Product Knowledge" as const,
+  tags: ["vidrio laminado", "PVB", "SGP", "vidrio de seguridad", "muro cortina", "vidrio jumbo"],
+  heroImage: "/images/blog/laminated-glass-complete-guide-hero.jpg",
+  heroImageAlt: "Muestras de sección transversal de vidrio laminado de seguridad arquitectónico que muestran láminas intermedias transparentes de PVB y estructurales de SGP con bordes pulidos",
+  heroImagePrompt: "Macro architectural engineering photograph of three thick laminated safety glass cross-section samples standing vertically on a dark matte charcoal slate table, clearly showing multi-ply glass sheets bonded by transparent PVB and crystal-clear structural SGP interlayers with precision polished edges, warm amber rim lighting against a dark industrial workshop background, shallow depth of field, photorealistic documentary catalog style, no text, no numbers, no watermarks",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  relatedProductSlugs: ["laminated-glass", "jumbo-glass", "insulated-glass"],
+  articleType: "technical" as const,
+  cluster: "product" as const,
+  isPillar: true,
+  readingTime: 14,
+  featured: true
 }];
 
 // ---- Utility functions ----

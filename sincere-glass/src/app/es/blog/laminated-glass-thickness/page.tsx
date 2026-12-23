@@ -446,6 +446,17 @@ export default function Page() {
           </p>
         </div>
 
+        {/* SG-ART45-LAMINATED-PILLAR-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Pilar Temático de Vidrio Laminado</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            ¿Desea comparar la selección de lámina intermedia, la protección contra la humedad y los precios FOB de 2026 en paralelo? Explore nuestra{" "}
+            <Link href="/blog/laminated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Guía Completa de Vidrio Laminado de Seguridad
+            </Link>{" "}
+            para dimensionamiento interactivo de láminas intermedias, normativas climáticas y cumplimiento de exportación.
+          </p>
+        </div>
         <FAQ items={faqItems} title="Preguntas frecuentes sobre el espesor y las láminas intermedias del vidrio laminado" />
 
         <RelatedProductsCards slugs={["laminated-glass", "tempered-glass", "low-iron-glass", "insulated-glass"]} />
