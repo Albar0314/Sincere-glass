@@ -281,18 +281,63 @@ export default function ImportingGlassChinaToMiddleEastPage() {
           marine insurance to your GCC port while your broker handles local customs clearance.
         </p>
 
-        {/* SOP v3.0.2 Full-Scenario SSR Static Baseline for MiddleEastLandedCostCalculator */}
-        <div className="not-prose my-4 rounded-xl border border-white/10 bg-[#12161F] p-4 text-xs text-[#CBD5E1]">
-          <p className="font-bold text-white m-0 mb-2">
-            2026 GCC Landed Cost Baseline Summary (All 4 Ports &amp; 4 Core Products &mdash; Source: Sincere Glass Wuhan, Verified 2026-12-24):
+        {/* SG-ART46-GROK-POLISH-V1 - Copy-friendly SSR Landed Cost Comparison Table (4 GCC Ports) */}
+        <div className="not-prose my-6 overflow-x-auto rounded-xl border border-[#3A4250]/50 bg-[#1B212C] p-4">
+          <table
+            className="w-full min-w-[680px] text-left text-xs border-collapse text-[#CBD5E1]"
+            aria-label="2026 China to Middle East GCC port freight, customs duty, VAT, and indicative landed glass cost comparison"
+          >
+            <caption className="caption-bottom pt-3 text-left text-[11px] text-[#94A3B8]">
+              Table 2: 2026 China-to-GCC ocean freight (20&apos;GP vs. 40&apos; Open-Top), tariff/VAT rates, and indicative landed cost for Double-Silver Solar Low-E IGU (6T+12Ar+6T, FOB Wuhan base $42-$58/m&sup2;). Source: Sincere Glass Wuhan factory data (2026). Data verified: 2026-12-24.
+            </caption>
+            <thead>
+              <tr className="border-b border-white/15 text-[#DAA745] uppercase tracking-wider text-[11px]">
+                <th scope="col" className="py-2.5 pr-3">GCC Port</th>
+                <th scope="col" className="py-2.5 px-3">Transit</th>
+                <th scope="col" className="py-2.5 px-3">20&apos;GP Freight</th>
+                <th scope="col" className="py-2.5 px-3">40&apos;OT (Jumbo)</th>
+                <th scope="col" className="py-2.5 px-3">Duty + VAT</th>
+                <th scope="col" className="py-2.5 pl-3">Est. Landed Low-E IGU</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-white/10">
+              <tr>
+                <th scope="row" className="py-2.5 pr-3 font-bold text-white whitespace-nowrap">Jebel Ali, UAE</th>
+                <td className="py-2.5 px-3 whitespace-nowrap">18-24 days</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">$1,650 - $2,450</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">$3,600 - $5,200</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">5% + 5% VAT*</td>
+                <td className="py-2.5 pl-3 font-semibold text-white whitespace-nowrap">~$52 - $72 / m&sup2;</td>
+              </tr>
+              <tr>
+                <th scope="row" className="py-2.5 pr-3 font-bold text-white whitespace-nowrap">Dammam / Jeddah, KSA</th>
+                <td className="py-2.5 px-3 whitespace-nowrap">20-26 days</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">$1,850 - $2,750</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">$3,900 - $5,600</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">5% + 15% VAT + SABER</td>
+                <td className="py-2.5 pl-3 font-semibold text-white whitespace-nowrap">~$58 - $82 / m&sup2;</td>
+              </tr>
+              <tr>
+                <th scope="row" className="py-2.5 pr-3 font-bold text-white whitespace-nowrap">Hamad Port, Qatar</th>
+                <td className="py-2.5 px-3 whitespace-nowrap">20-27 days</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">$1,800 - $2,650</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">$3,850 - $5,500</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">5% + 0% VAT</td>
+                <td className="py-2.5 pl-3 font-semibold text-white whitespace-nowrap">~$51 - $70 / m&sup2;</td>
+              </tr>
+              <tr>
+                <th scope="row" className="py-2.5 pr-3 font-bold text-white whitespace-nowrap">Sohar / Muscat, Oman</th>
+                <td className="py-2.5 px-3 whitespace-nowrap">18-25 days</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">$1,750 - $2,550</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">$3,750 - $5,350</td>
+                <td className="py-2.5 px-3 whitespace-nowrap">5% + 5% VAT</td>
+                <td className="py-2.5 pl-3 font-semibold text-white whitespace-nowrap">~$53 - $73 / m&sup2;</td>
+              </tr>
+            </tbody>
+          </table>
+          <p className="mt-3 mb-0 pt-2.5 border-t border-white/10 text-[11px] text-[#94A3B8]">
+            <strong className="text-white">Core 2026 FOB Wuhan Baselines:</strong> 12 mm HST Tempered ($26-$35/m&sup2;) | Double-Silver Low-E IGU ($42-$58/m&sup2;) | 10+1.52SGP+10 Laminated ($72-$98/m&sup2;) | Jumbo 3.3 m x 15 m Laminated ($92-$145/m&sup2;). *UAE VAT deferrable in Jebel Ali Free Zone.
           </p>
-          <ul className="m-0 pl-4 space-y-1">
-            <li><strong>Jebel Ali, UAE (18-24 days):</strong> 20&apos;GP ocean freight ~$1,650-$2,450 (40&apos;OT ~$3,600-$5,200); 5% duty + 5% VAT. Typical landed Solar Low-E IGU: ~$52-$72/m&sup2;.</li>
-            <li><strong>Dammam / Jeddah, Saudi Arabia (20-26 days):</strong> 20&apos;GP ~$1,850-$2,750 (40&apos;OT ~$3,900-$5,600); 5% duty + 15% VAT + ~$1,450 SABER/inspection allowance. Typical landed Low-E IGU: ~$58-$82/m&sup2;.</li>
-            <li><strong>Hamad Port, Qatar (20-27 days):</strong> 20&apos;GP ~$1,800-$2,650 (40&apos;OT ~$3,850-$5,500); 5% duty + 0% VAT. Typical landed Low-E IGU: ~$51-$70/m&sup2;.</li>
-            <li><strong>Sohar / Muscat, Oman (18-25 days):</strong> 20&apos;GP ~$1,750-$2,550 (40&apos;OT ~$3,750-$5,350); 5% duty + 5% VAT. Typical landed Low-E IGU: ~$53-$73/m&sup2;.</li>
-            <li><strong>Core 2026 FOB Wuhan Product Baselines:</strong> 12 mm HST Tempered ($26-$35/m&sup2;), Double-Silver Low-E IGU ($42-$58/m&sup2;), 10+1.52SGP+10 Laminated ($72-$98/m&sup2;), Jumbo 3.3 m x 15 m Laminated ($92-$145/m&sup2;).</li>
-          </ul>
         </div>
 
         <MiddleEastLandedCostCalculator />
@@ -305,7 +350,8 @@ export default function ImportingGlassChinaToMiddleEastPage() {
           <Link href="/tools/glass-weight-calculator">Glass Weight &amp; Rigging Calculator</Link> and{" "}
           <Link href="/tools/glass-container-load-calculator">Glass Container Load Calculator</Link>, or review
           packing specs in our{" "}
-          <Link href="/blog/glass-shipping-container-loading-guide">container loading guide</Link>.
+          <Link href="/blog/glass-shipping-container-loading-guide">container loading guide</Link>, or compare interlayer and crate pricing in our{" "}
+          <Link href="/blog/laminated-glass-cost">2026 laminated glass cost breakdown</Link>.
         </p>
 
         <LeadMagnetCTA articleSlug={SLUG} variant="inline" />

@@ -90,7 +90,7 @@ export default function GulfClimateSpecMatrix() {
           aria-label="Middle East desert climate architectural glass specification matrix"
         >
           <caption className="caption-bottom pt-3 text-left text-[11px] text-[#94A3B8]">
-            Table 2: Middle East GCC architectural glass configurations, SHGC/HST rules, and 2026 FOB Wuhan reference ranges. Source: Sincere Glass Wuhan factory data (2026). Data verified: 2026-12-24.
+            Table 3: Middle East GCC architectural glass configurations, SHGC/HST rules, and 2026 FOB Wuhan reference ranges. Source: Sincere Glass Wuhan factory data (2026). Data verified: 2026-12-24.
           </caption>
           <thead>
             <tr className="border-b border-white/15 text-[#DAA745] uppercase tracking-wider text-[11px]">
