@@ -553,6 +553,17 @@ export default function Page() {
             for interactive interlayer sizing, climate rules, and export compliance.
           </p>
         </div>
+        {/* SG-ART46-MIDDLE-EAST-IMPORT-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Middle East GCC Buyer Guide</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            Need GCC customs duty (5%), Saudi VAT/SABER fees, and Gulf port freight added to your laminated glass budget? See our{" "}
+            <Link href="/blog/importing-architectural-glass-from-china-to-middle-east" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              2026 Middle East GCC Glass Import & Jebel Ali / Dammam Landed Cost Guide
+            </Link>{" "}
+            for port-by-port landed cost math, SABER/SASO workflows, and Gulf heat specs.
+          </p>
+        </div>
         <FAQ items={faqItems} title="Frequently Asked Questions About Laminated Glass Cost" />
 
         <RelatedProductsCards slugs={["laminated-glass", "insulated-glass", "tempered-glass"]} />

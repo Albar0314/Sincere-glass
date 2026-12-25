@@ -408,6 +408,17 @@ export default function Page() {
           </p>
         </div>
 
+        {/* SG-ART46-MIDDLE-EAST-IMPORT-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Middle East GCC Buyer Guide</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            Shipping specifically to Dubai (Jebel Ali), Saudi Arabia (Dammam/Jeddah), Qatar, or Oman? Use our regional playbook:{" "}
+            <Link href="/blog/importing-architectural-glass-from-china-to-middle-east" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Importing Architectural Glass from China to the Middle East (2026 GCC Guide)
+            </Link>{" "}
+            for port-by-port landed cost math, SABER/SASO workflows, and Gulf heat specs.
+          </p>
+        </div>
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={article.relatedProductSlugs || []} />
