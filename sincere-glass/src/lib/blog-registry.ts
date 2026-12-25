@@ -323,8 +323,8 @@ export const blogArticles: BlogArticle[] = [
 
   {
     slug: 'how-is-insulated-glass-made',
-    title: "How Is Insulated Glass Made? Inside the 25-Year Sealed System That Cuts Heat Loss by 70%",
-    excerpt: "An IGU is not just two panes with a gap. Five components, 8 assembly stations, dual-seal chemistry, argon fill mechanics, and the QC tests that separate a 30-year unit from a 10-year failure. Factory walk-through from Wuhan.",
+    title: "How Is Insulated Glass Made? Insulated Glazing (IGU) Process", /* SG-INSULATED-GLAZING-ROUTING-V1 */
+    excerpt: "Inside an insulated glazing (IGU) factory line in Wuhan: 5 components, dual-seal chemistry, argon fill mechanics, and QC tests for 25+ year seal life.",
     targetKeyword: 'how is insulated glass made',
     secondaryKeywords: ['insulated glass manufacturing', 'IGU production process', 'how insulated glass is made', 'double glazing production', 'insulated glass assembly'],
     searchKeywords: [
@@ -335,7 +335,7 @@ export const blogArticles: BlogArticle[] = [
       '中空玻璃生产', '中空玻璃工艺', '中空玻璃组装', '氩气填充'
     ],
     publishDate: '2026-10-07',
-    updatedDate: '2026-10-07',
+    updatedDate: '2026-12-24',
     category: 'Technical Guide' as const,
     tags: ['insulated glass', 'IGU', 'manufacturing', 'argon fill', 'warm-edge spacer', 'production process'],
     heroImage: '/images/blog/how-insulated-glass-made-hero.webp',

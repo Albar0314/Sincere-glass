@@ -1,4 +1,5 @@
 import { blogArticles, type BlogArticle } from '@/lib/blog-registry';
+import Link from "next/link";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import VideoSchema from "@/components/VideoSchema";
 import BlogArticleLayout, {
@@ -94,6 +95,18 @@ export default function Page() {
           types guide</a>.
         </p>
 
+        {/* SG-INSULATED-GLAZING-ROUTING-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-4 text-sm text-[#CBD5E1]">
+          <strong className="text-white">Looking for full insulated glazing specs or factory pricing?</strong>{" "}
+          This page focuses strictly on the factory assembly process. For U-values, SHGC, spacer &amp; gas selection, read our{" "}
+          <Link href="/blog/insulated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+            complete insulated glazing guide
+          </Link>{" "}
+          or request direct Wuhan quotes for custom{" "}
+          <Link href="/products/insulated-glass" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+            insulated glazing units (IGUs)
+          </Link>.
+        </div>
         <h2 id="not-just-two-panes">An IGU Is Not Just "Two Panes With a Gap"</h2>
 
         <p>

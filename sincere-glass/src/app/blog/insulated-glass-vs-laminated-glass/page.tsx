@@ -91,6 +91,18 @@ export default function Page() {
           answered honestly.
         </p>
 
+        {/* SG-INSULATED-GLAZING-ROUTING-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-4 text-sm text-[#CBD5E1]">
+          <strong className="text-white">Need a deep dive on insulated glazing alone?</strong>{" "}
+          If you have already decided on double or triple glazing, jump straight to our{" "}
+          <Link href="/blog/insulated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+            insulated glazing specification guide
+          </Link>{" "}
+          or explore factory-direct{" "}
+          <Link href="/products/insulated-glass" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+            insulated glazing units (IGUs)
+          </Link>{" "}manufactured in Wuhan.
+        </div>
         <h2 id="five-scenarios">Five Buyers, Five Different Answers</h2>
 
         <p>
