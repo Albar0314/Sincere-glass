@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { blogArticles } from "@/lib/blog-registry";
 import BlogArticleLayout, {
   generateArticleMetadata,
@@ -99,6 +100,34 @@ export default function ChinaBuyerGuidePillarPage() {
           ]}
         />
 
+        {/* SG-GSC-TECH-CANNIB-202612-V1: 2026 Regional & Core Sourcing Hub routing */}
+        <div className="not-prose my-6 rounded-xl border border-[#3A4250]/60 bg-[#181B22] p-5 text-sm text-[#C4CBD6]">
+          <div className="text-xs font-bold uppercase tracking-wider text-[#DAA745] mb-2">
+            2026 China Glass Sourcing Hub - Jump to Your Exact Playbook
+          </div>
+          <ul className="space-y-1.5 m-0 pl-4 list-disc">
+            <li>
+              <strong className="text-[#F2F0ED]">Middle East (UAE, Saudi, Qatar, Oman):</strong>{" "}
+              <Link href="/blog/importing-architectural-glass-from-china-to-middle-east" className="text-[#DAA745] underline underline-offset-2">
+                GCC Import, SABER/SASO &amp; 4-Port Landed Cost Guide
+              </Link>
+            </li>
+            <li>
+              <strong className="text-[#F2F0ED]">Southeast Asia (Singapore, Philippines, Thailand, Vietnam, Indonesia):</strong>{" "}
+              <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="text-[#DAA745] underline underline-offset-2">
+                ASEAN FORM E 0% Tariff &amp; Tropical Anti-Mold Guide
+              </Link>
+            </li>
+            <li>
+              <strong className="text-[#F2F0ED]">Core Global Chapters:</strong>{" "}
+              <Link href="/blog/how-to-import-glass-from-china" className="text-[#DAA745] underline underline-offset-2">Import Process &amp; Incoterms</Link>
+ | 
+              <Link href="/blog/architectural-glass-supplier-china-vetting" className="text-[#DAA745] underline underline-offset-2">Factory Vetting Scorecard</Link>
+ | 
+              <Link href="/blog/glass-shipping-container-loading-guide" className="text-[#DAA745] underline underline-offset-2">Container Loading &amp; Crating</Link>
+            </li>
+          </ul>
+        </div>
         <p className="lead">
           If you are reading this page, you are probably at one of three starting points: a project specification in hand with no supplier yet, a shortlist of Chinese factories with no way to tell which one to pick, or a first shipment that did not go as planned and a decision to make about shipment number two. This guide is a hub. It will not teach you everything about any single topic — the deep-dive chapters do that. It will help you figure out which chapter you need, in what order, and what questions to be asking before you place your next order.
         </p>

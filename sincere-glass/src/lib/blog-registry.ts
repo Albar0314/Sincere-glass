@@ -770,7 +770,7 @@ export const blogArticles: BlogArticle[] = [
   {
     slug: 'architectural-glass-china-buyer-guide',
     title: "The China Architectural Glass Buyer Guide: Who, Why, and How to Source Right",
-    excerpt: "A hub guide for buyers sourcing architectural glass from Chinese factories. Covers the 6-phase sourcing lifecycle, 4 buyer archetypes, honest landed-cost math, and the 5 risks first-time buyers underestimate. Links to the three deep-dive chapters on vetting, importing, and shipping.",
+    excerpt: "2026 China architectural glass sourcing hub: 6-phase lifecycle, landed-cost math, and links to vetting, shipping, Middle East SABER & ASEAN FORM E guides.",
     targetKeyword: 'architectural glass china buyer guide',
     secondaryKeywords: [
       'buying architectural glass from china',
@@ -788,7 +788,7 @@ export const blogArticles: BlogArticle[] = [
       'FOB', 'IGU', 'landed cost', 'HS code glass'
     ],
     publishDate: '2026-10-19',
-    updatedDate: '2026-10-19',
+    updatedDate: '2026-12-28',
     category: 'Buyer Guide',
     tags: ['pillar', 'buyer guide', 'china sourcing', 'architectural glass', 'sourcing lifecycle', 'landed cost', 'supplier vetting'],
     heroImage: '/images/blog/architectural-glass-china-buyer-guide-hero.webp',
@@ -982,8 +982,8 @@ export const blogArticles: BlogArticle[] = [
 
   {
     slug: "architectural-glass-specification-guide",
-    title: "Architectural Glass Specification: Specs, Sizes & RFQ Guide",
-    excerpt: "Specify architectural glass without errors: ASTM/EN tolerances, 4-19mm thickness limits up to 3.3x15m, glazing schedule format & Wuhan factory RFQ tips.",
+    title: "Architectural Glass Specifications for Architects (2026)",
+    excerpt: "Glazing specifications for architects & facade engineers: ASTM/EN tolerances, 4-19mm limits up to 3.3x15m, makeup codes & Wuhan factory RFQ templates.",
     targetKeyword: "architectural glass specification",
     secondaryKeywords: [
       "how to specify architectural glass",
@@ -1025,7 +1025,7 @@ export const blogArticles: BlogArticle[] = [
       "\u73bb\u7483 \u89c4\u683c \u8bbe\u8ba1"
     ],
     publishDate: "2026-10-23",
-    updatedDate: "2026-11-24" /* SG-GSC-OPT-202611-V1:architectural-glass-specification-guide */,
+    updatedDate: "2026-12-28" /* SG-GSC-OPT-202611-V1:architectural-glass-specification-guide */,
     category: "Product Knowledge",
     tags: [
       "pillar",
@@ -1751,14 +1751,15 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: "low-iron-glass-suppliers",
-    title: "Low Iron Glass Suppliers: 2026 Buyer's Checklist & Factory Audit Guide",
-    excerpt: "How to vet low iron glass suppliers and China fabricators: verify Fe2O3 <= 0.010% mill certificates, separate real factories from brokers, and lock batch color consistency.",
-    targetKeyword: "low iron glass suppliers",
+    // SG-GSC-TECH-CANNIB-202612-V1: reposition #35 to Factory Audit intent to avoid /products/low-iron-glass cannibalization
+    title: "How to Vet a Low Iron Glass Factory: Fe2O3 Audit & Checklist",
+    excerpt: "Audit checklist for sourcing ultra-clear low iron glass from China: verify Fe2O3 <= 0.010% mill certificates, spot trading brokers, and lock single-lot color.",
+    targetKeyword: "how to vet low iron glass factory",
     secondaryKeywords: [
-      "low iron glass manufacturers",
-      "ultra clear glass supplier china",
-      "how to vet low iron glass factory",
+      "low iron glass factory audit",
       "low iron float vs fabricator",
+      "verify Fe2O3 mill certificate",
+      "ultra clear glass sourcing checklist",
     ],
     searchKeywords: [
       "low iron glass suppliers",
@@ -1775,7 +1776,7 @@ export const blogArticles: BlogArticle[] = [
       "\u4f4e\u94c1\u73bb\u7483\u5382\u5bb6",
     ],
     publishDate: "2026-11-23",
-    updatedDate: "2026-11-23",
+    updatedDate: "2026-12-28",
     category: "Buyer Guide",
     articleType: "buyer-guide",
     cluster: "buyer-guide",
