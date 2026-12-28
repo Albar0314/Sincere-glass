@@ -409,6 +409,11 @@ export default function TemperedLowEGlassPage() {
             for port-by-port landed cost math, SABER/SASO workflows, and Gulf heat specs.
           </p>
         </div>
+        {/* SG-ART47-SEA-IMPORT-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#3A4250]/60 bg-[#181B22] p-4 text-sm text-[#C4CBD6]">
+          <strong className="text-[#F2F0ED]">ASEAN Import Guide: </strong>
+          Exporting forced-convection tempered Low-E IGUs to 80-90% RH tropical markets? See our <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="font-semibold text-[#DAA745] underline underline-offset-2">Southeast Asia tropical Low-E specification &amp; FORM E import guide</Link>.
+        </div>
         <FAQ items={faqItems} title="Tempered Low-E Glass Technical FAQ" />
       </BlogArticleLayout>
     </>

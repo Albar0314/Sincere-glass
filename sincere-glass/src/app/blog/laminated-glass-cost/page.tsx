@@ -564,6 +564,11 @@ export default function Page() {
             for port-by-port landed cost math, SABER/SASO workflows, and Gulf heat specs.
           </p>
         </div>
+        {/* SG-ART47-SEA-IMPORT-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#3A4250]/60 bg-[#181B22] p-4 text-sm text-[#C4CBD6]">
+          <strong className="text-[#F2F0ED]">ASEAN Import Guide: </strong>
+          Calculating delivered laminated glass budgets for Singapore, the Philippines, Thailand, Vietnam, or Indonesia? Model 0% ACFTA duty savings in our <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="font-semibold text-[#DAA745] underline underline-offset-2">Southeast Asia landed cost &amp; FORM E glass import calculator</Link>.
+        </div>
         <FAQ items={faqItems} title="Frequently Asked Questions About Laminated Glass Cost" />
 
         <RelatedProductsCards slugs={["laminated-glass", "insulated-glass", "tempered-glass"]} />

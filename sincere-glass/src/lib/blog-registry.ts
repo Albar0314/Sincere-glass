@@ -2276,6 +2276,33 @@ export const blogArticles: BlogArticle[] = [
     readingTime: 13,
     featured: true,
   },
+  // SG-ART47-SEA-IMPORT-V1
+  {
+    slug: "importing-architectural-glass-from-china-to-southeast-asia",
+    title: "Importing Architectural Glass from China to Southeast Asia (2026 FORM E & Landed Cost Guide)",
+    excerpt: "Cut ASEAN glass import tariffs to 0% with China-ASEAN FORM E. 2026 FOB/CIF landed cost calculator for Singapore, Manila, Bangkok, Ho Chi Minh City & Jakarta, plus tropical Low-E and anti-mold crating specs from Wuhan, China.",
+    targetKeyword: "import architectural glass from china to southeast asia",
+    secondaryKeywords: ["import glass from china to singapore", "import glass from china to philippines", "asean form e glass tariff china", "southeast asia glass shipping"],
+    searchKeywords: [
+      "import architectural glass from china to southeast asia", "import glass to singapore", "import glass to philippines",
+      "import glass to thailand", "import glass to vietnam", "import glass to indonesia",
+      "ASEAN FORM E", "ACFTA 0% tariff", "HS 7007", "HS 7008", "tropical Low-E IGU", "anti-mold glass crating",
+      "中国出口东南亚玻璃", "东盟FORM E 玻璃关税", "新加坡 菲律宾 建筑玻璃采购"
+    ],
+    publishDate: "2026-12-28",
+    updatedDate: "2026-12-28",
+    category: "Buyer Guide" as const,
+    tags: ["southeast asia", "ASEAN FORM E", "import glass", "landed cost", "tropical Low-E", "export crating"],
+    heroImage: "/images/blog/importing-architectural-glass-from-china-to-southeast-asia-hero.jpg",
+    heroImageAlt: "Export-grade architectural glass panels in fumigation-free plywood crates with desiccant packs being loaded into a 20ft container for Southeast Asia shipment from Wuhan, China",
+    author: DEFAULT_AUTHOR,
+    reviewedBy: { name: "Albar", title: "Technical Lead" },
+    articleType: "buyer-guide" as const,
+    cluster: "buyer-guide" as const,
+    relatedProductSlugs: ["low-e-glass", "laminated-glass", "jumbo-glass"],
+    readingTime: 14,
+    featured: true,
+  },
 ];
 
 // ---- Utility functions ----

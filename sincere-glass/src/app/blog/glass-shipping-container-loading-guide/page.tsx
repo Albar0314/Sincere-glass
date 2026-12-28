@@ -367,6 +367,11 @@ export default function Page() {
             for port-by-port landed cost math, SABER/SASO workflows, and Gulf heat specs.
           </p>
         </div>
+        {/* SG-ART47-SEA-IMPORT-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#3A4250]/60 bg-[#181B22] p-4 text-sm text-[#C4CBD6]">
+          <strong className="text-[#F2F0ED]">ASEAN Import Guide: </strong>
+          Booking 20&apos;GP or 40&apos;OT glass containers into humid tropical ports? Review our <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="font-semibold text-[#DAA745] underline underline-offset-2">Southeast Asia glass shipping, anti-mold crating &amp; FORM E customs guide</Link>.
+        </div>
         <FAQ items={faqItems} />
 
         <section className="my-14">

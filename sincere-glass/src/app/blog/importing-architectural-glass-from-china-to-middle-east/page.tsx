@@ -501,6 +501,11 @@ export default function ImportingGlassChinaToMiddleEastPage() {
         </div>
 
         <h2 id="faq">Middle East Glass Import, SABER &amp; Freight FAQ</h2>
+        {/* SG-ART47-SEA-IMPORT-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#3A4250]/60 bg-[#181B22] p-4 text-sm text-[#C4CBD6]">
+          <strong className="text-[#F2F0ED]">ASEAN Import Guide: </strong>
+          Managing projects across both the Gulf and ASEAN? Compare our GCC SABER playbook with our <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="font-semibold text-[#DAA745] underline underline-offset-2">China-to-Southeast Asia architectural glass import &amp; FORM E guide</Link>.
+        </div>
         <FAQ items={faqItems} title="Importing Architectural Glass to UAE, Saudi Arabia, Qatar & Oman" />
 
         <RelatedProductsCards

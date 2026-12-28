@@ -419,6 +419,11 @@ export default function Page() {
             for port-by-port landed cost math, SABER/SASO workflows, and Gulf heat specs.
           </p>
         </div>
+        {/* SG-ART47-SEA-IMPORT-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#3A4250]/60 bg-[#181B22] p-4 text-sm text-[#C4CBD6]">
+          <strong className="text-[#F2F0ED]">ASEAN Import Guide: </strong>
+          Shipping to ASEAN ports (Singapore, Manila, Bangkok, Ho Chi Minh City, or Jakarta)? Use our dedicated <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="font-semibold text-[#DAA745] underline underline-offset-2">Southeast Asia glass import &amp; ASEAN FORM E 0% tariff guide</Link> for port-by-port landed costs and tropical anti-mold crating specs.
+        </div>
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={article.relatedProductSlugs || []} />
