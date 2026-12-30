@@ -430,6 +430,22 @@ export default function Page() {
             para dimensionamiento interactivo de láminas intermedias, normativas climáticas y cumplimiento de exportación.
           </p>
         </div>
+        {/* SG-ART46-MIDDLE-EAST-IMPORT-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Guía para Compradores del GCC en Medio Oriente</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            ¿Necesita añadir el arancel aduanero del CCG (5%), las tarifas de IVA/SABER de Arabia Saudita y el flete portuario del Golfo a su presupuesto de vidrio laminado? Consulte nuestra{" "}
+            <Link href="/blog/importing-architectural-glass-from-china-to-middle-east" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Guía de Costo Nacionalizado de Importación de Vidrio del CCG en Medio Oriente 2026 para Jebel Ali / Dammam
+            </Link>{" "}
+            para el cálculo del costo desembarcado puerto por puerto, los flujos de trabajo SABER/SASO y las especificaciones para el calor del Golfo.
+          </p>
+        </div>
+        {/* SG-ART47-SEA-IMPORT-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#3A4250]/60 bg-[#181B22] p-4 text-sm text-[#C4CBD6]">
+          <strong className="text-[#F2F0ED]">Guía de Importación para ASEAN: </strong>
+          ¿Está calculando presupuestos de vidrio laminado entregado para Singapur, Filipinas, Tailandia, Vietnam o Indonesia? Modele el ahorro del 0% de arancel ACFTA en nuestra <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="font-semibold text-[#DAA745] underline underline-offset-2">Calculadora de costo nacionalizado e importación de vidrio FORM E para el Sudeste Asiático</Link>.
+        </div>
         <FAQ items={faqItems} title="Preguntas Frecuentes sobre el Costo del Vidrio Laminado" />
 
         <RelatedProductsCards slugs={["laminated-glass", "insulated-glass", "tempered-glass"]} />

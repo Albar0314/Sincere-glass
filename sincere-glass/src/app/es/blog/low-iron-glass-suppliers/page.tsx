@@ -134,6 +134,16 @@ export default function LowIronGlassSuppliersPage() {
     }} />)}
 
       <BlogArticleLayout article={article} toc={toc} ctaTitle="Need a Verified Low Iron Glass Fabrication Quote?" ctaDescription="Send your glazing schedule to our 20,000 m2 Wuhan plant for FOB China pricing, Tier-1 float mill Fe2O3 certificates, and 3.3 m x 15 m jumbo production feasibility.">
+        {/* SG-GSC-TECH-CANNIB-202612-V1: clear intent split -> product buyers route to /products/low-iron-glass */}
+        <div className="not-prose my-5 rounded-xl border border-[#DAA745]/40 bg-[#181B22] p-4 text-sm text-[#C4CBD6]">
+          <strong className="text-[#DAA745]">¿Busca especificaciones directas de fábrica, MOQ (Pedido Mínimo) y precios FOB? </strong>
+          Visite nuestra 
+          <Link href="/products/low-iron-glass" className="font-semibold text-[#F2F0ED] underline underline-offset-2 hover:text-[#DAA745]">
+            página de producto de Fabricante de Vidrio Extraclaro (Wuhan, China)
+          </Link>
+          . Use esta guía a continuación como su lista de verificación de auditoría técnica independiente para validar los certificados de fábrica de Fe2O3 y distinguir las plantas reales de procesamiento profundo de los intermediarios comerciales.
+        </div>
+
         {/* Short Verdict Box (SOP v3.0 C9: <150 words, If X and Y then Z) */}
         <div className="my-6 rounded-xl border-l-4 border-[#DAA745] bg-slate-900 p-5 text-slate-100 shadow-sm">
           <p className="text-xs font-bold uppercase tracking-wider text-[#DAA745]">

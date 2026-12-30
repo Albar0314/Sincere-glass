@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { blogArticles } from "@/_i18n/es/lib/blog-registry";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
 import TLDRBox from "@/_i18n/es/components/blog/TLDRBox";
@@ -84,6 +85,34 @@ export default function ChinaBuyerGuidePillarPage() {
       <BlogArticleLayout article={article} toc={TOC} ctaTitle="Sourcing architectural glass from China?" ctaDescription="Sincere Glass runs a 20,000 m² Wuhan facility with jumbo 3m × 15m tempering and lamination lines. Send your specification and we will come back with a line-item quote, lead time, and the certifications your project needs.">
         <TLDRBox takeaways={["China produce la mayor parte del vidrio arquitectónico mundial, pero la capacidad de cada fábrica varía enormemente. La pregunta correcta no es si abastecerse de China, sino qué fábrica, verificada de qué manera y bajo qué contrato.", "El ciclo de aprovisionamiento tiene 6 fases. Tres de ellas (evaluación de proveedores, RFQ y transporte) cuentan con guías monográficas propias. Use esta página para identificar en qué fase se encuentra y acceder directamente a la correcta.", "Los 4 perfiles de comprador (distribuidor, contratista, arquitecto, promotor) optimizan criterios distintos. El orden de lectura recomendado en este conjunto de contenidos depende del perfil que usted represente.", "El costo puesto en destino de un DVH (Vidrio Insulado) Low-E de complejidad media ronda los $60–$110/m² en el puerto de destino, según el volumen y el modo de transporte. Toda cotización de una sola cifra, sin un análisis de la especificación, se basa en supuestos ocultos.", "Los 5 riesgos que los compradores primerizos subestiman: incompatibilidad de capacidad productiva, desviación de especificaciones, deterioro de calidad tras el primer envío, incompatibilidad de Incoterm/seguro y recursos ante disputas. Cada uno se analiza en detalle en un capítulo específico."]} />
 
+        {/* SG-GSC-TECH-CANNIB-202612-V1: 2026 Regional & Core Sourcing Hub routing */}
+        <div className="not-prose my-6 rounded-xl border border-[#3A4250]/60 bg-[#181B22] p-5 text-sm text-[#C4CBD6]">
+          <div className="text-xs font-bold uppercase tracking-wider text-[#DAA745] mb-2">
+            Centro de Abastecimiento de Vidrio de China 2026 - Salte Directamente a Su Guía Específica
+          </div>
+          <ul className="space-y-1.5 m-0 pl-4 list-disc">
+            <li>
+              <strong className="text-[#F2F0ED]">Medio Oriente (EAU, Arabia Saudita, Catar, Omán):</strong>{" "}
+              <Link href="/blog/importing-architectural-glass-from-china-to-middle-east" className="text-[#DAA745] underline underline-offset-2">
+                Guía de Importación GCC, SABER/SASO y Costo Desembarcado en 4 Puertos
+              </Link>
+            </li>
+            <li>
+              <strong className="text-[#F2F0ED]">Sudeste Asiático (Singapur, Filipinas, Tailandia, Vietnam, Indonesia):</strong>{" "}
+              <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="text-[#DAA745] underline underline-offset-2">
+                Guía de Arancel 0% FORM E de ASEAN y Protección Antimoho Tropical
+              </Link>
+            </li>
+            <li>
+              <strong className="text-[#F2F0ED]">Capítulos Globales Principales:</strong>{" "}
+              <Link href="/blog/how-to-import-glass-from-china" className="text-[#DAA745] underline underline-offset-2">Proceso de Importación e Incoterms</Link>
+ | 
+              <Link href="/blog/architectural-glass-supplier-china-vetting" className="text-[#DAA745] underline underline-offset-2">Tabla de Evaluación de Fábricas</Link>
+ | 
+              <Link href="/blog/glass-shipping-container-loading-guide" className="text-[#DAA745] underline underline-offset-2">Carga de Contenedores y Embalaje</Link>
+            </li>
+          </ul>
+        </div>
         <p className="lead">
           Si está leyendo esta página, probablemente se encuentra en uno de tres puntos de partida: tiene una especificación de proyecto en mano pero aún no tiene proveedor, cuenta con una lista corta de fábricas chinas pero no tiene forma de distinguir cuál elegir, o acaba de recibir un primer envío que no salió según lo previsto y debe decidir qué hacer con el segundo. Esta guía es un punto central de referencia. No pretende enseñarle todo sobre ningún tema en particular — los capítulos especializados se encargan de eso. Su objetivo es ayudarle a identificar qué capítulo necesita, en qué orden, y qué preguntas debe hacerse antes de colocar su próximo pedido.
         </p>

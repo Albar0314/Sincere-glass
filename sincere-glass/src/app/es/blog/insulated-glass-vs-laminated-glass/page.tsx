@@ -80,6 +80,18 @@ export default function Page() {
           </a>, ya conoció la dimensión de resistencia y seguridad. Este artículo es el complemento: aislamiento versus laminado, con la pregunta "¿necesito ambos?" respondida con honestidad.
         </p>
 
+        {/* SG-INSULATED-GLAZING-ROUTING-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-4 text-sm text-[#CBD5E1]">
+          <strong className="text-white">¿Necesita un análisis a fondo solo sobre el vidrio insulado (doble acristalamiento DVH)?</strong>{" "}
+          Si ya decidió entre doble o triple acristalamiento, vaya directamente a nuestra{" "}
+          <Link href="/blog/insulated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+            guía de especificación de vidrio insulado (doble acristalamiento DVH)
+          </Link>{" "}
+          o explore directamente de fábrica{" "}
+          <Link href="/products/insulated-glass" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+            unidades de vidrio insulado (DVH) personalizadas
+          </Link>{" "}fabricado en Wuhan.
+        </div>
         <h2 id="five-scenarios">Cinco Compradores, Cinco Respuestas Diferentes</h2>
 
         <p>

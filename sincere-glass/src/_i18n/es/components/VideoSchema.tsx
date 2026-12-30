@@ -25,14 +25,16 @@ export default function VideoSchema({
   duration,
   thumbnailUrl
 }: Props) {
-  const resolvedThumb = thumbnailUrl || (videoId ? `https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg` : undefined);
+  // SG-GSC-TECH-CANNIB-202612-V1: array thumbnail fallback + ISO 8601 timezone for Google VideoObject validation
+  const resolvedThumb = thumbnailUrl ? thumbnailUrl : videoId ? [`https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`, `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`] : undefined;
+  const resolvedUploadDate = /^\d{4}-\d{2}-\d{2}$/.test(uploadDate) ? `${uploadDate}T08:00:00+08:00` : uploadDate;
   const resolvedContent = contentUrl || (videoId ? `https://www.youtube.com/watch?v=${videoId}` : undefined);
   const schema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
     name,
     description,
-    uploadDate,
+    uploadDate: resolvedUploadDate,
     publisher: {
       '@type': 'Organization',
       name: 'Sincere Glass',

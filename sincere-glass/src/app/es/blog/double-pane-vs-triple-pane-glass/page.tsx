@@ -444,6 +444,15 @@ export default function Page() {
             </Link>.
           </div>
 
+        {/* SG-ART48-RECIP */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#DAA745]/10 p-4 text-sm text-[#C5CCD6]">
+          <strong className="text-[#DAA745]">Centro de Recursos sobre Low-E: </strong>
+          ¿Necesita elegir entre recubrimientos Low-E en Superficie #2 vs. #3, o dual #2+#5, para acristalamiento comercial de doble o triple hoja? Consulte nuestra 
+          <Link href="/blog/low-e-glass-complete-guide" className="text-[#DAA745] underline font-semibold">
+            Guía Completa de Vidrio Arquitectónico de Baja Emisividad (Low-E)
+          </Link>
+          .
+        </div>
           <FAQ items={faqItems} />
         </section>
       </BlogArticleLayout>

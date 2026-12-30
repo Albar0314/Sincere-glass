@@ -346,6 +346,15 @@ export default function Page() {
           </Link>.
         </div>
 
+        {/* SG-ART48-RECIP */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#DAA745]/10 p-4 text-sm text-[#C5CCD6]">
+          <strong className="text-[#DAA745]">Centro de Recursos sobre Low-E: </strong>
+          ¿Está especificando recubrimientos de control solar o térmicos Low-E dentro de su DVH de doble o triple hoja? Revise nuestra 
+          <Link href="/blog/low-e-glass-complete-guide" className="text-[#DAA745] underline font-semibold">
+            Guía Completa de Vidrio de Baja Emisividad (Low-E): Niveles de Recubrimiento, Superficie N.° 2 vs. N.° 3 y Precios FOB
+          </Link>
+          .
+        </div>
         <FAQ items={faqItems} title="Preguntas Frecuentes" />
 
         <RelatedProductsCards slugs={["insulated-glass", "low-e-glass", "laminated-glass"]} heading="Productos que se especifican habitualmente como DVH (Vidrio Insulado) o con construcción DVH" />

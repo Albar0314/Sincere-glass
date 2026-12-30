@@ -339,6 +339,15 @@ export default function Page() {
         <div className="my-6 rounded-xl border border-[#3A4250]/40 bg-[#1B212C]/70 p-4 text-sm text-[#CBD5E1]">
           ¿Combina recubrimientos Low-E de control solar con acristalamiento de seguridad? Consulte nuestra guía de procesamiento sobre <Link href="/blog/tempered-low-e-glass" className="text-[#DAA745] underline">vidrio templado de baja emisividad (Low-E), eliminación de recubrimiento en bordes y tolerancias de hornos de convección forzada</Link>.
         </div>
+        {/* SG-ART48-RECIP */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#DAA745]/10 p-4 text-sm text-[#C5CCD6]">
+          <strong className="text-[#DAA745]">Centro de Recursos sobre Low-E: </strong>
+          ¿Listo para traducir las cifras objetivo de valor U y FS (Factor Solar) en especificaciones de recubrimiento de plata simple, doble o triple? Explore nuestra 
+          <Link href="/blog/low-e-glass-complete-guide" className="text-[#DAA745] underline font-semibold">
+            Guía completa de vidrio arquitectónico de baja emisividad (Low-E) (2026)
+          </Link>
+          .
+        </div>
           <FAQ items={faqItems} />
         </section>
 

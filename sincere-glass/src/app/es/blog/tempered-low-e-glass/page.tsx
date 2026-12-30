@@ -363,6 +363,31 @@ export default function TemperedLowEGlassPage() {
 
         {/* SECTION 7 */}
         <h2 id="faq">Procesamiento de vidrio templado de baja emisividad (Low-E), HST (ensayo Heat Soak) y preguntas frecuentes de compra</h2>
+        {/* SG-ART46-MIDDLE-EAST-IMPORT-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Guía para Compradores del GCC en Medio Oriente</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            ¿Busca vidrio templado Low-E de control solar para fachadas del Golfo a 50 °C en EAU, Arabia Saudita, Catar u Omán? Explore nuestra{" "}
+            <Link href="/blog/importing-architectural-glass-from-china-to-middle-east" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Importación de Vidrio Arquitectónico de China a Medio Oriente (Guía de FS Bajo, HST (ensayo Heat Soak) y SABER)
+            </Link>{" "}
+            para el cálculo del costo desembarcado puerto por puerto, los flujos de trabajo SABER/SASO y las especificaciones para el calor del Golfo.
+          </p>
+        </div>
+        {/* SG-ART47-SEA-IMPORT-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#3A4250]/60 bg-[#181B22] p-4 text-sm text-[#C4CBD6]">
+          <strong className="text-[#F2F0ED]">Guía de Importación para ASEAN: </strong>
+          ¿Exporta DVH templados Low-E de convección forzada a mercados tropicales con 80-90% de HR? Consulte nuestra <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="font-semibold text-[#DAA745] underline underline-offset-2">Especificación tropical de Low-E para el Sudeste Asiático y guía de importación FORM E</Link>.
+        </div>
+        {/* SG-ART48-RECIP */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#DAA745]/10 p-4 text-sm text-[#C5CCD6]">
+          <strong className="text-[#DAA745]">Centro de Recursos sobre Low-E: </strong>
+          Para conocer las bases ópticas/térmicas completas de los cinco niveles de recubrimiento Low-E, la equivalencia con normas internacionales y los precios FOB Wuhan 2026, consulte nuestra 
+          <Link href="/blog/low-e-glass-complete-guide" className="text-[#DAA745] underline font-semibold">
+            Guía completa de vidrio arquitectónico de baja emisividad (Low-E)
+          </Link>
+          .
+        </div>
         <FAQ items={faqItems} title="Preguntas frecuentes técnicas sobre vidrio templado de baja emisividad (Low-E)" />
       </BlogArticleLayout>
     </>;

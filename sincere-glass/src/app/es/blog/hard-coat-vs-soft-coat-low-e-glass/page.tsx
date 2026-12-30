@@ -494,6 +494,15 @@ export default function HardCoatVsSoftCoatLowEPage() {
         <div className="my-6 rounded-xl border border-[#3A4250]/40 bg-[#1B212C]/70 p-4 text-sm text-[#CBD5E1]">
           ¿Necesita templar vidrio de baja emisividad (Low-E) con capa blanda para un muro cortina de alta radiación solar? Lea nuestro análisis técnico sobre <Link href="/blog/tempered-low-e-glass" className="text-[#DAA745] underline">el procesamiento por convección forzada del vidrio templado de baja emisividad (Low-E), el control de color Delta-E y las reglas del HST (ensayo Heat Soak)</Link>.
         </div>
+        {/* SG-ART48-RECIP */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#DAA745]/10 p-4 text-sm text-[#C5CCD6]">
+          <strong className="text-[#DAA745]">Centro de Recursos sobre Low-E: </strong>
+          ¿Está comparando configuraciones de control solar de plata simple, doble y triple, o verificando las reglas de ubicación de Superficie N.º 2 frente a N.º 3? Lea nuestra 
+          <Link href="/blog/low-e-glass-complete-guide" className="text-[#DAA745] underline font-semibold">
+            Guía Completa de Vidrio Arquitectónico de Baja Emisividad (Low-E) (Especificaciones de Plata Simple, Doble y Triple)
+          </Link>
+          .
+        </div>
         <FAQ items={faqItems} title="Preguntas frecuentes de compradores e ingeniería: vidrio de baja emisividad (Low-E) de capa dura frente a capa blanda" />
 
         <RelatedProductsCards slugs={["low-e-glass", "insulated-glass", "tempered-glass"]} />

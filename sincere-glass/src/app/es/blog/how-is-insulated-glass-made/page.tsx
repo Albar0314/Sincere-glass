@@ -1,4 +1,5 @@
 import { blogArticles, type BlogArticle } from "@/_i18n/es/lib/blog-registry";
+import Link from "next/link";
 import YouTubeEmbed from "@/_i18n/es/components/YouTubeEmbed";
 import VideoSchema from "@/_i18n/es/components/VideoSchema";
 import BlogArticleLayout, { generateArticleMetadata, articleJsonLd, type TOCItem } from "@/_i18n/es/components/blog/BlogArticleLayout";
@@ -83,6 +84,18 @@ export default function Page() {
           vidrio arquitectónico</a>.
         </p>
 
+        {/* SG-INSULATED-GLAZING-ROUTING-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-4 text-sm text-[#CBD5E1]">
+          <strong className="text-white">¿Busca especificaciones completas de vidrio insulado (doble acristalamiento DVH) o precios de fábrica?</strong>{" "}
+          Esta página se centra exclusivamente en el proceso de ensamblaje en fábrica. Para conocer los valores U, el FS (Factor Solar), el perfil separador y la selección de gas, lea nuestra{" "}
+          <Link href="/blog/insulated-glass-complete-guide" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+            guía completa de vidrio insulado (doble acristalamiento DVH)
+          </Link>{" "}
+          o solicite cotizaciones directas desde Wuhan para{" "}
+          <Link href="/products/insulated-glass" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+            unidades de vidrio insulado (DVH) personalizadas
+          </Link>.
+        </div>
         <h2 id="not-just-two-panes">Un DVH (Vidrio Insulado) no es simplemente «dos hojas con una cámara»</h2>
 
         <p>

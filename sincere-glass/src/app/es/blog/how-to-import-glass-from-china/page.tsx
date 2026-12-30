@@ -420,6 +420,22 @@ export default function Page() {
           </p>
         </div>
 
+        {/* SG-ART46-MIDDLE-EAST-IMPORT-V1 */}
+        <div className="not-prose my-8 rounded-xl border border-[#DAA745]/40 bg-[#1B212C] p-5 text-[#F2F0ED]">
+          <div className="text-xs font-semibold uppercase tracking-wider text-[#DAA745]">Guía para Compradores del GCC en Medio Oriente</div>
+          <p className="mt-1.5 text-sm text-[#CBD5E1] m-0">
+            ¿Envía específicamente a Dubái (Jebel Ali), Arabia Saudita (Dammam/Jeddah), Catar u Omán? Use nuestra guía regional:{" "}
+            <Link href="/blog/importing-architectural-glass-from-china-to-middle-east" className="font-semibold text-[#DAA745] underline hover:text-[#e5b85c]">
+              Importación de Vidrio Arquitectónico desde China hacia el Medio Oriente (Guía GCC 2026)
+            </Link>{" "}
+            para el cálculo del costo desembarcado puerto por puerto, los flujos de trabajo SABER/SASO y las especificaciones para el calor del Golfo.
+          </p>
+        </div>
+        {/* SG-ART47-SEA-IMPORT-V1 */}
+        <div className="not-prose my-6 rounded-xl border border-[#3A4250]/60 bg-[#181B22] p-4 text-sm text-[#C4CBD6]">
+          <strong className="text-[#F2F0ED]">Guía de Importación para ASEAN: </strong>
+          ¿Realiza envíos a puertos de ASEAN (Singapur, Manila, Bangkok, Ho Chi Minh, o Yakarta)? Utilice nuestra guía dedicada <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="font-semibold text-[#DAA745] underline underline-offset-2">Guía de importación de vidrio para el Sudeste Asiático y arancel 0% ASEAN FORM E</Link> para costos desembarcados puerto por puerto y especificaciones de embalaje antimoho tropical.
+        </div>
         <FAQ items={faqItems} />
 
         <RelatedProductsCards slugs={article.relatedProductSlugs || []} />

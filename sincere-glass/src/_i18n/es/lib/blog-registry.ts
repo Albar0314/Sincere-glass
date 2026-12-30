@@ -302,13 +302,14 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'how-is-insulated-glass-made',
-  title: "Cómo se Fabrica el Vidrio Insulado (DVH): Proceso 25 Años",
-  excerpt: "Proceso real en fábrica de Wuhan para fabricar vidrio insulado (DVH): 5 componentes, relleno de argón 90%, doble sello PIB+silicona y control de punto de rocío.",
+  title: "¿Cómo se fabrica el vidrio insulado? Proceso de acristalamiento (DVH)",
+  /* SG-INSULATED-GLAZING-ROUTING-V1 */
+  excerpt: "Dentro de una línea de fábrica de acristalamiento (DVH) en Wuhan: 5 componentes, química de doble sello, mecánica de relleno de argón y ensayos de control de calidad para una vida útil del sello de más de 25 años.",
   targetKeyword: 'how is insulated glass made',
   secondaryKeywords: ['insulated glass manufacturing', 'IGU production process', 'how insulated glass is made', 'double glazing production', 'insulated glass assembly'],
   searchKeywords: ['how is insulated glass made', 'insulated glass manufacturing', 'IGU production', 'double glazing production', 'IGU assembly', 'insulated glass unit production', 'how to make IGU', 'argon fill IGU', 'warm edge spacer', 'IGU dual seal', 'IGU', 'DGU', 'spacer bar', 'desiccant', 'PIB', 'silicone secondary seal', '中空玻璃生产', '中空玻璃工艺', '中空玻璃组装', '氩气填充'],
   publishDate: '2026-10-07',
-  updatedDate: '2026-10-07',
+  updatedDate: '2026-12-24',
   category: 'Technical Guide' as const,
   tags: ["vidrio insulado", 'IGU', 'manufacturing', "relleno de argón", "perfil separador de borde cálido", "proceso de producción"],
   heroImage: '/images/blog/how-insulated-glass-made-hero.webp',
@@ -611,12 +612,12 @@ export const blogArticles: BlogArticle[] = [
 }, {
   slug: 'architectural-glass-china-buyer-guide',
   title: "La Guía del Comprador de Vidrio Arquitectónico de China: quién, por qué y cómo abastecerse correctamente",
-  excerpt: "Guía central para compradores que abastecen vidrio arquitectónico desde fábricas chinas. Cubre el ciclo de abastecimiento en 6 fases, 4 arquetipos de comprador, cálculo honesto del costo de destino y los 5 riesgos que los compradores primerizos subestiman. Incluye enlaces a los tres capítulos detallados sobre evaluación de proveedores, importación y logística.",
+  excerpt: "Centro de abastecimiento de vidrio arquitectónico en China 2026: ciclo de vida de 6 fases, cálculo de costo total puesto en destino, y enlaces a guías de verificación de proveedores, envío, SABER de Oriente Medio y FORM E de la ASEAN.",
   targetKeyword: 'architectural glass china buyer guide',
   secondaryKeywords: ['buying architectural glass from china', 'china glass sourcing guide', 'how to buy glass from china manufacturer', 'architectural glass procurement china', 'china architectural glass sourcing'],
   searchKeywords: ['architectural glass china buyer guide', 'china glass sourcing', 'buying glass from china', 'how to source glass china', 'china architectural glass procurement', 'buyer guide glass china', 'china glass factory buyer', 'importing glass china guide', 'china glass supplier guide', 'glass sourcing hub china', '中国建筑玻璃采购', '从中国采购玻璃', '中国玻璃厂采购指南', '中国建筑玻璃供应商选择', 'FOB', 'IGU', 'landed cost', 'HS code glass'],
   publishDate: '2026-10-19',
-  updatedDate: '2026-10-19',
+  updatedDate: '2026-12-28',
   category: 'Buyer Guide',
   tags: ['pillar', "guía del comprador", "abastecimiento en China", "vidrio arquitectónico", "ciclo de abastecimiento", "costo de destino", "evaluación de proveedores"],
   heroImage: '/images/blog/architectural-glass-china-buyer-guide-hero.webp',
@@ -761,13 +762,13 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: "architectural-glass-specification-guide",
-  title: "Especificación de Vidrio Arquitectónico: Especificaciones, Dimensiones y Guía de Cotización",
-  excerpt: "Especifique vidrio arquitectónico sin errores: tolerancias ASTM/EN, límites de espesor de 4-19mm hasta 3.3x15m, formato de cuadro de acristalamiento y consejos de cotización de la fábrica de Wuhan.",
+  title: "Especificaciones de vidrio arquitectónico para arquitectos (2026)",
+  excerpt: "Especificaciones de acristalamiento para arquitectos e ingenieros de fachadas: tolerancias ASTM/EN, límites de 4-19mm hasta 3.3x15m, códigos de composición y plantillas de solicitud de cotización para fábricas en Wuhan.",
   targetKeyword: "architectural glass specification",
   secondaryKeywords: ["how to specify architectural glass", "architectural glass spec sheet", "glass specification guide", "architectural glass specifications", "custom architectural glass specification"],
   searchKeywords: ["architectural glass specification", "architectural glass spec", "how to specify glass", "glass spec sheet", "glass specification template", "architectural glass RFQ", "glass code", "glass makeup code", "glass stackup", "specification pillar", "6T+12A+6T Low-E", "SGP PVB IGU specification", "architectural glass tolerance", "glass surface position", "Low-E#2 Low-E#3", "GB 15763 EN 12150 ASTM E1300", "glass specification jurisdiction", "glass specification capability envelope", "custom architectural glass", "architectural glass procurement", "jumbo panel specification", "glass specification pitfalls", "glass specification checklist", "glass takeoff schedule", "glazing schedule", "\u5efa\u7b51\u73bb\u7483 \u89c4\u683c\u4e66", "\u73bb\u7483 \u89c4\u683c \u6307\u5357", "\u73bb\u7483 \u89c4\u683c \u6a21\u677f", "\u73bb\u7483 \u914d\u7f6e \u7f16\u7801", "\u73bb\u7483 \u89c4\u683c \u8bbe\u8ba1"],
   publishDate: "2026-10-23",
-  updatedDate: "2026-11-24" /* SG-GSC-OPT-202611-V1:architectural-glass-specification-guide */,
+  updatedDate: "2026-12-28" /* SG-GSC-OPT-202611-V1:architectural-glass-specification-guide */,
   category: "Product Knowledge",
   tags: ["pillar", "vidrio arquitectónico", "specification", "códigos de vidrio", "envolvente de capacidad", "análisis detallados de producto", "procurement"],
   heroImage: "/images/blog/architectural-glass-specification-hero.webp",
@@ -984,8 +985,8 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: 'insulated-glass-complete-guide',
-  title: "Vidrio Insulado y Doble Acristalamiento (DVH): Guía Técnica",
-  excerpt: "Guía de fábrica sobre vidrio insulado (DVH/IGU): control solar (SHGC), argón 90%, doble sello, formatos hasta 3.3x15m y calidad 3C desde Wuhan, China.",
+  title: "Guía de Vidrio Insulado (DVH): FS, Especificaciones y 25 Años de Vida Útil",
+  excerpt: "Guía completa de especificaciones de vidrio insulado (DVH) de nuestra fábrica de Wuhan: configuraciones doble vs. triple, control solar con FS bajo, relleno de argón, límites de 3.3x15m y control de calidad 3C.",
   targetKeyword: 'insulated glass complete guide',
   secondaryKeywords: ["insulated glazing", 'insulated glass unit guide', 'igu specification', 'double glazing complete guide', 'insulated glass performance'],
   searchKeywords: ['insulated glass', 'insulated glass unit', 'IGU', 'double glazed unit', 'DGU', 'insulated glazing guide', 'igu specification guide', 'double pane glass guide', 'triple pane igu', 'argon filled igu', 'low-e igu', 'igu u-value', 'igu shgc', 'warm edge spacer', 'dual seal igu', 'IGU', 'DGU', 'U-value', 'SHGC', 'STC', '中空玻璃', '中空玻璃规格', '中空玻璃完整指南'],
@@ -1262,13 +1263,14 @@ export const blogArticles: BlogArticle[] = [
   }]
 }, {
   slug: "low-iron-glass-suppliers",
-  title: "Proveedores de Vidrio Extraclaro: Lista de Verificación para Compradores 2026 y Guía de Auditoría de Fábrica",
-  excerpt: "Cómo evaluar proveedores de vidrio extraclaro y fabricantes en China: verifique certificados de ensayo de fábrica (MTC) con Fe2O3 <= 0,010 %, distinga fábricas reales de intermediarios y garantice la consistencia de color entre lotes.",
-  targetKeyword: "low iron glass suppliers",
-  secondaryKeywords: ["low iron glass manufacturers", "ultra clear glass supplier china", "how to vet low iron glass factory", "low iron float vs fabricator"],
+  // SG-GSC-TECH-CANNIB-202612-V1: reposition #35 to Factory Audit intent to avoid /products/low-iron-glass cannibalization
+  title: "Cómo verificar una fábrica de vidrio extraclaro: auditoría de Fe2O3 y lista de verificación",
+  excerpt: "Lista de verificación para el abastecimiento de vidrio extraclaro desde China: comprobar certificados de ensayo de fábrica (MTC) con Fe2O3 <= 0.010%, detectar intermediarios comerciales y fijar el color de un solo lote.",
+  targetKeyword: "how to vet low iron glass factory",
+  secondaryKeywords: ["low iron glass factory audit", "low iron float vs fabricator", "verify Fe2O3 mill certificate", "ultra clear glass sourcing checklist"],
   searchKeywords: ["low iron glass suppliers", "low iron glass manufacturers", "ultra clear glass supplier china", "low iron glass factory checklist", "buy low iron glass wholesale", "architectural low iron fabricator", "Fe2O3", "VLT", "HST", "ISPM-15", "\u8d85\u767d\u73bb\u7483\u4f9b\u5e94\u5546", "\u4f4e\u94c1\u73bb\u7483\u5382\u5bb6"],
   publishDate: "2026-11-23",
-  updatedDate: "2026-11-23",
+  updatedDate: "2026-12-28",
   category: "Buyer Guide",
   articleType: "buyer-guide",
   cluster: "buyer-guide",
@@ -1555,6 +1557,82 @@ export const blogArticles: BlogArticle[] = [
   isPillar: true,
   readingTime: 14,
   featured: true
+}, {
+  slug: "importing-architectural-glass-from-china-to-middle-east",
+  title: "Importación de Vidrio Arquitectónico desde China hacia el Medio Oriente (Guía GCC 2026)",
+  excerpt: "Guía B2B completa para importar vidrio arquitectónico desde China a los EAU, Arabia Saudita, Catar y Omán: despacho SABER/SASO, arancel del 5% del CCG y IVA, costos puestos en destino en Jebel Ali/Dammam, y especificaciones de vidrio para el Golfo a 50°C.",
+  targetKeyword: "import architectural glass from china to middle east",
+  secondaryKeywords: ["import glass from china to uae", "import glass from china to saudi arabia", "saber saso architectural glass china", "jebel ali glass shipping"],
+  searchKeywords: ["import architectural glass from china to middle east", "import glass from china to uae", "import glass from china to saudi arabia", "SABER", "SASO", "Jebel Ali glass shipping", "Dammam glass import", "GCC architectural glass", "Dubai glass supplier China", "Middle East Low-E glass", "\u4e2d\u4e1c\u73bb\u7483\u8fdb\u53e3", "\u6c99\u7279SABER\u73bb\u7483"],
+  publishDate: "2026-12-24",
+  updatedDate: "2026-12-24",
+  category: "Buyer Guide" as const,
+  tags: ["Medio Oriente", "UAE", "Arabia Saudita", "SABER", "Importación al CCG", "vidrio de baja emisividad (Low-E)", "envío en contenedor"],
+  heroImage: "/images/blog/importing-architectural-glass-from-china-to-middle-east-hero.jpg",
+  heroImageAlt: "Cajas de madera contrachapada para exportación y marcos en A de acero con vidrio arquitectónico de control solar Low-E y vidrio laminado de seguridad de Sincere Glass Wuhan, listos para su envío a los puertos del CCG en Oriente Medio",
+  heroImagePrompt: "Editorial industrial photograph of architectural solar-control Low-E and laminated safety glass panels securely packed in heavy-duty export plywood crates and steel A-frames ready for maritime container loading at golden hour, warm desert-gold sunlight reflecting off polished glass edges, sleek modern Middle Eastern glass tower skyline softly out of focus in the background, photorealistic B2B documentary style, crisp depth of field, no text, no logos, no numbers, no watermarks",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  relatedProductSlugs: ["low-e-glass", "insulated-glass", "laminated-glass", "jumbo-glass"],
+  articleType: "buyer-guide" as const,
+  cluster: "buyer-guide" as const,
+  readingTime: 13,
+  featured: true
+},
+// SG-ART47-SEA-IMPORT-V1
+{
+  slug: "importing-architectural-glass-from-china-to-southeast-asia",
+  title: "Importación de Vidrio Arquitectónico desde China a Sudeste Asiático (Guía 2026 de FORM E y Costo de Importación)",
+  excerpt: "Reduzca los aranceles de importación de vidrio en ASEAN al 0% con el FORM E China-ASEAN. Calculadora de costo de importación FOB/CIF 2026 para Singapur, Manila, Bangkok, Ciudad Ho Chi Minh y Yakarta, además de especificaciones de vidrio de baja emisividad (Low-E) tropical y embalaje anti-moho desde Wuhan, China.",
+  targetKeyword: "import architectural glass from china to southeast asia",
+  secondaryKeywords: ["import glass from china to singapore", "import glass from china to philippines", "asean form e glass tariff china", "southeast asia glass shipping"],
+  searchKeywords: ["import architectural glass from china to southeast asia", "import glass to singapore", "import glass to philippines", "import glass to thailand", "import glass to vietnam", "import glass to indonesia", "ASEAN FORM E", "ACFTA 0% tariff", "HS 7007", "HS 7008", "tropical Low-E IGU", "anti-mold glass crating", "中国出口东南亚玻璃", "东盟FORM E 玻璃关税", "新加坡 菲律宾 建筑玻璃采购"],
+  publishDate: "2026-12-28",
+  updatedDate: "2026-12-28",
+  category: "Buyer Guide" as const,
+  tags: ["sudeste asiático", "ASEAN FORM E", "importar vidrio", "costo de destino", "vidrio de baja emisividad (Low-E) tropical", "embalaje para exportación"],
+  heroImage: "/images/blog/importing-architectural-glass-from-china-to-southeast-asia-hero.jpg",
+  heroImageAlt: "Paneles de vidrio arquitectónico de grado exportación en cajas de madera contrachapada libres de fumigación con desecante, siendo cargados en un contenedor de 20 pies para envío a Sudeste Asiático desde Wuhan, China",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  articleType: "buyer-guide" as const,
+  cluster: "buyer-guide" as const,
+  relatedProductSlugs: ["low-e-glass", "laminated-glass", "jumbo-glass"],
+  readingTime: 14,
+  featured: true
+},
+// SG-ART48-LOWE-PILLAR-V1
+{
+  slug: "low-e-glass-complete-guide",
+  title: "Guía de Vidrio de Baja Emisividad (Low-E): Especificaciones de Plata Simple, Doble y Triple (2026)",
+  excerpt: "Guía técnica de vidrio arquitectónico de baja emisividad (Low-E): recubrimientos de plata simple vs. doble vs. triple, posición en Superficie #2 vs. #3, eliminación de borde (edge deletion) y precios FOB Wuhan 2026.",
+  targetKeyword: "architectural low-e glass",
+  secondaryKeywords: ["low-e glass complete guide", "double silver vs triple silver low-e", "solar control low-e glass", "low-e surface 2 vs 3", "commercial low-e glazing specification"],
+  searchKeywords: ["architectural low-e glass", "low-e glass guide", "single double triple silver low-e", "solar control low-e glass", "low-e surface 2 vs 3", "low-e edge deletion", "VLT", "SHGC", "Ug", "LSG", "IGU", "HST", "MTC", "\u4f4e\u8f90\u5c04\u73bb\u7483", "\u53cc\u94f6Low-E", "\u4e09\u94f6Low-E"],
+  publishDate: "2026-12-29",
+  updatedDate: "2026-12-29",
+  category: "Product Knowledge" as const,
+  tags: ["vidrio de baja emisividad (Low-E)", "control solar", "doble plata", "triple plata", "IGU", "muro cortina"],
+  heroImage: "/images/blog/low-e-glass-complete-guide-hero.webp",
+  heroImageAlt: "Muestra de corte transversal de una unidad de vidrio insulado (DVH) comercial de control solar con doble plata y baja emisividad (Low-E), fabricada por Sincere Glass Wuhan, que muestra el brillo del recubrimiento metálico, la eliminación de borde perimetral y el perfil separador de borde cálido",
+  heroImagePrompt: "Photorealistic architectural engineering photograph of a commercial solar-control Low-E insulated glass unit cross-section sample standing upright on a dark matte charcoal slate surface, showing subtle metallic blue-silver Low-E coating sheen on the inner cavity surface, clean perimeter edge deletion along the black warm-edge spacer and dual silicone seal, warm amber-gold raking rim light highlighting the crisp glass edges, soft-focus background of a sunlit modern commercial high-rise glass curtain wall facade under bright sky, 85mm macro lens, shallow depth of field, industrial catalog aesthetic, 16:9, no text, no numbers, no watermarks, no logos, no hands.",
+  author: DEFAULT_AUTHOR,
+  reviewedBy: {
+    name: "Albar",
+    title: "Responsable Técnico"
+  },
+  relatedProductSlugs: ["low-e-glass", "insulated-glass", "jumbo-glass"],
+  articleType: "technical" as const,
+  cluster: "product" as const,
+  readingTime: 14,
+  featured: true,
+  isPillar: true
 }];
 
 // ---- Utility functions ----
