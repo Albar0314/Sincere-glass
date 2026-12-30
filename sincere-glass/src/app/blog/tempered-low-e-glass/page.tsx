@@ -414,6 +414,15 @@ export default function TemperedLowEGlassPage() {
           <strong className="text-[#F2F0ED]">ASEAN Import Guide: </strong>
           Exporting forced-convection tempered Low-E IGUs to 80-90% RH tropical markets? See our <Link href="/blog/importing-architectural-glass-from-china-to-southeast-asia" className="font-semibold text-[#DAA745] underline underline-offset-2">Southeast Asia tropical Low-E specification &amp; FORM E import guide</Link>.
         </div>
+        {/* SG-ART48-RECIP */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#DAA745]/10 p-4 text-sm text-[#C5CCD6]">
+          <strong className="text-[#DAA745]">Low-E Cluster Hub: </strong>
+          For full optical/thermal baselines across all five Low-E coating tiers, international spec equivalency, and 2026 FOB Wuhan pricing, see our 
+          <Link href="/blog/low-e-glass-complete-guide" className="text-[#DAA745] underline font-semibold">
+            Complete Architectural Low-E Glass Pillar Guide
+          </Link>
+          .
+        </div>
         <FAQ items={faqItems} title="Tempered Low-E Glass Technical FAQ" />
       </BlogArticleLayout>
     </>

@@ -44,6 +44,16 @@ export const TOPIC_CLUSTERS: Record<string, string[]> = {
     "tempered-glass-vs-laminated-glass",
     "insulated-glass-vs-laminated-glass",
   ],
+  // ---- Low-E Glass cluster (Pillar = article #48, SG-ART48-LOWE-PILLAR-V1) ----
+  "low-e-glass-complete-guide": [
+    "hard-coat-vs-soft-coat-low-e-glass",
+    "tempered-low-e-glass",
+    "u-factor-and-shgc-explained",
+    "insulated-glass-complete-guide",
+    "double-pane-vs-triple-pane-glass",
+    "argon-vs-krypton-gas-fill-igu",
+    "curtain-wall-glass-specification",
+  ],
 };
 
 /** Returns the published spoke articles for a pillar, in map order. */

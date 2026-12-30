@@ -350,6 +350,15 @@ export default function Page() {
           </Link>.
         </div>
 
+        {/* SG-ART48-RECIP */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#DAA745]/10 p-4 text-sm text-[#C5CCD6]">
+          <strong className="text-[#DAA745]">Low-E Cluster Hub: </strong>
+          Specifying solar-control or thermal Low-E coatings inside your double- or triple-pane IGU? Review our 
+          <Link href="/blog/low-e-glass-complete-guide" className="text-[#DAA745] underline font-semibold">
+            Low-E Glass Complete Guide: Coating Tiers, Surface #2 vs. #3 & FOB Pricing
+          </Link>
+          .
+        </div>
         <FAQ items={faqItems} title="Frequently Asked Questions" />
 
         <RelatedProductsCards slugs={["insulated-glass", "low-e-glass", "laminated-glass"]} heading="Products commonly specified as or with IGU construction" />

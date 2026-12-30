@@ -508,6 +508,15 @@ export default function Page() {
             </Link>.
           </div>
 
+        {/* SG-ART48-RECIP */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#DAA745]/10 p-4 text-sm text-[#C5CCD6]">
+          <strong className="text-[#DAA745]">Low-E Cluster Hub: </strong>
+          Need to select Surface #2 vs. #3 or dual #2+#5 Low-E coatings for double- and triple-pane commercial glazing? See our 
+          <Link href="/blog/low-e-glass-complete-guide" className="text-[#DAA745] underline font-semibold">
+            Architectural Low-E Glass Complete Guide
+          </Link>
+          .
+        </div>
           <FAQ items={faqItems} />
         </section>
       </BlogArticleLayout>

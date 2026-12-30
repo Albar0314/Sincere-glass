@@ -641,6 +641,15 @@ export default function HardCoatVsSoftCoatLowEPage() {
         <div className="my-6 rounded-xl border border-[#3A4250]/40 bg-[#1B212C]/70 p-4 text-sm text-[#CBD5E1]">
           Need to temper soft-coat Low-E for a high-sun curtain wall? Read our engineering breakdown of <Link href="/blog/tempered-low-e-glass" className="text-[#DAA745] underline">tempered Low-E glass forced-convection processing, Delta-E color control, and HST rules</Link>.
         </div>
+        {/* SG-ART48-RECIP */}
+        <div className="not-prose my-6 rounded-xl border border-[#DAA745]/40 bg-[#DAA745]/10 p-4 text-sm text-[#C5CCD6]">
+          <strong className="text-[#DAA745]">Low-E Cluster Hub: </strong>
+          Comparing single-silver, double-silver, and triple-silver solar-control stacks or checking Surface #2 vs. #3 placement rules? Read our 
+          <Link href="/blog/low-e-glass-complete-guide" className="text-[#DAA745] underline font-semibold">
+            Architectural Low-E Glass Complete Guide (Single, Double & Triple Silver Specs)
+          </Link>
+          .
+        </div>
         <FAQ items={faqItems} title="Buyer & Engineering FAQ: Hard-Coat vs. Soft-Coat Low-E" />
 
         <RelatedProductsCards slugs={["low-e-glass", "insulated-glass", "tempered-glass"]} />
